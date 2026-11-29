@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kronika z Nižboru</title>
+<script src="heslo.js"></script>
+<style>
+  :root { --bg: #f7f2e7; --text: #2b241b; --muted: #6f6253; --card: #efe6d2; --card-hover: #e6dac0; --accent: #8e2020; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1a16; --text: #ece3d3; --muted: #b3a690; --card: #2a251f; --card-hover: #352f27; --accent: #d0675c; } }
+  body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--text); max-width: 640px; margin: 60px auto; padding: 0 20px; line-height: 1.55; }
+  h1 { font-size: 1.9rem; margin-bottom: 0.2rem; }
+  .podtitul { color: var(--muted); font-style: italic; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.6rem; color: var(--muted); font-weight: normal; letter-spacing: 0.04em; text-transform: uppercase; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: 12px; }
+  a.kapitola { display: block; padding: 16px 20px; background: var(--card); border-radius: 10px; text-decoration: none; color: var(--text); transition: background 0.15s; }
+  a.kapitola:hover { background: var(--card-hover); }
+  a.kapitola span { display: block; color: var(--muted); font-size: 0.9rem; font-style: italic; }
+  .prazdne { color: var(--muted); font-style: italic; }
+  .prebal { margin: 0 0 2rem; text-align: center; }
+  .prebal img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 3px 14px rgba(0,0,0,0.25); display: block; }
+  .prebal button { all: unset; display: block; cursor: pointer; border-radius: 6px; transition: transform 0.25s; }
+  .prebal button:hover { transform: translateY(-3px); }
+  .prebal button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .prebal .vyzva { margin-top: 1rem; color: var(--muted); font-style: italic; }
+  body.zavrena #obsah { display: none; }
+  body.otevrena .prebal .vyzva { display: none; }
+  #obsah { animation: odkryj 0.5s ease; }
+  @keyframes odkryj { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .zpet { display: inline-block; margin-top: 2.5rem; color: var(--accent); }
+</style>
+</head>
+<body>
+  <figure class="prebal"><button type="button" id="otevrit" aria-controls="obsah" aria-expanded="false"><img src="prebal.jpg" alt="Přebal: Kronika a příběh písařky Lenky a panoše Vladimíra, Nižbor l. p. 1378 – kliknutím otevřete knihu"></button><figcaption class="vyzva">Klepněte na knihu a otevřete ji.</figcaption></figure>
+  <div id="obsah">
+  <h1>Kronika z Nižboru</h1>
+  <p class="podtitul">Panoš Vladimír a písařka Lenka – rodinná kronika z časů císaře Karla IV.</p>
+
+  <h2>Kapitoly</h2>
+  <ul id="kapitoly">
+    <li><a class="kapitola" href="kapitola-01.html">Kapitola I – Pět ohňů zdarma<span>duben–květen 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-02.html">Kapitola II – Vázička z Kdyně<span>květen 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-03.html">Kapitola III – Šance utéct<span>1. června 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-04.html">Kapitola IV – Jelen v sudu<span>5.–7. června 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-05.html">Kapitola V – Víly ze Skryjí<span>10.–15. června 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-06.html">Kapitola VI – Medlešický řízek<span>19.–22. června 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-07.html">Kapitola VII – Zrádci z Křivoklátu<span>svatojánská noc 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-08.html">Kapitola VIII – Drak z Kouta<span>sv. Anna 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-09.html">Kapitola IX – Svatý Jan pod Skalou<span>15. srpna 1345</span></a></li>
+    <li><a class="kapitola" href="kapitola-10.html">Kapitola X – Vlci na Modravě<span>Tři králové 1346</span></a></li>
+    <li><a class="kapitola" href="kapitola-11.html">Kapitola XI – Lipový list<span>září 1346</span></a></li>
+    <li><a class="kapitola" href="kapitola-12.html">Kapitola XII – Blesk<span>posvícení 1346</span></a></li>
+    <li><a class="kapitola" href="kapitola-12b-balt.html">Kapitola XIII – Studené moře, studená pěna<span>po seznámení dětí, konec 1346</span></a></li>
+    <li><a class="kapitola" href="kapitola-13.html">Kapitola XIV – Věční zbrojnoši<span>jaro 1347</span></a></li>
+    <li><a class="kapitola" href="kapitola-14.html">Kapitola XV – Korunovační groš<span>2. září 1347</span></a></li>
+    <li><a class="kapitola" href="kapitola-14b-benatky.html">Kapitola XVI – Dva zlaté oblouky<span>říjen 1347, cestou do Neapole</span></a></li>
+    <li><a class="kapitola" href="kapitola-15.html">Kapitola XVII – Placky z Neapole<span>říjen 1347</span></a></li>
+    <li><a class="kapitola" href="kapitola-15b-londyn.html">Kapitola XVIII – Jeden den královnou<span>jaro 1348</span></a></li>
+    <li><a class="kapitola" href="kapitola-16.html">Kapitola XIX – Festung<span>1348</span></a></li>
+    <li><a class="kapitola" href="kapitola-17.html">Kapitola XX – Sud s kladívkem<span>hody sv. Jiljí 1349</span></a></li>
+    <li><a class="kapitola" href="kapitola-17b-spital.html">Kapitola XXI – Sovy vědí kam<span>podzim 1349</span></a></li>
+    <li><a class="kapitola" href="kapitola-18.html">Kapitola XXII – Hromnice na jezeře Laka<span>Hromnice 1350</span></a></li>
+    <li><a class="kapitola" href="kapitola-18b-pariz.html">Kapitola XXIII – Slečna Lisa ještě není<span>květen 1350, mezi Lakou a svatbou</span></a></li>
+    <li><a class="kapitola" href="kapitola-19.html">Kapitola XXIV – Lev nakloněný doleva<span>sv. Jakub 1350</span></a></li>
+    <li><a class="kapitola" href="kapitola-20b-hrad.html">Kapitola XXV – Hrad nad řekou<span>advent 1378</span></a></li>
+    <li><a class="kapitola" href="kapitola-20.html">Kapitola XXVI – Pod ořechem<span>26. září 1350</span></a></li>
+    <li><a class="kapitola" href="kapitola-21.html">Kapitola XXVII – Poznámky na okraji<span>Štědrý den 1378</span></a></li>
+    <li><a class="kapitola" href="slovnicek.html">Slovníček a Vysvětlivky<span>staré výrazy a anachronismy s překladem</span></a></li>
+    <li><a class="kapitola" href="ilustrace.html">Ilustrace<span>postavy kroniky v obrazech</span></a></li>
+  </ul>
+
+  <a class="zpet" href="../index.html">← zpět na hlavní stránku</a>
+  </div>
+<script>
+(function () {
+  var b = document.body, btn = document.getElementById('otevrit'), ob = document.getElementById('obsah');
+  var uz = location.hash === '#obsah';
+  try { uz = uz || sessionStorage.getItem('kronika-otevrena') === '1'; } catch (e) {}
+  uz = uz && window.kronikaOdemceno && window.kronikaOdemceno();
+  function otevri(scroll) {
+    b.classList.remove('zavrena'); b.classList.add('otevrena'); btn.setAttribute('aria-expanded', 'true');
+    try { sessionStorage.setItem('kronika-otevrena', '1'); } catch (e) {}
+    if (scroll) setTimeout(function () { ob.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+  }
+  if (uz) otevri(false); else b.classList.add('zavrena');
+  btn.addEventListener('click', function () { if (b.classList.contains('zavrena')) window.kronikaZeptejSe(function () { otevri(true); }); else ob.scrollIntoView({ behavior: 'smooth' }); });
+})();
+</script>
+</body>
+</html>
