@@ -11,15 +11,15 @@
   var st = document.createElement('style');
   st.textContent =
     'html.zamceno body > *:not(#hesloBrana) { display: none !important; }' +
-    'html.zamceno body { background: #f7f2e7; }' +
-    '#hesloBrana { max-width: 340px; margin: 18vh auto 0; padding: 0 20px; text-align: center; font-family: Georgia, "Times New Roman", serif; color: #2b241b; }' +
-    '#hesloBrana.prekryv { position: fixed; inset: 0; max-width: none; margin: 0; padding: 20px; background: rgba(25,18,12,0.62); display: flex; align-items: center; justify-content: center; z-index: 50; }' +
-    '#hesloBrana.prekryv .okno { background: #f7f2e7; border-radius: 12px; padding: 26px 22px 20px; width: 100%; max-width: 340px; box-shadow: 0 8px 30px rgba(0,0,0,0.35); }' +
+    'html.zamceno body { background: #ffffff; }' +
+    '#hesloBrana { max-width: 340px; margin: 18vh auto 0; padding: 0 20px; text-align: center; font-family: Georgia, "Times New Roman", serif; color: #000000; }' +
+    '#hesloBrana.prekryv { position: fixed; inset: 0; max-width: none; margin: 0; padding: 20px; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; z-index: 50; }' +
+    '#hesloBrana.prekryv .okno { background: #ffffff; border-radius: 12px; padding: 26px 22px 20px; width: 100%; max-width: 340px; box-shadow: 0 8px 30px rgba(0,0,0,0.35); }' +
     '#hesloBrana label { display: block; font-style: italic; margin-bottom: 0.7rem; }' +
-    '#hesloBrana input { font: inherit; width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #6f6253; border-radius: 8px; background: #efe6d2; color: #2b241b; text-align: center; letter-spacing: 0.15em; }' +
-    '#hesloBrana button { font: inherit; margin-top: 0.7rem; padding: 9px 22px; border: 0; border-radius: 8px; background: #8e2020; color: #fff; cursor: pointer; }' +
-    '#hesloBrana p { color: #8e2020; min-height: 1.4em; margin: 0.6rem 0 0; font-style: italic; }' +
-    '#hesloBrana a { color: #8e2020; font-size: 0.9rem; cursor: pointer; }';
+    '#hesloBrana input { font: inherit; width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #999999; border-radius: 8px; background: #f4f4f4; color: #000000; text-align: center; letter-spacing: 0.15em; }' +
+    '#hesloBrana button { font: inherit; margin-top: 0.7rem; padding: 9px 22px; border: 0; border-radius: 8px; background: #000000; color: #fff; cursor: pointer; }' +
+    '#hesloBrana p { color: #000000; min-height: 1.4em; margin: 0.6rem 0 0; font-style: italic; }' +
+    '#hesloBrana a { color: #000000; font-size: 0.9rem; cursor: pointer; }';
   document.head.appendChild(st);
 
   function formular(prekryv, onOk) {
