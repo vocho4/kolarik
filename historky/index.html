@@ -4,40 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Historky z cest – Vladimír Kolařík</title>
-<style>
-:root{--bg:#f4ecd9;--ink:#2b1d14;--red:#7a2418;--gold:#b08a3e;--muted:#7a6650}
-html,body{margin:0;background:#1d1610}
-body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);padding:16px}
-main{max-width:760px;margin:24px auto;background:var(--bg);border:3px solid #5c2816;outline:2px solid var(--gold);outline-offset:-10px;border-radius:6px;padding:40px 32px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
-h1{margin:0;font-weight:normal;font-size:clamp(28px,6vw,44px);color:var(--red);text-align:center;letter-spacing:.02em}
-.autor{text-align:center;font-size:20px;margin:6px 0 4px}
-.roky{text-align:center;color:var(--muted);font-style:italic;margin-bottom:28px}
-hr{border:0;border-top:1px dashed var(--gold);margin:26px 0}
-p{line-height:1.65;font-size:18px}
-ul{columns:2;font-size:17px;line-height:1.7;padding-left:20px}
-@media(max-width:560px){ul{columns:1}main{padding:30px 20px}}
-.pozn{text-align:center;color:var(--muted);font-style:italic}
-a{color:var(--red)}
-</style>
+<link rel="stylesheet" href="historky.css">
+<script src="heslo.js"></script>
 </head>
 <body>
-<main>
-  <h1>Historky z cest</h1>
-  <div class="autor">Vladimír Kolařík</div>
-  <div class="roky">2007–2009</div>
-  <hr>
-  <p>Cestopis o tom, co se stane, když se člověk vydá do světa s batohem a bez velkých plánů. Vyšel vlastním nákladem v roce 2009, dotisk v roce 2010.</p>
-  <ul>
-    <li>Indie</li>
-    <li>Thajsko, Vietnam, Kambodža</li>
-    <li>Transsibiřskou magistrálou do Číny</li>
-    <li>Stopem z Aljašky do Panamy</li>
-    <li>Mexiko a Peru</li>
-    <li>Egypt a jordánská Petra</li>
-  </ul>
-  <hr>
-  <p class="pozn">Web se teprve rodí. Brzy tu budou první historky.</p>
-  <p class="pozn"><a href="https://kolarik.online/">← zpět na kolarik.online</a></p>
+
+<main class="wrap">
+<div class="hero"><button type="button" id="otevrit" style="all:unset;display:block;cursor:pointer"><img src="img/obalka.jpg" alt="Vladimír Kolařík – Historky z cest – kliknutím otevřete" width="900" height="1273"></button><p class="sub" id="vyzva" style="text-align:center;margin-top:12px">Klepněte na obálku a otevřete knihu.</p></div>
+<div id="obsah" hidden>
+<h1>Historky z cest</h1><p class="sub">Vladimír Kolařík · 2007–2009</p>
+<p>Děkuji všem dobrým lidem, které jsem na cestách potkal, a děkuji i lidem zlým, protože to byla sranda. A děkuji Kaamovi, že na mě doma čeká a dává mi důvod se vracet.</p>
+<div class="kap">Obsah</div><ol class="toc">
+<li><a href="kapitola-01.html"><span class="n">1</span><span>Ládíček už není malý kluk</span></a></li>
+<li><a href="kapitola-02.html"><span class="n">2</span><span>Irsko</span></a></li>
+<li><a href="kapitola-03.html"><span class="n">3</span><span>Cestování Evropou</span></a></li>
+<li><a href="kapitola-04.html"><span class="n">4</span><span>Fotbaly, Vánoce, Silvestr</span></a></li>
+<li><a href="kapitola-05.html"><span class="n">5</span><span>Peru</span></a></li>
+<li><a href="kapitola-06.html"><span class="n">6</span><span>Bolívie</span></a></li>
+<li><a href="kapitola-07.html"><span class="n">7</span><span>New York + Washington DC, USA</span></a></li>
+<li><a href="kapitola-08.html"><span class="n">8</span><span>Aljaška</span></a></li>
+<li><a href="kapitola-09.html"><span class="n">9</span><span>Stát Washington, USA</span></a></li>
+<li><a href="kapitola-10.html"><span class="n">10</span><span>Stát Oregon, USA</span></a></li>
+<li><a href="kapitola-11.html"><span class="n">11</span><span>Kalifornie, USA</span></a></li>
+<li><a href="kapitola-12.html"><span class="n">12</span><span>Mexiko</span></a></li>
+<li><a href="kapitola-13.html"><span class="n">13</span><span>Guatemala</span></a></li>
+<li><a href="kapitola-14.html"><span class="n">14</span><span>El Salvador</span></a></li>
+<li><a href="kapitola-15.html"><span class="n">15</span><span>Honduras</span></a></li>
+<li><a href="kapitola-16.html"><span class="n">16</span><span>Nikaragua</span></a></li>
+<li><a href="kapitola-17.html"><span class="n">17</span><span>Kostarika</span></a></li>
+<li><a href="kapitola-18.html"><span class="n">18</span><span>Panama</span></a></li>
+<li><a href="kapitola-19.html"><span class="n">19</span><span>Kuba</span></a></li>
+<li><a href="kapitola-20.html"><span class="n">20</span><span>Říjen doma</span></a></li>
+<li><a href="kapitola-21.html"><span class="n">21</span><span>Thajsko</span></a></li>
+<li><a href="kapitola-22.html"><span class="n">22</span><span>Kambodža</span></a></li>
+<li><a href="kapitola-23.html"><span class="n">23</span><span>Vietnam</span></a></li>
+<li><a href="kapitola-24.html"><span class="n">24</span><span>Cesta končí…</span></a></li>
+<li><a href="kapitola-25.html"><span class="n">25</span><span>Největší zážitky na cestách</span></a></li>
+</ol>
+<p class="sub" style="font-size:15px">Vydáno autorem v prosinci 2009 nákladem 10 výtisků. Dotisk 2010 nákladem 20 výtisků. Dotisk 2026 jedním speciálním výtiskem.</p>
+<p style="font-size:15px"><a href="/" style="color:var(--accent)">← kolarik.online</a></p>
+</div>
 </main>
+<script>var ob=document.getElementById("obsah"),v=document.getElementById("vyzva");function otevri(s){ob.hidden=false;v.hidden=true;if(s)ob.scrollIntoView({behavior:"smooth"});}if(window.historkyOdemceno&&historkyOdemceno())otevri(false);document.getElementById("otevrit").addEventListener("click",function(){if(!ob.hidden){ob.scrollIntoView({behavior:"smooth"});return;}historkyZeptejSe(function(){otevri(true);});});</script>
 </body>
 </html>

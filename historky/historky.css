@@ -1,0 +1,31 @@
+:root{--bg:#f7f2e8;--card:#fffdf8;--ink:#2a2420;--muted:#7b6f62;--accent:#9a3b24;--line:#e4dccd}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:18px;line-height:1.65}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 48px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(247,242,232,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:15px}
+header.top a{color:var(--accent);text-decoration:none}
+h1{font-weight:normal;color:var(--accent);font-size:clamp(30px,8vw,44px);line-height:1.15;margin:28px 0 6px}
+.kap{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:28px}
+h3{font-size:20px;margin:30px 0 6px;color:var(--accent);font-style:italic}
+p{margin:0 0 14px}
+p.q{font-style:italic;color:#4d443c;border-left:3px solid var(--line);padding-left:14px}
+ul,ol{padding-left:24px;margin:6px 0 16px}
+li{margin:3px 0}
+figure{margin:18px auto;text-align:center}
+figure img{max-width:100%;height:auto;max-height:75vh;width:auto;object-fit:contain;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.12);background:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.pair figure{margin:0}
+.pair img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+nav.pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:15px}
+nav.pn a{color:var(--accent);text-decoration:none;max-width:48%}
+.toc{list-style:none;padding:0;margin:18px 0}
+.toc li{border-bottom:1px solid var(--line)}
+.toc a{display:flex;gap:14px;align-items:baseline;padding:13px 4px;color:var(--ink);text-decoration:none}
+.toc a:hover{background:#efe7d6}
+.toc .n{color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:14px;min-width:26px}
+.hero{margin:20px 0 6px}
+.hero img{width:100%;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.sub{color:var(--muted);font-style:italic;margin:0 0 18px}
+@media(min-width:900px){body{font-size:19px}}
