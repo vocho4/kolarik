@@ -5,13 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kolaříkovi</title>
 <style>
-html,body{margin:0;height:100%;background:#000}
+html,body{margin:0;height:100%;background:#000;font-family:Georgia,"Times New Roman",serif}
 body{display:flex;align-items:center;justify-content:center}
-a{display:block;line-height:0}
-img{max-width:100vw;max-height:100vh;width:auto;height:auto;display:block}
+#foto{display:block;line-height:0;cursor:pointer;border:0;background:none;padding:0}
+#foto img{max-width:100vw;max-height:100vh;width:auto;height:auto;display:block}
+#menu{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+#menu.open{display:flex}
+.box{background:#f4ecd9;border:3px solid #5c2816;outline:2px solid #b08a3e;outline-offset:-9px;border-radius:6px;padding:28px 24px 22px;max-width:420px;width:100%;box-sizing:border-box;box-shadow:0 10px 40px rgba(0,0,0,.6);text-align:center}
+.box h1{margin:0 0 18px;font-size:22px;color:#7a2418;font-weight:normal;letter-spacing:.04em}
+.box a{display:block;margin:10px 0;padding:13px 16px;border:1px solid #b08a3e;border-radius:4px;background:#fffaf0;color:#2b1d14;text-decoration:none;font-size:19px;transition:background .15s}
+.box a:hover,.box a:focus{background:#ecdcb8}
+.box a.off{color:#9a8b78;border-style:dashed;pointer-events:none}
+.box a small{display:block;font-size:13px;color:#8a6a4a;margin-top:2px}
+.zavrit{margin-top:14px;background:none;border:0;color:#8a6a4a;font:inherit;font-size:14px;cursor:pointer;text-decoration:underline}
 </style>
 </head>
 <body>
-<a href="https://malychytrolinek.cz/"><img src="rodina.jpg" alt="Kolaříkovi"></a>
+<button id="foto" type="button" aria-haspopup="dialog" aria-controls="menu"><img src="rodina.jpg" alt="Kolaříkovi"></button>
+<div id="menu" role="dialog" aria-modal="true" aria-label="Kam dál?">
+  <div class="box">
+    <h1>Kam dál?</h1>
+    <a href="/kronika/">Chceš Kroniku?<small>Kronika z Nižboru</small></a>
+    <a href="https://malychytrolinek.cz/">Jsi Malý chytrolínek?</a>
+    <a href="https://malychytrolinek.cz/">Videohry?</a>
+    <a href="/historky/">Cestopis?<small>Historky z cest</small></a>
+    <button class="zavrit" type="button">zavřít</button>
+  </div>
+</div>
+<script>
+var m=document.getElementById('menu');
+document.getElementById('foto').onclick=function(){m.classList.add('open');};
+m.onclick=function(e){if(e.target===m||e.target.className==='zavrit')m.classList.remove('open');};
+document.onkeydown=function(e){if(e.key==='Escape')m.classList.remove('open');};
+</script>
 </body>
 </html>
