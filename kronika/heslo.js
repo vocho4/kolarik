@@ -1,7 +1,7 @@
 /* Jedno heslo pro celou kroniku: <script src="heslo.js"></script> v <head>. Po zadání platí do zavření prohlížeče.
    Na úvodní stránce je vidět přebal; heslo se chce až po kliknutí na něj (window.kronikaZeptejSe). */
 (function () {
-  var HESLO = '26092026';
+  var HESLO = 'vk';
   var klic = 'kronika-heslo';
   var naIndexu = /(^|\/)(index\.html)?$/.test(location.pathname);
   function odemceno() { try { return sessionStorage.getItem(klic) === '1'; } catch (e) { return false; } }
@@ -28,7 +28,7 @@
     f.id = 'hesloBrana'; f.autocomplete = 'off';
     if (prekryv) f.className = 'prekryv';
     f.innerHTML = '<div class="okno"><label for="hesloKap">Kronika z Nižboru je zamčená. Zadejte heslo.</label>' +
-      '<input type="password" id="hesloKap" inputmode="numeric" autocomplete="off">' +
+      '<input type="password" id="hesloKap" autocomplete="off">' +
       '<button type="submit">Odemknout</button><p id="hesloKapChyba" role="alert"></p>' +
       (prekryv ? '<a id="hesloZpet" role="button" tabindex="0">← Zpět k přebalu</a>' : '<a href="index.html">← Zpět na úvod</a>') + '</div>';
     document.body.appendChild(f);
