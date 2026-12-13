@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kronika z Nižboru – poslech</title>
+<script src="heslo.js"></script>
+<script src="hls.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: #111; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  /* heslo: bílá varianta */
+  html.zamceno body { background: #fff !important; }
+  #hesloBrana { font-family: inherit !important; color: #111 !important; }
+  #hesloBrana.prekryv .okno { background: #fff !important; }
+  #hesloBrana input { background: #f4f4f4 !important; border-color: #ccc !important; color: #111 !important; }
+  #hesloBrana button { background: #111 !important; }
+  #hesloBrana p, #hesloBrana a { color: #111 !important; }
+
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 24px; border-bottom: 1px solid #e5e5e5; flex-wrap: wrap; }
+  header a { color: #111; text-decoration: none; }
+  .logo { font-weight: 600; font-size: 18px; }
+  .prepinac { display: flex; gap: 4px; padding: 4px; border: 1px solid #ddd; border-radius: 999px; font-size: 14px; }
+  .prepinac a { padding: 7px 16px; border-radius: 999px; color: #555; }
+  .prepinac a.akt { background: #111; color: #fff; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 32px; padding: 24px; max-width: 1400px; margin: 0 auto; padding-bottom: 150px; }
+  .obraz { position: relative; width: 100%; aspect-ratio: 3 / 2; background: #f2f2f2; border-radius: 12px; overflow: hidden; user-select: none; }
+  .obraz img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 1.2s ease; -webkit-user-drag: none; }
+  .obraz img.vid { opacity: 1; }
+  .popisek { margin-top: 10px; font-size: 15px; color: #555; min-height: 1.4em; }
+  .kap-stitek { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #666; }
+  h1 { margin: 4px 0 16px; font-size: 30px; font-weight: 600; line-height: 1.15; }
+  .titulky { border-top: 1px solid #e5e5e5; padding-top: 14px; font-size: 17px; line-height: 1.5; display: flex; flex-direction: column; gap: 10px; }
+  .titulky p { margin: 0; color: #9a9a9a; }
+  .titulky p.ted { color: #111; background: #f4f4f4; padding: 10px 12px; border-radius: 8px; }
+  .volba { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #555; margin: 14px 0; }
+  .seznam { border-top: 1px solid #e5e5e5; padding-top: 12px; }
+  .seznam h2 { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #666; font-weight: 500; margin: 0 0 8px; }
+  .seznam button { display: block; width: 100%; text-align: left; border: 0; background: transparent; padding: 10px 8px; border-radius: 8px; font: inherit; font-size: 15px; color: #111; cursor: pointer; }
+  .seznam button:hover { background: #f4f4f4; }
+  .seznam button.akt { font-weight: 600; background: #f4f4f4; }
+  footer { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #e5e5e5; padding: 10px 24px 14px; }
+  .lista { position: relative; height: 22px; cursor: pointer; }
+  .lista .dra { position: absolute; left: 0; right: 0; top: 8px; height: 6px; background: #e5e5e5; border-radius: 3px; }
+  .lista .hot { position: absolute; left: 0; top: 8px; height: 6px; background: #111; border-radius: 3px; width: 0; }
+  .lista .bod { position: absolute; top: 3px; width: 16px; height: 16px; margin-left: -8px; background: #111; border: 2px solid #fff; border-radius: 50%; left: 0; }
+  .ovl { display: flex; align-items: center; justify-content: space-between; gap: 10px; max-width: 1400px; margin: 0 auto; }
+  .cas { font-size: 13px; color: #555; min-width: 110px; font-variant-numeric: tabular-nums; }
+  .tl { display: flex; align-items: center; gap: 10px; }
+  .tl button { width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; font: 600 13px inherit; font-family: inherit; color: #111; display: flex; align-items: center; justify-content: center; }
+  .tl .hraj { width: 58px; height: 58px; border-radius: 50%; background: #111; }
+  .vpravo { min-width: 110px; display: flex; justify-content: flex-end; }
+  .rychlost { height: 36px; padding: 0 14px; border: 1px solid #ddd; background: #fff; border-radius: 999px; font: 500 13px inherit; font-family: inherit; cursor: pointer; }
+  @media (max-width: 860px) {
+    main { grid-template-columns: 1fr; gap: 18px; padding: 14px; padding-bottom: 150px; }
+    header { padding: 10px 14px; }
+    h1 { font-size: 24px; }
+    footer { padding: 8px 14px 14px; }
+    .cas { min-width: 0; }
+    .vpravo { min-width: 0; }
+    header > a:last-child { display: none; }
+    .cas { font-size: 12px; white-space: nowrap; }
+    .tl { gap: 0; }
+    .tl button { width: 40px; }
+    .tl .hraj { width: 54px; height: 54px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Kronika z Nižboru</a>
+  <nav class="prepinac" aria-label="Režim">
+    <a id="odkazCteni" href="index.html">Čtení</a>
+    <a class="akt" href="poslech.html">Poslech</a>
+  </nav>
+  <a href="index.html" style="font-size:14px">Všechny kapitoly</a>
+</header>
+
+<main>
+  <section>
+    <div class="obraz" id="obraz" oncontextmenu="return false">
+      <img id="imgA" alt=""><img id="imgB" alt="">
+    </div>
+    <div class="popisek" id="popisek"></div>
+  </section>
+  <aside>
+    <div class="kap-stitek" id="stitek">Audiokniha</div>
+    <h1 id="nazev">…</h1>
+    <div class="titulky" id="titulky"></div>
+    <label class="volba"><input type="checkbox" id="chTit" checked> Zobrazovat text (titulky)</label>
+    <div class="seznam"><h2>Kapitoly</h2><div id="seznam"></div></div>
+  </aside>
+</main>
+
+<footer>
+  <div class="lista" id="lista" role="slider" aria-label="Pozice v kapitole" tabindex="0"><div class="dra"></div><div class="hot" id="hot"></div><div class="bod" id="bod"></div></div>
+  <div class="ovl">
+    <span class="cas" id="cas">0:00 / 0:00</span>
+    <div class="tl">
+      <button id="bPred" aria-label="Předchozí kapitola"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 20 9 12l10-8z"/><path d="M5 19V5"/></svg></button>
+      <button id="bZpet" aria-label="Zpět o 15 sekund">−15</button>
+      <button id="bHraj" class="hraj" aria-label="Přehrát"><svg id="ikHraj" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+      <button id="bVpred" aria-label="Vpřed o 15 sekund">+15</button>
+      <button id="bDalsi" aria-label="Další kapitola"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 10 8-10 8z"/><path d="M19 5v14"/></svg></button>
+    </div>
+    <div class="vpravo"><button class="rychlost" id="bRych">1×</button></div>
+  </div>
+</footer>
+<audio id="zvuk" preload="metadata"></audio>
+
+<script>
+(function () {
+  var CTENI = { k00: 'index.html', k01: 'kapitola-01.html' };
+  var a = document.getElementById('zvuk'), KAP = [], ki = 0, hls = null, aktImg = '', vrstva = 0;
+  var rychlosti = [1, 1.25, 1.5, 0.85], ri = 0;
+  function $(id) { return document.getElementById(id); }
+  function fmt(s) { s = Math.max(0, Math.floor(s || 0)); var m = Math.floor(s / 60); return m + ':' + ('0' + (s % 60)).slice(-2); }
+  function uloz(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function nacti(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function obrazek(t) {
+    var K = KAP[ki];
+    if (t < K.coverHold) return K.cover;
+    for (var i = K.events.length - 1; i >= 0; i--) { var e = K.events[i]; if (e.t <= t) { if (t < e.t + e.hold) return e.img; break; } }
+    var slot = Math.floor((t - K.coverHold) / 30);
+    if (slot % 5 === 4) return K.cover;
+    var n = slot - Math.floor((slot + 1) / 5);
+    return K.rotate[(n + ki * 3) % K.rotate.length];
+  }
+  function ukaz(src) {
+    if (src === aktImg) return; aktImg = src;
+    var cil = vrstva ? $('imgA') : $('imgB'), stary = vrstva ? $('imgB') : $('imgA');
+    cil.onload = function () { cil.classList.add('vid'); stary.classList.remove('vid'); };
+    cil.src = src; vrstva = 1 - vrstva;
+    $('popisek').textContent = KAP[ki].captions[src] || '';
+  }
+  function titulky(t) {
+    var P = KAP[ki].paras, box = $('titulky');
+    if (!$('chTit').checked || !P.length) { box.innerHTML = ''; return; }
+    var i = 0; while (i + 1 < P.length && P[i + 1][0] <= t) i++;
+    if (box.dataset.i == i) return; box.dataset.i = i;
+    box.innerHTML = '';
+    [i - 1, i, i + 1].forEach(function (j) {
+      if (j < 0 || j >= P.length) return;
+      var p = document.createElement('p'); p.textContent = P[j][1]; if (j === i) p.className = 'ted'; box.appendChild(p);
+    });
+  }
+  function obnov() {
+    var t = a.currentTime, d = a.duration || 0;
+    ukaz(obrazek(t)); titulky(t);
+    var pct = d ? (t / d * 100) : 0;
+    $('hot').style.width = pct + '%'; $('bod').style.left = pct + '%';
+    $('cas').textContent = fmt(t) + ' / ' + fmt(d);
+    if (t > 1) uloz('kronika-poz-' + KAP[ki].key, String(t));
+  }
+  function nastavKap(i, hraj) {
+    ki = i; var K = KAP[i]; aktImg = ''; $('titulky').dataset.i = '';
+    $('nazev').textContent = K.title; $('stitek').textContent = 'Audiokniha · ' + (i + 1) + ' / ' + KAP.length;
+    $('odkazCteni').href = CTENI[K.key] || 'index.html';
+    document.querySelectorAll('#seznam button').forEach(function (b, j) { b.classList.toggle('akt', j === i); });
+    uloz('kronika-kap', K.key);
+    var src = 'audio/' + K.key + '/index.m3u8';
+    var poz = parseFloat(nacti('kronika-poz-' + K.key) || '0');
+    function start() { if (poz > 2 && poz < (a.duration || 1e9) - 5) a.currentTime = poz; a.playbackRate = rychlosti[ri]; if (hraj) a.play(); }
+    if (hls) { hls.destroy(); hls = null; }
+    if (a.canPlayType('application/vnd.apple.mpegurl')) { a.src = src; a.addEventListener('loadedmetadata', start, { once: true }); }
+    else if (window.Hls && Hls.isSupported()) { hls = new Hls(); hls.loadSource(src); hls.attachMedia(a); hls.on(Hls.Events.MANIFEST_PARSED, function () { a.addEventListener('loadedmetadata', start, { once: true }); }); }
+    ukaz(K.cover);
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: K.title, artist: 'Vladimír a Lenka', album: 'Kronika z Nižboru', artwork: [{ src: 'prebal.jpg', sizes: '600x800', type: 'image/jpeg' }] });
+  }
+  function ikona() { $('ikHraj').innerHTML = a.paused ? '<path d="M7 4v16l13-8z"/>' : '<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>'; $('bHraj').setAttribute('aria-label', a.paused ? 'Přehrát' : 'Pauza'); }
+
+  $('bHraj').onclick = function () { a.paused ? a.play() : a.pause(); };
+  $('bZpet').onclick = function () { a.currentTime = Math.max(0, a.currentTime - 15); };
+  $('bVpred').onclick = function () { a.currentTime = Math.min(a.duration || 0, a.currentTime + 15); };
+  $('bDalsi').onclick = function () { if (ki + 1 < KAP.length) nastavKap(ki + 1, !a.paused); };
+  $('bPred').onclick = function () { if (a.currentTime > 5) a.currentTime = 0; else if (ki > 0) nastavKap(ki - 1, !a.paused); };
+  $('bRych').onclick = function () { ri = (ri + 1) % rychlosti.length; a.playbackRate = rychlosti[ri]; this.textContent = String(rychlosti[ri]).replace('.', ',') + '×'; };
+  $('chTit').onchange = function () { $('titulky').dataset.i = ''; obnov(); };
+  $('lista').onclick = function (e) { var r = this.getBoundingClientRect(); if (a.duration) a.currentTime = (e.clientX - r.left) / r.width * a.duration; };
+  $('lista').onkeydown = function (e) { if (e.key === 'ArrowRight') a.currentTime += 15; if (e.key === 'ArrowLeft') a.currentTime -= 15; };
+  a.addEventListener('timeupdate', obnov);
+  a.addEventListener('play', ikona); a.addEventListener('pause', ikona);
+  a.addEventListener('ended', function () { uloz('kronika-poz-' + KAP[ki].key, '0'); if (ki + 1 < KAP.length) nastavKap(ki + 1, true); });
+
+  fetch('audio/kapitoly.json').then(function (r) { return r.json(); }).then(function (d) {
+    KAP = d;
+    d.forEach(function (K, i) { var b = document.createElement('button'); b.textContent = K.title; b.onclick = function () { nastavKap(i, true); }; $('seznam').appendChild(b); });
+    var q = new URLSearchParams(location.search).get('k'), pos = nacti('kronika-kap'), start = 0;
+    d.forEach(function (K, i) { if (K.key === (q || pos)) start = i; });
+    nastavKap(start, false);
+  });
+})();
+</script>
+</body>
+</html>
