@@ -118,9 +118,10 @@
 
   function obrazek(t) {
     var K = KAP[ki];
-    if (t < K.coverHold) return K.cover;
+    var intro = K.intro || [[K.cover, K.coverHold]], z = 0;
+    for (var j = 0; j < intro.length; j++) { z += intro[j][1]; if (t < z) return intro[j][0]; }
     for (var i = K.events.length - 1; i >= 0; i--) { var e = K.events[i]; if (e.t <= t) { if (t < e.t + e.hold) return e.img; break; } }
-    var slot = Math.floor((t - K.coverHold) / 30);
+    var slot = Math.floor((t - z) / 30);
     if (slot % 5 === 4) return K.cover;
     var n = slot - Math.floor((slot + 1) / 5);
     return K.rotate[(n + ki * 3) % K.rotate.length];
