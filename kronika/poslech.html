@@ -155,10 +155,10 @@
   function nastavKap(i, hraj) {
     ki = i; var K = KAP[i]; aktImg = ''; $('titulky').dataset.i = '';
     $('nazev').textContent = K.title; $('stitek').textContent = 'Audiokniha · ' + (i + 1) + ' / ' + KAP.length;
-    $('odkazCteni').href = CTENI[K.key] || 'index.html';
+    $('odkazCteni').href = K.read || CTENI[K.key] || 'index.html';
     document.querySelectorAll('#seznam button').forEach(function (b, j) { b.classList.toggle('akt', j === i); });
     uloz('kronika-kap', K.key);
-    var src = 'audio/' + K.key + '/index.m3u8';
+    var src = 'audio/h/' + K.key + '.m3u8';
     var poz = parseFloat(nacti('kronika-poz-' + K.key) || '0');
     function start() { if (poz > 2 && poz < (a.duration || 1e9) - 5) a.currentTime = poz; a.playbackRate = rychlosti[ri]; if (hraj) a.play(); }
     if (hls) { hls.destroy(); hls = null; }
