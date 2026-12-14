@@ -130,7 +130,8 @@
     if (src === aktImg) return; aktImg = src;
     var cil = vrstva ? $('imgA') : $('imgB'), stary = vrstva ? $('imgB') : $('imgA');
     cil.onload = function () { cil.classList.add('vid'); stary.classList.remove('vid'); };
-    cil.src = src; vrstva = 1 - vrstva;
+    var NV = {'ilu-01-robert.jpg':1,'ilu-03-jachymek.jpg':1,'ilu-04-zbrojnosi.jpg':1,'ilu-11-dvojcata.jpg':1,'ilu-18-helena-josef.jpg':1,'ilu-06-anicka.jpg':1,'ilu-19-lada.jpg':1,'kapesnik.jpg':1};
+    cil.src = NV[src] ? 'p/' + src : src; vrstva = 1 - vrstva;
     $('popisek').textContent = KAP[ki].captions[src] || '';
   }
   function titulky(t) {
