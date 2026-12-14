@@ -1,10 +1,6 @@
 :root {
-  --bg: #f7f2e7; --paper: #fbf8f0; --text: #2b241b; --muted: #6f6253;
-  --rule: #d9cdb3; --accent: #8e2020; --note: #2f4f86; --note-bg: #eef1f6;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #1d1a16; --paper: #24201b; --text: #ece3d3; --muted: #b3a690;
-          --rule: #4a4136; --accent: #d0675c; --note: #9db6e3; --note-bg: #262b33; }
+  --bg: #000000; --paper: #0d0d0d; --text: #e8e8e8; --muted: #9a9a9a;
+  --rule: #333333; --accent: #ffffff; --note: #9db6e3; --note-bg: #12161d;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -72,3 +68,8 @@ figure.ilustrace figcaption::before, figure.ilustrace figcaption::after, .galeri
 .galerie figure.ilustrace { margin: 2.6rem auto; }
 .galerie .kde { display: block; font-size: 0.85rem; color: var(--muted); font-style: normal; margin-top: 0.2rem; }
 .galerie .kde a { color: var(--accent); }
+
+/* Ovládání a popisky bezpatkovým písmem */
+.horni, .navigace, figcaption, aside.okraj .kdo, h1 .cislo { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+figcaption, aside.okraj .kdo { font-style: normal; }
+h1 .cislo { font-size: 0.8rem; }
