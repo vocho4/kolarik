@@ -8,7 +8,7 @@
   function uloz() { try { sessionStorage.setItem(klic, '1'); } catch (e) {} }
   window.kronikaOdemceno = odemceno;
 
-  var Bg = naIndexu ? '#ffffff' : '#000000', Tx = naIndexu ? '#111111' : '#eeeeee', Fi = naIndexu ? '#f4f4f4' : '#1a1a1a', Br = naIndexu ? '#cccccc' : '#444444';
+  var Bg = '#ffffff', Tx = '#111111', Fi = '#f4f4f4', Br = '#cccccc';
   var st = document.createElement('style');
   st.textContent =
     'html.zamceno body > *:not(#hesloBrana) { display: none !important; }' +

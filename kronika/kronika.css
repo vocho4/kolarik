@@ -1,6 +1,6 @@
 :root {
-  --bg: #000000; --paper: #0d0d0d; --text: #e8e8e8; --muted: #9a9a9a;
-  --rule: #333333; --accent: #ffffff; --note: #9db6e3; --note-bg: #12161d;
+  --bg: #f7f2e7; --paper: #fbf8f0; --text: #2b241b; --muted: #6f6253;
+  --rule: #d9cdb3; --accent: #8e2020; --note: #2f4f86; --note-bg: #eef1f6;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
