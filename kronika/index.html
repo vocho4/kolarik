@@ -28,6 +28,12 @@
   .audio .txt { display: flex; flex-direction: column; gap: 3px; flex: 1; }
   .audio .h { font-size: 18px; font-weight: 600; }
   .audio .s { font-size: 14px; color: #666; }
+  .manga { display: flex; align-items: center; gap: 18px; padding: 14px 20px 14px 14px; border: 1px solid #ddd; border-radius: 12px; text-decoration: none; color: #111; }
+  .manga:hover { background: #f6f6f6; }
+  .manga img { width: 64px; height: auto; border-radius: 4px; box-shadow: 0 1px 6px rgba(0,0,0,0.2); flex-shrink: 0; }
+  .manga .txt { display: flex; flex-direction: column; gap: 3px; flex: 1; }
+  .manga .h { font-size: 18px; font-weight: 600; }
+  .manga .s { font-size: 14px; color: #666; }
   ul.toc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px; }
   a.kap { display: flex; gap: 16px; align-items: center; padding: 12px 12px; border-radius: 8px; text-decoration: none; color: #111; border-bottom: 1px solid #eee; }
   a.kap:hover { background: #f6f6f6; }
@@ -72,6 +78,13 @@
       <a class="audio" href="poslech.html">
         <span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
         <span class="txt"><span class="h">Poslechnout audioknihu</span><span class="s" id="pokracovat">Úvod a všech 27 kapitol</span></span>
+      </a>
+    </section>
+    <section class="jenOtevrena">
+      <h2>Manga edice</h2>
+      <a class="manga" href="manga-23.html">
+        <img src="manga/k23/nahled.jpg" alt="">
+        <span class="txt"><span class="h">XXIII · Slečna Lisa ještě není</span><span class="s">Kapitola jako manga komiks · 20 stran</span></span>
       </a>
     </section>
     <section class="jenOtevrena">
