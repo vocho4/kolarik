@@ -29,6 +29,8 @@
   .audio .h { font-size: 18px; font-weight: 600; }
   .audio .s { font-size: 14px; color: #666; }
   .manga { display: flex; align-items: center; gap: 18px; padding: 14px 20px 14px 14px; border: 1px solid #ddd; border-radius: 12px; text-decoration: none; color: #111; }
+  .mangy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 900px) { .mangy { grid-template-columns: 1fr; } }
   .manga:hover { background: #f6f6f6; }
   .manga img { width: 64px; height: auto; border-radius: 4px; box-shadow: 0 1px 6px rgba(0,0,0,0.2); flex-shrink: 0; }
   .manga .txt { display: flex; flex-direction: column; gap: 3px; flex: 1; }
@@ -82,10 +84,16 @@
     </section>
     <section class="jenOtevrena">
       <h2>Manga edice</h2>
+      <div class="mangy">
       <a class="manga" href="manga-23.html">
         <img src="manga/k23/nahled.jpg" alt="">
-        <span class="txt"><span class="h">XXIII · Slečna Lisa ještě není</span><span class="s">Kapitola jako manga komiks · 19 stran</span></span>
+        <span class="txt"><span class="h">Slečna Lisa ještě není</span><span class="s">Kapitola XXIII · 19 stran</span></span>
       </a>
+      <a class="manga" href="manga-tobik.html">
+        <img src="manga/tobik/nahled.jpg" alt="">
+        <span class="txt"><span class="h">Tobík, zrádci a věční zbrojnoši</span><span class="s">Kapitoly VII–XIX · 34 stran</span></span>
+      </a>
+      </div>
     </section>
     <section class="jenOtevrena">
       <h2>Kniha k přečtení</h2>
