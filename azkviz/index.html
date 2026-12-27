@@ -55,6 +55,37 @@
   .cell.blue { background: #2563eb; color: #fff; }
   .cell.red { background: #dc2626; color: #fff; }
   .cell.grey { background: #9ca3af; color: #374151; }
+  .overlay {
+    position: fixed; inset: 0; background: rgba(10,16,32,.72);
+    display: none; align-items: center; justify-content: center; z-index: 10;
+    padding: 16px;
+  }
+  .overlay.open { display: flex; }
+  .bigcell {
+    background: #f8fafc; color: #16213e; text-align: center;
+    width: min(88vw, 440px); max-height: 92dvh; overflow: auto;
+    border-radius: 28px; padding: 22px 18px 18px;
+    transform-origin: center;
+  }
+  .bigcell.zoom-in { animation: zoomIn .38s cubic-bezier(.2,1.4,.4,1) both; }
+  .bigcell.zoom-out { animation: zoomOut .38s ease-in both; }
+  @keyframes zoomIn { from { transform: scale(.25); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  @keyframes zoomOut { from { transform: scale(1); opacity: 1; } to { transform: scale(.2); opacity: 0; } }
+  .bigletter {
+    width: min(52vw, 220px); height: min(48vw, 202px); margin: 0 auto 8px;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    background: #e2e8f0; display: flex; align-items: center; justify-content: center;
+    font-size: min(30vw, 128px); font-weight: 900;
+  }
+  .bigcell h2 { margin: 6px 0 14px; font-size: clamp(20px,5vw,28px); }
+  .bigcell .choices { display: grid; gap: 10px; }
+  .bigcell .choices button {
+    border: none; border-radius: 16px; cursor: pointer; color: #fff;
+    padding: 16px; font-size: clamp(17px,4.5vw,22px); font-weight: 800; min-height: 56px;
+    touch-action: manipulation;
+  }
+  .cell.pop { animation: pop .45s ease; }
+  @keyframes pop { 0% { transform: scale(1.45); } 100% { transform: scale(1); } }
   .legend { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; font-size: clamp(13px,3vw,16px); }
   .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; margin-right: 6px; }
   /* Landscape phones / wide screens: controls beside board */
@@ -73,16 +104,24 @@
   <div class="side">
     <h1>AZ kvíz</h1>
     <div class="sub">Dva týmy vybírají písmena. Vyhrává, kdo svými políčky propojí všechny tři strany trojúhelníku.</div>
-    <div class="controls" role="group" aria-label="Výběr týmu">
-      <button class="b-blue active" data-mode="blue">🔵 Tým 1</button>
-      <button class="b-red" data-mode="red">🔴 Tým 2</button>
-      <button class="b-grey" data-mode="grey">⚪ Šedé</button>
-      <button class="b-erase" data-mode="erase">⌫ Mazat</button>
+    <div class="controls">
       <button class="b-reset" id="reset">↺ Reset</button>
     </div>
-    <div id="status">Na řadě je Tým 1 🔵</div>
+    <div id="status">Vyber políčko 👆</div>
   </div>
   <main class="board" id="board" aria-label="Hrací pyramida AZ kvízu"></main>
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="bigTitle">
+    <div class="bigcell" id="bigcell">
+      <div class="bigletter" id="bigLetter">A</div>
+      <h2 id="bigTitle">Kdo vyhrál políčko A?</h2>
+      <div class="choices">
+        <button class="b-blue" data-result="blue">🔵 Vyhrál modrý</button>
+        <button class="b-red" data-result="red">🔴 Vyhrál červený</button>
+        <button class="b-grey" data-result="grey">⚪ Šedá — neuhodnuto</button>
+        <button class="b-erase" data-result="cancel">Zrušit</button>
+      </div>
+    </div>
+  </div>
   <div class="legend">
     <span><span class="dot" style="background:#2563eb"></span>Tým 1</span>
     <span><span class="dot" style="background:#dc2626"></span>Tým 2</span>
@@ -92,7 +131,6 @@
   const rows = [["A"],["B","C"],["D","E","F"],["G","H","I","J"],["K","L","M","N","O"],["P","R","S","T","V","Z"]];
   const board = document.getElementById('board');
   const statusEl = document.getElementById('status');
-  let mode = 'blue';
   const cells = {}; // "r,c" -> button
   rows.forEach((letters, r) => {
     const row = document.createElement('div'); row.className = 'row';
@@ -105,30 +143,36 @@
     });
     board.appendChild(row);
   });
-  function setMode(m) {
-    mode = m;
-    document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === m));
-    statusEl.textContent = m === 'blue' ? 'Na řadě je Tým 1 🔵'
-      : m === 'red' ? 'Na řadě je Tým 2 🔴'
-      : m === 'grey' ? 'Označ neuhodnuté políčko ⚪' : 'Mazání políček ⌫';
-  }
-  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
-  document.getElementById('reset').addEventListener('click', () => {
-    Object.values(cells).forEach(b => b.className = 'cell');
-    setMode('blue');
-  });
+  let selected = null;
+  const overlay = document.getElementById('overlay');
+  const bigcell = document.getElementById('bigcell');
   function pick(r, c) {
-    const b = cells[r + ',' + c];
-    if (mode === 'erase') { b.className = 'cell'; return; }
-    b.className = 'cell ' + mode;
-    if (mode === 'blue' || mode === 'red') {
-      if (checkWin(mode)) {
-        statusEl.textContent = (mode === 'blue' ? '🏆 Vyhrává Tým 1 🔵' : '🏆 Vyhrává Tým 2 🔴') + ' — propojil všechny tři strany!';
-        return;
-      }
-      setMode(mode === 'blue' ? 'red' : 'blue'); // teams alternate
-    }
+    selected = [r, c];
+    const letter = cells[r + ',' + c].textContent;
+    document.getElementById('bigLetter').textContent = letter;
+    document.getElementById('bigTitle').textContent = 'Kdo vyhrál políčko ' + letter + '?';
+    overlay.classList.add('open');
+    bigcell.className = 'bigcell zoom-in';
   }
+  document.querySelectorAll('[data-result]').forEach(btn => btn.addEventListener('click', () => {
+    const result = btn.dataset.result;
+    bigcell.className = 'bigcell zoom-out';
+    setTimeout(() => {
+      overlay.classList.remove('open');
+      if (result !== 'cancel' && selected) {
+        const [r, c] = selected;
+        const cell = cells[r + ',' + c];
+        cell.className = 'cell ' + result + ' pop';
+        if ((result === 'blue' || result === 'red') && checkWin(result)) {
+          statusEl.textContent = (result === 'blue' ? '🏆 Vyhrává modrý tým 🔵' : '🏆 Vyhrává červený tým 🔴') + ' — propojil všechny tři strany!';
+        } else {
+          statusEl.textContent = 'Vyber další políčko 👆';
+        }
+      }
+      selected = null;
+    }, 380);
+  }));
+  overlay.addEventListener('click', e => { if (e.target === overlay) document.querySelector('[data-result="cancel"]').click(); });
   function neighbours(r, c) {
     return [[r, c-1],[r, c+1],[r-1, c-1],[r-1, c],[r+1, c],[r+1, c+1]]
       .filter(([rr, cc]) => cells[rr + ',' + cc]);
