@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1b1530">
+<title>Hrdinové Kouzelné Letné</title>
+<meta name="claude:search" content="Mobilní hra na výšku: čtyři kluci v manga stylu procházejí pohádkovou mapu pražské Letné, plní prolog a tutoriál a bojují s příšerami v tahových soubojích ve stylu Pokémonů. Obsahuje hádanky pro Logika, hodnocení vtipů aurou pro Vtipaře, obchody s jídlem a vylepšeními a přehled celé mapy.">
+<style>
+@font-face{font-family:'Baloo';src:url(assets/baloo.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{--ink:#2b1d2e;--gold:#ffc845;--panel:#2a1d40;--panel2:#3a2a55;--txt:#fff8e6;--hp:#5fd36a;--hpbad:#ff6f61}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:none;font-family:'Baloo',system-ui,sans-serif;color:var(--txt)}
+#map{position:fixed;inset:0;width:100vw;height:100dvh;display:block}
+.hud{position:fixed;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;display:flex;gap:8px;align-items:center;pointer-events:none;z-index:5}
+.pill{pointer-events:auto;background:linear-gradient(#3a2a55ee,#24183aee);border:2px solid var(--gold);border-radius:16px;padding:4px 10px;display:flex;align-items:center;gap:6px;font-size:15px;box-shadow:0 3px 10px #0006}
+.lvl{font-size:13px}.xpbar{width:64px;height:8px;border-radius:5px;background:#0006;overflow:hidden}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#7dff9a,#4fb3e8)}
+.faces{display:flex;gap:3px;margin-left:auto}.face{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);background:#0005 center/cover;position:relative;overflow:hidden}
+.face b{position:absolute;left:0;right:0;bottom:0;height:5px;background:#0008}.face b i{display:block;height:100%;background:var(--hp)}
+.face.out{filter:grayscale(1) brightness(.6)}
+.quest{position:fixed;left:10px;right:76px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:5;background:linear-gradient(#3a2a55f2,#24183af2);border:2px solid var(--gold);border-radius:18px;padding:8px 12px;font-size:15px;line-height:1.2;box-shadow:0 4px 14px #0007}
+.quest small{display:block;color:#ffe9a8;font-size:12px;letter-spacing:.3px}
+.fab{position:fixed;right:10px;z-index:5;width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);background:linear-gradient(#4a3670,#2a1d40);color:#fff;font-size:26px;display:grid;place-items:center;box-shadow:0 4px 12px #0007}
+#btnMap{bottom:calc(env(safe-area-inset-bottom) + 76px)}#btnBag{bottom:calc(env(safe-area-inset-bottom) + 12px)}
+.fab.on{background:linear-gradient(#ffc845,#d99a1c);color:var(--ink)}
+.toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 104px);transform:translateX(-50%);z-index:30;background:#2a1d40f2;border:2px solid var(--gold);border-radius:14px;padding:6px 14px;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+/* overlay obecně */
+.ov{position:fixed;inset:0;z-index:20;display:none}
+.ov.show{display:block}
+/* cutscéna */
+#cut{background:radial-gradient(circle at 50% 40%,#3a2a55,#120c20)}
+#cut .stage{position:absolute;inset:0 0 34% 0;display:grid;place-items:end center;overflow:hidden}
+#cut .stage img{max-height:96%;max-width:96%;filter:drop-shadow(0 10px 20px #000a);animation:slidein .45s cubic-bezier(.2,.9,.3,1.2)}
+#cut .stage img.glow{animation:slidein .45s cubic-bezier(.2,.9,.3,1.2),glow 1.6s ease-in-out infinite}
+#cut .speed{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 60%,#ffffff10 0 2deg,transparent 2deg 9deg);animation:spin 18s linear infinite;pointer-events:none}
+#cut .box{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 16px);min-height:28%;background:#fff8e6;color:var(--ink);border:4px solid var(--ink);border-radius:22px;padding:14px 16px 30px;font-size:20px;line-height:1.25;box-shadow:0 6px 0 #0005}
+#cut .name{position:absolute;top:-20px;left:16px;background:var(--gold);color:var(--ink);border:3px solid var(--ink);border-radius:12px;padding:0 12px;font-size:17px}
+#cut .next{position:absolute;right:16px;bottom:8px;font-size:14px;color:#7a5a8a;animation:bob 1s ease-in-out infinite}
+#cut.shake .stage{animation:shake .4s}
+@keyframes slidein{from{transform:translateY(40px) scale(.9);opacity:0}to{transform:none;opacity:1}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 8px #7fd3f5) drop-shadow(0 10px 20px #000a)}50%{filter:drop-shadow(0 0 28px #9b7ede) drop-shadow(0 10px 20px #000a)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+/* souboj */
+#battle{background:#120c20}
+#battle .scene{position:absolute;left:0;right:0;top:0;height:63%;background:#000 center/cover;overflow:hidden}
+#battle .scene::after{content:'';position:absolute;inset:0;background:linear-gradient(#0000 60%,#120c20)}
+.mon{position:absolute;right:-2%;top:9%;height:66%;max-width:74%;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);transition:transform .2s;z-index:1}
+.boy{position:absolute;left:-4%;bottom:0;height:72%;max-width:62%;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);z-index:2}
+.idle{animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{50%{transform:translateY(-6px) scale(1.01)}}
+.hit{animation:hitf .45s}
+@keyframes hitf{0%{filter:brightness(4)}25%{transform:translateX(-14px)}50%{transform:translateX(12px);filter:brightness(1.6)}75%{transform:translateX(-6px)}}
+.lunge{animation:lunge .4s}
+@keyframes lunge{40%{transform:translate(30px,-20px) scale(1.06)}}
+.lungeL{animation:lungeL .4s}
+@keyframes lungeL{40%{transform:translate(-40px,20px) scale(1.06)}}
+.faint{animation:faint .8s forwards}
+@keyframes faint{to{transform:translateY(30px);opacity:0;filter:grayscale(1)}}
+.card{position:absolute;z-index:3;background:#fff8e6;color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:4px 10px 6px;min-width:150px;box-shadow:0 4px 0 #0005}
+.card .n{font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.card .bar{height:10px;border-radius:6px;background:#d8cdbb;overflow:hidden;border:2px solid var(--ink);margin-top:2px}
+.card .bar i{display:block;height:100%;background:var(--hp);transition:width .5s}
+.card .hpt{font-size:12px;text-align:right}
+.weak{font-size:12px;margin-top:2px}
+.fxi{position:absolute;z-index:6;width:58%;pointer-events:none;mix-blend-mode:screen;animation:fxpop .75s ease-out forwards}
+@keyframes fxpop{from{transform:translate(-50%,-50%) scale(.25) rotate(-20deg);opacity:1}60%{opacity:1}to{transform:translate(-50%,-50%) scale(1.25) rotate(10deg);opacity:0}}
+.fxfly{animation:fxfly .6s ease-in forwards}
+@keyframes fxfly{from{transform:translate(-50%,-50%) scale(.35);left:24%;top:70%}to{transform:translate(-50%,-50%) scale(.9) rotate(25deg);left:72%;top:36%}}
+.fxshield{animation:fxsh 1.1s ease-out forwards}
+@keyframes fxsh{from{transform:translate(-50%,-50%) scale(.4);opacity:0}30%{opacity:.95}to{transform:translate(-50%,-50%) scale(1.05);opacity:0}}
+#bCard{left:10px;top:calc(env(safe-area-inset-top) + 10px)}#eCard{right:10px;bottom:8px}
+.dmg{position:absolute;z-index:6;font-size:34px;color:#fff;-webkit-text-stroke:2px var(--ink);animation:dmg 1s forwards;pointer-events:none}
+@keyframes dmg{from{transform:translateY(0) scale(.6)}20%{transform:translateY(-20px) scale(1.2)}to{transform:translateY(-70px);opacity:0}}
+.fx{position:absolute;inset:0;z-index:5;pointer-events:none}
+.flash{position:absolute;inset:0;z-index:7;background:#fff;opacity:0;pointer-events:none}
+.flash.go{animation:fl .35s}
+@keyframes fl{30%{opacity:.8}}
+#battle .panel{position:absolute;left:0;right:0;bottom:0;top:63%;padding:8px 10px calc(env(safe-area-inset-bottom) + 10px);display:flex;flex-direction:column;gap:8px}
+.msg{background:#fff8e6;color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:6px 12px;font-size:16px;line-height:1.2;min-height:44px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.act{border:3px solid var(--ink);border-radius:14px;padding:8px 6px;font:inherit;font-size:16px;color:var(--ink);background:linear-gradient(#fff3c4,#ffd76a);box-shadow:0 4px 0 #0006;line-height:1.1}
+.act small{display:block;font-size:11px;opacity:.75}
+.act:active{transform:translateY(3px);box-shadow:0 1px 0 #0006}
+.act[disabled]{filter:grayscale(1) brightness(.75)}
+.act.mag{background:linear-gradient(#e6d8ff,#b9a0f5)}.act.sil{background:linear-gradient(#ffd0c4,#ff9a7a)}.act.log{background:linear-gradient(#d4ebfb,#8ec7f5)}.act.vti{background:linear-gradient(#d9f5c9,#9be07a)}
+.aura{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.aura .act{padding:10px 2px;font-size:15px}
+.row{display:flex;gap:8px;align-items:center}
+.sw{width:52px;height:52px;border-radius:50%;border:3px solid #fff8;background:#0005 center/cover;position:relative;flex:none}
+.sw.act2{border-color:var(--gold);box-shadow:0 0 0 3px #ffc84555}
+.sw.out{filter:grayscale(1) brightness(.5)}
+.sw .r{position:absolute;right:-4px;bottom:-4px;font-size:15px}
+.sw.hidden{display:none}
+.mini{white-space:nowrap;border:2px solid var(--gold);border-radius:12px;background:#2a1d40;color:#fff;font:inherit;font-size:14px;padding:6px 10px;margin-left:auto}
+/* okna */
+.win{position:absolute;left:10px;right:10px;top:calc(env(safe-area-inset-top) + 50px);bottom:calc(env(safe-area-inset-bottom) + 12px);background:linear-gradient(#3a2a55,#1e1433);border:3px solid var(--gold);border-radius:22px;padding:12px;display:flex;flex-direction:column;box-shadow:0 10px 30px #000a}
+.win h2{margin:0 0 6px;font-size:22px;color:#ffe9a8;display:flex;align-items:center;gap:8px}
+.win .x{margin-left:auto;font-size:22px;background:none;border:0;color:#fff}
+.win .list{overflow:auto;flex:1;display:flex;flex-direction:column;gap:8px;padding-right:2px}
+.it{display:flex;gap:10px;align-items:center;background:#ffffff12;border-radius:14px;padding:8px}
+.it .ic{font-size:30px;width:44px;text-align:center}
+.it img.ic{width:44px;height:44px;object-fit:contain}
+.it .t{flex:1;font-size:15px;line-height:1.15}.it .t small{display:block;color:#d9c8f0;font-size:12px}
+.it button{font:inherit;font-size:14px;border:2px solid var(--ink);border-radius:10px;background:var(--gold);color:var(--ink);padding:6px 10px}
+.it button[disabled]{filter:grayscale(1);opacity:.6}
+.sec{font-size:14px;color:#ffe9a8;margin:6px 2px 0}
+.goldline{font-size:15px;margin-bottom:6px}
+#loading{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#1b1530;font-size:22px;text-align:center}
+#loading .b{width:200px;height:10px;border-radius:6px;background:#0006;margin:10px auto;overflow:hidden}#loading .b i{display:block;height:100%;width:0;background:var(--gold)}
+.title{font-size:34px;color:#ffe9a8;-webkit-text-stroke:1px var(--ink);text-shadow:0 3px 0 var(--ink)}
+.bigbtn{font:inherit;font-size:22px;border:3px solid var(--ink);border-radius:18px;background:linear-gradient(#fff3c4,#ffc845);color:var(--ink);padding:10px 26px;box-shadow:0 5px 0 #0007;margin:6px}
+</style>
+</head>
+<body>
+<canvas id="map"></canvas>
+<div class="hud" id="hud">
+  <div class="pill"><span class="lvl" id="lvl">Úr. 1</span><div class="xpbar"><i id="xpb"></i></div></div>
+  <div class="pill">🪙 <span id="gold">0</span></div>
+  <div class="faces" id="faces"></div>
+</div>
+<div class="quest" id="quest"><small id="qhead">ÚKOL</small><span id="qtext"></span></div>
+<button class="fab" id="btnMap" aria-label="Celá mapa">🗺️</button>
+<button class="fab" id="btnBag" aria-label="Batoh">🎒</button>
+<div class="toast" id="toast"></div>
+
+<div class="ov" id="cut"><div class="speed"></div><div class="stage" id="cutStage"></div>
+  <div class="box"><div class="name" id="cutName"></div><div id="cutText"></div><div class="next">ťukni ▸</div></div></div>
+
+<div class="ov" id="battle">
+  <div class="scene" id="scene">
+    <div class="card" id="eCard"><div class="n"><span id="eName"></span><span id="eLvl"></span></div><div class="bar"><i id="eHp"></i></div><div class="hpt" id="eHpt"></div><div class="weak" id="eWeak"></div></div>
+    <img class="mon idle" id="monImg" alt="">
+    <img class="boy idle" id="boyImg" alt="">
+    <div class="card" id="bCard"><div class="n"><span id="bName"></span><span id="bRole"></span></div><div class="bar"><i id="bHp"></i></div><div class="hpt" id="bHpt"></div></div>
+    <canvas class="fx" id="fx"></canvas><div class="flash" id="flash"></div>
+  </div>
+  <div class="panel">
+    <div class="msg" id="bMsg"></div>
+    <div id="bActs"></div>
+    <div class="row" id="bSw"></div>
+  </div>
+</div>
+
+<div class="ov" id="winOv"><div class="win" id="win"></div></div>
+
+<div id="loading"><div><div class="title">Hrdinové<br>Kouzelné Letné</div><div class="b"><i id="lb"></i></div><div id="lt">Načítám…</div></div></div>
+
+<script>
+'use strict';
+// ====================== DATA ======================
+const A = 'assets/';
+let META;
+const POI = {   // souřadnice v metrech (systém mapy)
+  start:   {x:197, y:58, name:'Kostel sv. Klimenta'},
+  home:    {x:270, y:124, name:'Pevnost Kolařík', icon:'🏯', sub:'Dukelských hrdinů 15'},
+  expo:    {x:58,  y:168, name:'Expo 58', icon:'🛸', sub:'Kouzelný stánek'},
+  zabka:   {x:-58, y:-24, name:'Žabka', icon:'🐸', sub:'Letohradská × Kamenická'},
+  hrad:    {x:112, y:-46, name:'Hrad Letohrad (škola)', icon:'🏰', sub:'Christian a paní ředitelka Magda'},
+};
+const MONS = {
+  bludicka:{name:'Světlinka',f:1,kind:'fight',type:'spirit',hp:70,lvl:1,x:228,y:80,bg:'bg_kostel',gold:35,xp:60,
+    intro:'„Pojď za mnou… tudy je to kratší… hihi!“',
+    moves:[{n:'Studený plamen',d:10,w:3},{n:'Oslnění',eff:'skip',w:1},{n:'Bludný kruh',eff:'confuse',w:1}],
+    loot:{id:'lucernicka',n:'Lucernička',ic:'🏮'}},
+  vlk:{name:'Šerošák',kind:'fight',type:'beast',hp:120,lvl:2,x:-40,y:176,bg:'bg_sady',gold:40,xp:60,
+    intro:'„Vrrr… Tyhle sady patří stínům!“',
+    moves:[{n:'Kousnutí',d:15,w:3},{n:'Vytí',eff:'weak',w:1},{n:'Stínový skok',eff:'dodge',w:1}],
+    loot:{id:'drapek',n:'Stínový drápek',ic:'🐾'}},
+  vodnik:{name:'Kapitán Šplouch',kind:'riddle',hp:3,lvl:2,x:150,y:276,bg:'bg_vltava_breh',gold:50,xp:70,pen:15,
+    intro:'„Přes můj břeh nepřejdete, dokud nerozlousknete moje hádanky. Tři správně a pustím vás!“',
+    q:[['Čím víc z ní bereš, tím je větší. Co je to?',['díra','hrnec','stín'],0],
+       ['Mám řeky bez vody, města bez domů a lesy bez stromů. Co jsem?',['sen','mapa','obraz'],1],
+       ['Kolik je 7 + 7 ÷ 7 + 7 × 7 − 7?',['56','14','50'],2],
+       ['Co jde nahoru i dolů, a přitom se ani nehne?',['výtah','schody','teplota'],1],
+       ['Táta vodník má tři syny: Kap, Lap a…?',['Šplouch','Hap','Cap'],0],
+       ['Co má vodník v hrníčcích, ale nemá to váhu?',['duše','vodu','čaj'],0]],
+    loot:{id:'hrnek',n:'Vodníkův hrnek',ic:'🫖'}},
+  chrlic:{name:'Gargo',kind:'riddle',hp:3,lvl:3,x:392,y:-70,bg:'bg_kostel',gold:60,xp:80,pen:18,
+    intro:'„Hm. Další nevzdělanci. Projdete, jen když prokážete, že vám to myslí.“',
+    q:[['Tramvaj 1 jezdí každých 6 minut, tramvaj 8 každé 4 minuty. Teď odjely spolu. Za kolik minut zase odjedou spolu?',['10','12','24'],1],
+       ['Doplň řadu: 2, 6, 12, 20, 30, …',['40','36','42'],2],
+       ['Když mě vyslovíš, zmizím. Co jsem?',['ticho','tajemství','stín'],0],
+       ['Skřet Bum je vyšší než Fuk. Fuk je vyšší než Ťap. Kdo je nejmenší?',['Bum','Ťap','Fuk'],1],
+       ['Co má klávesy, ale neodemkne žádné dveře?',['zámečník','klavír','mapa'],1],
+       ['Kolik měsíců v roce má 28 dní?',['1','2','všech 12'],2]],
+    loot:{id:'pamet',n:'Kamenná paměť',ic:'🗿'}},
+  kral:{name:'Čenich II.',kind:'joke',hp:3,lvl:2,x:172,y:146,bg:'bg_sklep',gold:45,xp:60,pen:20,
+    intro:'„Ticho, poddaní! Předvedu vám svůj humor. A vy ho ohodnotíte. Spravedlivě!“',
+    j:[['Jdu po Skalecké, potkám kočku. Kočka říká: Mňau. Já říkám: Sbohem.',0],
+       ['Proč krysy nehrají karty? Kočka by měla eso v tlapce.',1],
+       ['Proč šla myš do posilovny? Aby z ní byla krysa.',2],
+       ['Jak se jmenuje krysa, která umí kouzlit? Hokus-pokus-sýrus!',2],
+       ['Moje babička byla tak stará krysa, že pamatovala, když byla Vltava ještě potůček.',3]],
+    loot:{id:'korunka',n:'Plechová korunka',ic:'👑'}},
+  tramvaj:{name:'Morous Tramvajdák',kind:'joke',hp:3,lvl:3,x:284,y:-80,noSnap:1,bg:'bg_nabrezi',gold:55,xp:75,pen:20,exact:true,
+    intro:'„Cink cink! Rozesmějte mě, nebo vás přejedu! …Teda vedle vás. Mám koleje.“',
+    j:[['Proč jsem smutný? Pořád mě někdo nechává na konečné.',1],
+       ['Pantograf říká kolejím: Vy jste ale placaté! Koleje: A ty pořád visíš na drátě!',2],
+       ['Revizor se ptá: Proč jste tak bledý? – Neviděl jsem slunce od konečné v roce 1998.',2],
+       ['Víš, proč tramvaj nikdy neprohraje závod? Protože má vždycky přednost.',3],
+       ['…Cink. (jen zazvoní a dlouze čeká)',4]],
+    loot:{id:'jizdenka',n:'Jízdenka na Kouzelnou linku',ic:'🎫'}},
+};
+const AURA = ['1','10','100','1 000','∞'];
+const BOYS = [
+  {id:'fanda',name:'Fanda',role:'Mág',ic:'✨',cls:'mag',img:'char_fanda_mag',hp:60,
+   sk:[{n:'Jiskra',t:'dmg',d:12,el:'magic',h:'kouzelný útok'},{n:'Ochranné kouzlo',t:'shield',v:.3,h:'ztlumí další zásah'}]},
+  {id:'mata',name:'Máťa',role:'Logik',ic:'🧠',cls:'log',img:'char_mata_logik',hp:55,
+   sk:[{n:'Analýza',t:'focus',h:'další zásah ×1,6'},{n:'Hod knihou',t:'dmg',d:8,el:'phys',h:'slabší útok'}]},
+  {id:'jasa',name:'Jáša',role:'Silák',ic:'💪',cls:'sil',img:'char_jasa_silak',hp:75,
+   sk:[{n:'Úder',t:'dmg',d:14,el:'phys',h:'silný útok'},{n:'Blok',t:'shield',v:.5,h:'půlka zranění'}]},
+  {id:'niky',name:'Niky',role:'Vtipař',ic:'😂',cls:'vti',img:'char_niky_vtipar',hp:60,
+   sk:[{n:'Vtípek',t:'stun',p:.45,h:'příšera se může smát'},{n:'Konfety',t:'dmg',d:7,el:'phys',h:'slabší útok'}]},
+];
+const FOOD = [
+  {id:'rohlik',n:'Rohlík',ic:'🥐',heal:10,cost:5},
+  {id:'voda',n:'Voda',ic:'💧',heal:5,cost:4,h:'+5 HP, zruší zmatení'},
+  {id:'susenka',n:'Sušenka',ic:'🍪',heal:15,cost:8},
+  {id:'haribo',n:'Pytlík Haribo',ic:'🐻',heal:25,cost:12},
+  {id:'cola',n:'Coca-Cola',ic:'🥤',heal:0,cost:10,h:'v souboji: tah navíc'},
+  {id:'pizza',n:'Magická pizza',ic:'🍕',heal:999,cost:40,h:'plné HP celé partě'},
+];
+const LVLXP = 100;
+
+// ====================== STAV ======================
+const defState = () => ({step:0, gold:0, xp:0, joined:false, inv:{}, beat:{}, loot:{}, up:{fanda:0,mata:0,jasa:0,niky:0},
+  hp:{fanda:60,mata:55,jasa:75,niky:60}, px:POI.start.x, py:POI.start.y, expoGift:false});
+let S = load() || defState();
+try { window.claude?.hot?.snapshot(() => S); } catch(e) {}
+function save(){ try{ localStorage.setItem('hkl_v2', JSON.stringify(S)); }catch(e){} }
+function load(){ try{ const s = localStorage.getItem('hkl_v2'); return s ? JSON.parse(s) : null; }catch(e){ return null; } }
+const level = () => 1 + Math.floor(S.xp / LVLXP);
+const maxHp = b => b.hp + (level() - 1) * 8;
+const party = () => S.joined ? BOYS : [BOYS[0]];
+
+// ====================== NAČÍTÁNÍ ======================
+const IMG = {};
+const LIST = ['map','party_map_down','party_map_up','party_map_idle','fanda_map_idle','npc_zabka_obchod','hero_mag_portrait','skola_car_a_kouzel_magda',
+  'char_fanda_mag','char_mata_logik','char_jasa_silak','char_niky_vtipar',
+  'lm_expo58','lm_kolarik','lm_letohrad',
+  ...Object.keys(MONS).map(k => 'mon_' + k + '_map')];
+function loadImg(n){ return new Promise(r => { const i = new Image(); i.onload = () => { IMG[n] = i; r(); }; i.onerror = () => r(); i.src = A + n + '.webp'; }); }
+let walk, gw, gh;
+async function boot(){
+  META = await (await fetch(A + 'meta.json')).json();
+  let done = 0; const lb = document.getElementById('lb');
+  await Promise.all(LIST.map(n => loadImg(n).then(() => { done++; lb.style.width = (done / LIST.length * 100) + '%'; })));
+  // mřížka chůze
+  await new Promise(r => { const i = new Image(); i.onload = () => {
+    const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const g = c.getContext('2d'); g.drawImage(i, 0, 0);
+    const d = g.getImageData(0, 0, i.width, i.height).data; gw = i.width; gh = i.height; walk = new Uint8Array(gw * gh);
+    for (let k = 0; k < gw * gh; k++) walk[k] = d[k * 4] > 127 ? 1 : 0; r(); }; i.src = A + 'walk.png'; });
+  // přichytit body na chodník
+  for (const p of [...Object.values(POI), ...Object.values(MONS)]) { if (p.noSnap) continue; const c = snap(p.x, p.y); p.x = c.x; p.y = c.y; }
+  if (S.step <= 1 && !S.movedOnce) { S.px = POI.start.x; S.py = POI.start.y; }
+  document.getElementById('lt').innerHTML = '<button class="bigbtn" id="go">' + (S.step > 0 ? '▶ Pokračovat' : '▶ Hrát') + '</button>' + (S.step > 0 ? '<br><button class="bigbtn" id="new" style="font-size:16px">Nová hra</button>' : '');
+  document.getElementById('go').onclick = start;
+  const nb = document.getElementById('new'); if (nb) nb.onclick = () => { S = defState(); save(); start(); };
+}
+function start(){
+  document.getElementById('loading').style.display = 'none';
+  resize(); cam.x = wx(S.px); cam.y = wy(S.py); cam.z = followZ();
+  refreshHud(); setQuest(); requestAnimationFrame(loop);
+  if (S.step === 0) playCut(CUT.intro, () => { S.step = 1; save(); setQuest(); toast('Ťukni na mapu, kam má Fanda jít'); });
+}
+
+// ====================== SOUŘADNICE ======================
+const wx = x => (x - META.X0) * META.S, wy = y => (y - META.Y0) * META.S;     // metry → px mapy
+const mx = X => X / META.S + META.X0, my = Y => Y / META.S + META.Y0;          // px mapy → metry
+const cellOf = (x, y) => [Math.floor((x - META.X0) / META.CELL), Math.floor((y - META.Y0) / META.CELL)];
+const cellC = (i, j) => ({x: META.X0 + (i + .5) * META.CELL, y: META.Y0 + (j + .5) * META.CELL});
+const ok = (i, j) => i >= 0 && j >= 0 && i < gw && j < gh && walk[j * gw + i];
+function snap(x, y){ let [i, j] = cellOf(x, y); if (ok(i, j)) return {x, y};
+  for (let r = 1; r < 40; r++) for (let dj = -r; dj <= r; dj++) for (let di = -r; di <= r; di++) {
+    if (Math.max(Math.abs(di), Math.abs(dj)) !== r) continue; if (ok(i + di, j + dj)) return cellC(i + di, j + dj); }
+  return {x, y}; }
+
+// ====================== A* ======================
+function astar(sx, sy, tx, ty){
+  let [si, sj] = cellOf(sx, sy); let [ti, tj] = cellOf(tx, ty);
+  if (!ok(ti, tj)) { const c = snap(tx, ty); [ti, tj] = cellOf(c.x, c.y); }
+  if (!ok(si, sj)) { const c = snap(sx, sy); [si, sj] = cellOf(c.x, c.y); }
+  const N = gw * gh, g = new Float32Array(N).fill(1e9), from = new Int32Array(N).fill(-1), closed = new Uint8Array(N);
+  const heap = []; const push = (k, f) => { heap.push([f, k]); let i = heap.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; } } return top; };
+  const s = sj * gw + si, t = tj * gw + ti; g[s] = 0; push(s, 0);
+  const H = (i, j) => Math.hypot(i - ti, j - tj);
+  while (heap.length) { const [, k] = pop(); if (closed[k]) continue; closed[k] = 1; if (k === t) break;
+    const i = k % gw, j = (k / gw) | 0;
+    for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) { if (!di && !dj) continue; const ni = i + di, nj = j + dj; if (!ok(ni, nj)) continue;
+      if (di && dj && (!ok(i + di, j) || !ok(i, j + dj))) continue; const nk = nj * gw + ni, c = g[k] + (di && dj ? 1.414 : 1);
+      if (c < g[nk]) { g[nk] = c; from[nk] = k; push(nk, c + H(ni, nj)); } } }
+  if (from[t] < 0 && s !== t) return null;
+  const path = []; let k = t; while (k >= 0 && k !== s) { path.push(cellC(k % gw, (k / gw) | 0)); k = from[k]; } path.reverse();
+  // vyhlazení (line of sight)
+  const out = []; let a = {x: sx, y: sy};
+  const los = (p, q) => { const n = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y) / (META.CELL * .5)); for (let u = 1; u < n; u++) { const x = p.x + (q.x - p.x) * u / n, y = p.y + (q.y - p.y) * u / n; const [i, j] = cellOf(x, y); if (!ok(i, j)) return false; } return true; };
+  let idx = 0; while (idx < path.length) { let best = idx; for (let k2 = path.length - 1; k2 > idx; k2--) if (los(a, path[k2])) { best = k2; break; } out.push(path[best]); a = path[best]; idx = best + 1; }
+  return out;
+}
+
+// ====================== MAPA – VYKRESLOVÁNÍ ======================
+const cv = document.getElementById('map'), ctx = cv.getContext('2d');
+let DPR = 1, VW = 0, VH = 0;
+const cam = {x: 0, y: 0, z: .8, tz: null, tx: null, ty: null, free: 0, overview: false};
+function resize(){ DPR = Math.min(2.5, window.devicePixelRatio || 1); VW = innerWidth; VH = innerHeight; cv.width = VW * DPR; cv.height = VH * DPR; }
+addEventListener('resize', resize);
+const followZ = () => Math.max(.55, Math.min(1.1, VW / (140 * META.S)));
+const fitZ = () => Math.min(VW / (IMG.map.width), (VH - 120) / IMG.map.height);
+let path = [], pending = null, walking = false, tAnim = 0, facing = 1, dirUp = false;
+const SPEED = 24; // m/s (herní)
+function loop(ts){
+  const dt = Math.min(.05, (ts - (loop.t || ts)) / 1000); loop.t = ts; tAnim += dt;
+  if (!document.querySelector('.ov.show')) { stepWalk(dt); updHint(dt); }
+  // kamera
+  const tz = cam.overview ? fitZ() : (cam.tz || followZ());
+  cam.z += (tz - cam.z) * Math.min(1, dt * 6);
+  if (cam.overview) { cam.x += (IMG.map.width / 2 - cam.x) * Math.min(1, dt * 6); cam.y += (IMG.map.height / 2 + 30 / cam.z - cam.y) * Math.min(1, dt * 6); }
+  else if (cam.free > 0) cam.free -= dt;
+  else { cam.x += (wx(S.px) - cam.x) * Math.min(1, dt * 4); cam.y += (wy(S.py) - cam.y) * Math.min(1, dt * 4); }
+  clampCam(); draw(); requestAnimationFrame(loop);
+}
+function clampCam(){ if (cam.overview) return; const hw = VW / 2 / cam.z, hh = VH / 2 / cam.z;
+  cam.x = Math.max(hw, Math.min(IMG.map.width - hw, cam.x)); cam.y = Math.max(hh - 40 / cam.z, Math.min(IMG.map.height - hh + 60 / cam.z, cam.y)); }
+const toScreen = (X, Y) => [(X - cam.x) * cam.z + VW / 2, (Y - cam.y) * cam.z + VH / 2];
+const toWorld = (sx, sy) => [(sx - VW / 2) / cam.z + cam.x, (sy - VH / 2) / cam.z + cam.y];
+function draw(){
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.fillStyle = '#1b1530'; ctx.fillRect(0, 0, VW, VH);
+  ctx.save(); ctx.translate(VW / 2, VH / 2); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y);
+  ctx.drawImage(IMG.map, 0, 0);
+  // trasa
+  if (path.length) { ctx.setLineDash([4, 12]); ctx.lineCap = 'round'; ctx.lineWidth = 7 / cam.z * 1.2; ctx.strokeStyle = '#2b1d2ecc'; tracePath(); ctx.stroke();
+    ctx.lineWidth = 4 / cam.z * 1.2; ctx.strokeStyle = '#7dff9a'; tracePath(); ctx.stroke(); ctx.setLineDash([]);
+    const e = path[path.length - 1]; ring(wx(e.x), wy(e.y), 10 + 3 * Math.sin(tAnim * 6), '#7dff9a'); }
+  const items = [];
+  for (const [k, p] of Object.entries(POI)) if (k !== 'start' && poiVisible(k)) items.push({y: p.y, f: () => drawPoi(k, p)});
+  for (const [k, m] of Object.entries(MONS)) if (monVisible(k)) items.push({y: m.y, f: () => drawMon(k, m)});
+  items.push({y: S.py, f: drawPlayer});
+  items.sort((a, b) => a.y - b.y).forEach(i => i.f());
+  ctx.restore();
+  if (cam.overview) { ctx.save(); ctx.font = '800 15px Baloo, sans-serif'; ctx.textAlign = 'center'; ctx.fillStyle = '#ffe9a8';
+    ctx.fillText('🗺️ Celá mapa · ťukni na místo pro přiblížení', VW / 2, 86); ctx.restore(); }
+  drawHint();
+}
+let hintPath = [], hintDirty = 1, hintT = 0;
+function updHint(dt){ hintT -= dt; if (!hintDirty && hintT > 0) return; hintT = .8; hintDirty = 0;
+  const t = questTarget(); hintPath = t ? (astar(S.px, S.py, t.x, t.y) || []) : []; }
+function drawHintPath(){ if (!hintPath.length || cam.overview && false) return;
+  ctx.save(); ctx.setLineDash([0.1, 9 / Math.max(cam.z, .35)]); ctx.lineCap = 'round';
+  ctx.lineWidth = 9 / Math.max(cam.z, .35); ctx.strokeStyle = '#2b1d2e99'; ctx.beginPath(); ctx.moveTo(wx(S.px), wy(S.py)); for (const p of hintPath) ctx.lineTo(wx(p.x), wy(p.y)); ctx.stroke();
+  ctx.lineWidth = 6 / Math.max(cam.z, .35); ctx.strokeStyle = '#ffc845'; ctx.lineDashOffset = -tAnim * 18; ctx.stroke(); ctx.restore(); }
+function tracePath(){ ctx.beginPath(); ctx.moveTo(wx(S.px), wy(S.py)); for (const p of path) ctx.lineTo(wx(p.x), wy(p.y)); }
+function ring(X, Y, r, c){ ctx.beginPath(); ctx.ellipse(X, Y, r * 1.4, r * .6, 0, 0, 7); ctx.strokeStyle = c; ctx.lineWidth = 3; ctx.stroke(); }
+function shadow(X, Y, w){ ctx.beginPath(); ctx.ellipse(X, Y, w, w * .35, 0, 0, 7); ctx.fillStyle = '#2b1d2e55'; ctx.fill(); }
+const SPR_H = 26 * 3.4; // výška postavy v px mapy
+const LMS = [ // ilustrace budov: střed spodní hrany půdorysu (m), šířka (m)
+  {img:'lm_kolarik', x:252, y:140, w:58},
+  {img:'lm_letohrad', x:91, y:22, w:92},
+  {img:'lm_expo58', x:60, y:212, w:86},
+];
+function drawLm(l){ const im = IMG[l.img]; if (!im) return; const w = l.w * META.S, h = im.height / im.width * w; ctx.drawImage(im, wx(l.x) - w / 2, wy(l.y) - h, w, h); }
+const ovK = () => cam.overview ? Math.max(1, .38 / cam.z) : 1;
+function drawPlayer(){
+  const X = wx(S.px), Y = wy(S.py);
+  let img; if (!S.joined) img = IMG.fanda_map_idle; else img = walking ? (dirUp ? IMG.party_map_up : IMG.party_map_down) : IMG.party_map_idle;
+  const h = (S.joined ? SPR_H * 1.0 : SPR_H * .95) * ovK(), w = img.width / img.height * h;
+  const bob = walking ? Math.abs(Math.sin(tAnim * 12)) * 5 : Math.sin(tAnim * 2.5) * 1.5;
+  shadow(X, Y, w * .45);
+  ctx.save(); ctx.translate(X, Y - bob); if (facing < 0 && S.joined) ctx.scale(-1, 1);
+  ctx.drawImage(img, -w / 2, -h, w, h); ctx.restore();
+}
+function label(X, Y, txt, sub, hot){
+  const fs = (cam.overview ? 10 : 12) / cam.z; ctx.save(); ctx.font = `800 ${fs}px Baloo, sans-serif`;
+  const w = ctx.measureText(txt).width + fs * 1.2; const h = fs * 1.6;
+  ctx.fillStyle = hot ? '#ffc845' : '#2a1d40e8'; ctx.strokeStyle = hot ? '#2b1d2e' : '#ffc845'; ctx.lineWidth = 2 / cam.z;
+  rr(X - w / 2, Y - h, w, h, h / 2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = hot ? '#2b1d2e' : '#fff8e6'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, X, Y - h / 2 + fs * .05);
+  ctx.restore();
+}
+function rr(x, y, w, h, r){ ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+function poiVisible(k){ if (k === 'home') return true; if (k === 'expo') return S.step >= 3; return S.step >= 4; }
+function monVisible(k){ return S.joined && S.step >= 3 && !S.beat[k]; }
+function drawPoi(k, p){
+  const X = wx(p.x), Y = wy(p.y), tgt = questTarget(), hot = tgt && tgt.k === k;
+  const s = (1 + (hot ? .12 * Math.sin(tAnim * 5) : 0)) * ovK();
+  ctx.save(); ctx.translate(X, Y); ctx.scale(s, s);
+  if (k === 'zabka') { const im = IMG.npc_zabka_obchod, h = 20 * 3.4 * (k === 'zabka' ? .8 : 1), w = im.width / im.height * h; shadow(0, 0, w * .4); ctx.drawImage(im, -w / 2, -h, w, h); }
+  else { ctx.font = `${44}px serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; shadow(0, 0, 18); ctx.fillText(p.icon, 0, 4); }
+  ctx.restore();
+  label(X, Y - (k === 'zabka' ? 58 : 50) * ovK(), p.name, p.sub, hot);
+}
+function drawMon(k, m){
+  const X = wx(m.x), Y = wy(m.y), im = IMG['mon_' + k + '_map']; if (!im) return;
+  const h = 22 * 3.4 * ovK(), w = im.width / im.height * h, f = Math.sin(tAnim * 2 + m.x) * 3;
+  ctx.save(); ctx.beginPath(); ctx.ellipse(X, Y, w * .5, w * .18, 0, 0, 7); const g = ctx.createRadialGradient(X, Y, 2, X, Y, w * .5);
+  g.addColorStop(0, '#9b7edecc'); g.addColorStop(1, '#9b7ede00'); ctx.fillStyle = g; ctx.fill(); ctx.restore();
+  ctx.drawImage(im, X - w / 2, Y - h - f, w, h);
+  const hot = questTarget() && questTarget().k === k;
+  label(X, Y - h - 6, m.name + ' · úr. ' + m.lvl, '', hot);
+}
+
+// ====================== NÁPOVĚDA (šipka) ======================
+function questTarget(){
+  if (S.step === 1) return {k:'home', ...POI.home};
+  if (S.step === 2) return {k:'home', ...POI.home};
+  if (S.step === 3) return {k:'expo', ...POI.expo};
+  if (S.step >= 4) {
+    if (level() >= 5) return {k:'hrad', ...POI.hrad};
+    let best = null, bd = 1e9; for (const [k, m] of Object.entries(MONS)) { if (S.beat[k]) continue; const d = Math.hypot(m.x - S.px, m.y - S.py); if (d < bd) { bd = d; best = {k, ...m}; } }
+    return best || {k:'hrad', ...POI.hrad};
+  }
+  return null;
+}
+function drawHint(){
+  const t = questTarget(); if (!t) return;
+  const [sx, sy] = toScreen(wx(t.x), wy(t.y) - 30); const m = 46, top = 70, bot = VH - 90;
+  const dist = Math.round(Math.hypot(t.x - S.px, t.y - S.py));
+  if (sx > m && sx < VW - m && sy > top && sy < bot) {
+    if (cam.overview) return; // na přehledu se cíl jen pulzně zvýrazní
+    ctx.save(); ctx.translate(sx, sy - 52 - 6 * Math.abs(Math.sin(tAnim * 4)));
+    ctx.beginPath(); ctx.moveTo(-10, -12); ctx.lineTo(10, -12); ctx.lineTo(0, 2); ctx.closePath();
+    ctx.fillStyle = '#ffc845'; ctx.strokeStyle = '#2b1d2e'; ctx.lineWidth = 3; ctx.fill(); ctx.stroke(); ctx.restore(); return;
+  }
+  const cx = VW / 2, cy = (top + bot) / 2, ang = Math.atan2(sy - cy, sx - cx);
+  const kx = (VW / 2 - m) / Math.abs(Math.cos(ang) || 1e-6), ky = ((bot - top) / 2 - 10) / Math.abs(Math.sin(ang) || 1e-6), k = Math.min(kx, ky);
+  const ex = cx + Math.cos(ang) * k, ey = cy + Math.sin(ang) * k;
+  ctx.save(); ctx.translate(ex, ey); ctx.globalAlpha = .92;
+  ctx.beginPath(); ctx.arc(0, 0, 22, 0, 7); ctx.fillStyle = '#2a1d40'; ctx.fill(); ctx.strokeStyle = '#ffc845'; ctx.lineWidth = 3; ctx.stroke();
+  ctx.rotate(ang); ctx.beginPath(); ctx.moveTo(30, 0); ctx.lineTo(18, -9); ctx.lineTo(18, 9); ctx.closePath(); ctx.fillStyle = '#ffc845'; ctx.fill(); ctx.rotate(-ang);
+  ctx.font = '20px serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t.icon || '⚔️', 0, 1);
+  ctx.font = '800 11px Baloo, sans-serif'; ctx.fillStyle = '#fff8e6'; ctx.fillText(dist + ' m', 0, 32);
+  ctx.restore();
+}
+
+// ====================== CHŮZE ======================
+function stepWalk(dt){
+  if (!path.length) { if (walking) { walking = false; arrive(); } return; }
+  walking = true; let left = SPEED * dt;
+  while (left > 0 && path.length) { const p = path[0], dx = p.x - S.px, dy = p.y - S.py, d = Math.hypot(dx, dy);
+    if (Math.abs(dx) > .3) facing = dx > 0 ? 1 : -1; dirUp = dy < -Math.abs(dx) * .3;
+    if (d <= left) { S.px = p.x; S.py = p.y; path.shift(); left -= d; } else { S.px += dx / d * left; S.py += dy / d * left; left = 0; } }
+  // setkání s příšerou na cestě
+  for (const [k, m] of Object.entries(MONS)) if (monVisible(k) && pending === k && Math.hypot(m.x - S.px, m.y - S.py) < 14) { path = []; walking = false; pending = null; startBattle(k); return; }
+}
+function goTo(x, y, target){ S.movedOnce = 1; const p = astar(S.px, S.py, x, y); if (!p) { toast('Tam se nedá dojít'); return; } path = p; pending = target || null; cam.free = 0; }
+function arrive(){
+  save();
+  const near = (p, r) => Math.hypot(p.x - S.px, p.y - S.py) < r;
+  if (pending && MONS[pending]) { const k = pending; pending = null; if (near(MONS[k], 18)) startBattle(k); return; }
+  if ((S.step === 1 || S.step === 2) && near(POI.home, 14)) {
+    S.step = 2; playCut(CUT.home, () => { S.joined = true; S.step = 3; healAll(); save(); setQuest(); refreshHud(); toast('Parta je kompletní! 🎉'); }); return; }
+  if (near(POI.expo, 14) && S.step >= 3) { if (S.step === 3) playCut(CUT.expo, () => { S.step = 4; if (!S.expoGift) { S.expoGift = true; S.gold += 30; addInv('rohlik', 2); } save(); setQuest(); refreshHud(); toast('Dárek: 30 🪙 a 2× 🥐'); });
+    else openExpo(); pending = null; return; }
+  if (S.step >= 4 && near(POI.zabka, 14)) { openZabka(); pending = null; return; }
+  if (S.step >= 4 && near(POI.hrad, 14)) { pending = null;
+    if (level() < 5) toast('🏰 Brána je zamčená. Potřebujete úroveň 5 (teď ' + level() + ').');
+    else playCut(CUT.hrad, () => {}); return; }
+}
+
+// ====================== VSTUP ======================
+const ptrs = new Map(); let gest = null;
+cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, t: performance.now()});
+  if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; gest = {d: Math.hypot(a.x - b.x, a.y - b.y), z: cam.z}; } });
+cv.addEventListener('pointermove', e => { const p = ptrs.get(e.pointerId); if (!p) return; const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY;
+  if (ptrs.size === 2 && gest) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); cam.tz = Math.max(.35, Math.min(1.6, gest.z * d / gest.d)); cam.free = 4; cam.overview = false; btnMap.classList.remove('on'); return; }
+  if (Math.hypot(p.x - p.sx, p.y - p.sy) > 8) { cam.x -= dx / cam.z; cam.y -= dy / cam.z; if (!cam.overview) cam.free = 3; } });
+cv.addEventListener('pointerup', e => { const p = ptrs.get(e.pointerId); ptrs.delete(e.pointerId); if (ptrs.size < 2) gest = null; if (!p) return;
+  if (Math.hypot(p.x - p.sx, p.y - p.sy) < 10 && performance.now() - p.t < 400) tap(e.clientX, e.clientY); });
+cv.addEventListener('wheel', e => { cam.tz = Math.max(.35, Math.min(1.6, (cam.tz || cam.z) * (e.deltaY < 0 ? 1.1 : .9))); cam.free = 4; }, {passive: true});
+function tap(sx, sy){
+  if (S.step === 0) return;
+  const [X, Y] = toWorld(sx, sy); const x = mx(X), y = my(Y);
+  if (cam.overview) { cam.overview = false; btnMap.classList.remove('on'); cam.tz = null; cam.x = X; cam.y = Y; cam.free = 2.5; return; }
+  // klik na objekt?
+  let hit = null, hd = 1e9;
+  for (const [k, m] of Object.entries(MONS)) if (monVisible(k)) { const d = Math.hypot(m.x - x, (m.y - 10) - y); if (d < 16 && d < hd) { hd = d; hit = {k, x: m.x, y: m.y, mon: 1}; } }
+  for (const [k, p] of Object.entries(POI)) if (k !== 'start' && poiVisible(k)) { const d = Math.hypot(p.x - x, (p.y - 8) - y); if (d < 16 && d < hd) { hd = d; hit = {k, x: p.x, y: p.y}; } }
+  if (hit) { goTo(hit.x, hit.y, hit.mon ? hit.k : null); if (Math.hypot(hit.x - S.px, hit.y - S.py) < 14) arriveSoon(hit); return; }
+  goTo(x, y);
+}
+function arriveSoon(hit){ path = []; if (hit.mon) startBattle(hit.k); else { walking = false; arrive(); } }
+const btnMap = document.getElementById('btnMap');
+btnMap.onclick = () => { cam.overview = !cam.overview; btnMap.classList.toggle('on', cam.overview); if (!cam.overview) { cam.tz = null; cam.free = 0; } };
+document.getElementById('btnBag').onclick = () => openBag();
+
+// ====================== HUD / ÚKOLY ======================
+function refreshHud(){
+  document.getElementById('lvl').textContent = 'Úr. ' + level();
+  document.getElementById('xpb').style.width = (S.xp % LVLXP) + '%';
+  document.getElementById('gold').textContent = S.gold;
+  document.getElementById('faces').innerHTML = party().map(b => { const mh = maxHp(b), h = S.hp[b.id];
+    return `<div class="face ${h <= 0 ? 'out' : ''}" style="background-image:url(${A}${b.img}.webp);background-position:50% 12%;background-size:160%"><b><i style="width:${h / mh * 100}%"></i></b></div>`; }).join('');
+}
+function setQuest(){ hintDirty = 1;
+  const q = document.getElementById('qtext'), h = document.getElementById('qhead');
+  const T = {
+    1: ['PROLOG · NAJDI SVÉ BRATRY', 'Dojdi do Pevnosti Kolařík – žlutý rohový dům v Dukelských hrdinů 15 🏯. Jdi po zlatých tečkách.'],
+    2: ['PROLOG', 'Zavolej na bratry v Pevnosti Kolařík'],
+    3: ['ÚKOL · EXPO 58', 'Dojděte do Kouzelného stánku Expo 58 v Letenských sadech 🎪'],
+  };
+  let t = T[S.step];
+  if (S.step >= 4) { const left = Object.keys(MONS).filter(k => !S.beat[k]).length;
+    t = level() >= 5 ? ['FINÁLE', 'Jste dost silní! Hrad Letohrad (škola) čeká 🏰'] : ['VYSKILLUJ SE · úroveň ' + level() + ' / 5', `Porazte příšery na Letné (zbývá ${left}). Jídlo v Žabce 🐸, vylepšení v Expu 🛸`]; }
+  if (!t) t = ['', '']; h.textContent = t[0]; q.textContent = t[1];
+}
+let toastT; function toast(s){ const t = document.getElementById('toast'); t.textContent = s; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+function healAll(){ for (const b of BOYS) S.hp[b.id] = maxHp(b); }
+function addInv(id, n){ S.inv[id] = (S.inv[id] || 0) + n; }
+
+// ====================== CUTSCÉNY ======================
+const CUT = {
+  intro:[
+    {img:null, name:'Vypravěč', t:'Letná, kostel sv. Klimenta. Obyčejné sobotní ráno… nebo ne?'},
+    {img:'char_fanda_mag', name:'Fanda', t:'Hm, plazmová koule dneska jiskří nějak divně…'},
+    {img:'hero_mag_portrait', glow:1, shake:1, name:'Vypravěč', t:'Na Letné se probudila stará magie. A vybrala si Fandu.'},
+    {img:'hero_mag_portrait', glow:1, name:'Fanda', t:'Wow… já umím kouzlit?! Na tohle budu potřebovat partu.'},
+    {img:'char_fanda_mag', name:'Fanda', t:'Musím najít svoje bratry. Bydlí v Pevnosti Kolařík – ve žlutém rohovém domě v Dukelských hrdinů 15!'},
+  ],
+  home:[
+    {img:'lm_kolarik', name:'Pevnost Kolařík', t:'Dukelských hrdinů 15. Tady bydlí bratři.'},
+    {img:'char_fanda_mag', shake:1, name:'Fanda', t:'Máťo! Jášo! Niky! Pojďte dolů!'},
+    {img:'char_mata_logik', name:'Máťa', t:'Co se děje? Je sobota…'},
+    {img:'char_fanda_mag', name:'Fanda', t:'Mám nový úkol. A potřebuju celou partu!'},
+    {img:'char_mata_logik', name:'Máťa · 🧠 Logik', t:'Logik. Vymyslím plán.'},
+    {img:'char_jasa_silak', name:'Jáša · 💪 Silák', t:'Silák. Kdo bude otravovat, ten to schytá.'},
+    {img:'char_niky_vtipar', name:'Niky · 😂 Vtipař', t:'Vtipař. Rozesměju i draka.'},
+    {img:'char_fanda_mag', glow:1, name:'Fanda · ✨ Mág', t:'A já jsem Mág. Jdeme zažít dobrodružství na Letné!'},
+    {img:'party_map_idle', name:'Vypravěč', t:'Parta je kompletní! Od teď můžete bojovat s příšerami. Další zastávka: Expo 58 v Letenských sadech.'},
+  ],
+  expo:[
+    {img:'lm_expo58', name:'Žabka', t:'Kvák! Vítejte v Expu 58, nejkouzelnějším pavilonu na Letné!'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'Za každou poraženou příšeru dostanete XP. Když jich nasbíráte dost, postoupíte na vyšší úroveň a budete silnější.'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'Za zlaťáky vám tady vylepším schopnosti. Každý z vás má jinou: Mág kouzlí, Silák mlátí, Logik luští hádanky a Vtipař hodnotí vtipy.'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'Zatím chodíte v civilu. Kostýmy (skiny) a magické předměty si musíte vybojovat, nebo je u mě koupit.'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'Když vám dojdou síly, zajděte do mojí Žabky na rohu Letohradské a Kamenické. Rohlík, Haribo, cola nebo magická pizza vás postaví na nohy.'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'A teď hurá na mapu! Hledejte příšery, sbírejte XP a vyskillujte se na úroveň 5.'},
+    {img:'skola_car_a_kouzel_magda', name:'Žabka', t:'Pak vás čeká hrad Letohrad. Bránu hlídá asistent Christian a uvnitř paní ředitelka Magda, Strážkyně hradu. Hodně štěstí!'},
+  ],
+  hrad:[
+    {img:'lm_letohrad', name:'Hrad Letohrad', t:'Brána se se skřípěním otevírá… Christian a paní ředitelka Magda vás čekají v další verzi hry!'},
+  ],
+};
+let cutQ = null, cutDone = null;
+function playCut(list, done){ cutQ = list.slice(); cutDone = done; path = []; document.getElementById('cut').classList.add('show'); nextCut(); }
+function nextCut(){
+  const el = document.getElementById('cut');
+  if (!cutQ.length) { el.classList.remove('show'); const d = cutDone; cutDone = null; d && d(); return; }
+  const c = cutQ.shift(); const st = document.getElementById('cutStage');
+  st.innerHTML = c.img ? `<img src="${A}${c.img}.webp" class="${c.glow ? 'glow' : ''}">` : '';
+  document.getElementById('cutName').textContent = c.name; document.getElementById('cutText').textContent = c.t;
+  el.classList.remove('shake'); if (c.shake) { void el.offsetWidth; el.classList.add('shake'); }
+}
+document.getElementById('cut').addEventListener('click', nextCut);
+
+// ====================== SOUBOJ ======================
+let B = null;
+const $ = id => document.getElementById(id);
+function startBattle(k){
+  path = []; walking = false; const m = MONS[k];
+  const pt = party(); let act = pt.findIndex(b => S.hp[b.id] > 0); if (act < 0) { act = 0; }
+  B = {k, m, hp: m.hp, act, shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, exactHit: false, extra: 0};
+  $('scene').style.backgroundImage = `url(${A}${m.bg}.webp)`;
+  $('battle').classList.add('show');
+  setMon('idle'); setBoy(); updCards();
+  // nejlepší kluk pro typ
+  const hintRole = m.kind === 'riddle' ? '🧠 Logik' : m.kind === 'joke' ? '😂 Vtipař' : m.type === 'spirit' ? '✨ Mág' : '💪 Silák';
+  $('eWeak').textContent = 'slabina: ' + hintRole;
+  say(m.intro);
+  if (m.kind === 'fight') renderFight(); else renderChallenge(true);
+}
+function cur(){ return party()[B.act]; }
+function setMon(p){ const m = $('monImg'); const src = `${A}mon_${B.k}_${p}.webp`; if (!m.src.endsWith(src)) m.src = src; }
+function setBoy(){ const b = cur(); $('boyImg').src = `${A}${b.img}.webp`; $('boyImg').classList.remove('faint'); }
+function updCards(){
+  const m = B.m; $('eName').textContent = m.name; $('eLvl').textContent = 'úr. ' + m.lvl;
+  if (m.kind === 'fight') { $('eHp').style.width = Math.max(0, B.hp / m.hp * 100) + '%'; $('eHpt').textContent = Math.max(0, B.hp) + ' / ' + m.hp; $('eHp').style.background = B.hp / m.hp < .3 ? 'var(--hpbad)' : 'var(--hp)'; }
+  else { const need = 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.kind === 'riddle' ? 'hádanky ' : 'smích ') + B.progress + ' / ' + need + (m.exact ? ' (aspoň 1 přesně)' : ''); $('eHp').style.background = '#9b7ede'; }
+  const b = cur(), mh = maxHp(b), h = Math.max(0, S.hp[b.id]);
+  $('bName').textContent = b.name; $('bRole').textContent = b.ic + ' ' + b.role;
+  $('bHp').style.width = (h / mh * 100) + '%'; $('bHp').style.background = h / mh < .3 ? 'var(--hpbad)' : 'var(--hp)'; $('bHpt').textContent = h + ' / ' + mh;
+  renderSwitch(); refreshHud();
+}
+function say(h){ $('bMsg').innerHTML = h; }
+function renderSwitch(){
+  const pt = party(); $('bSw').innerHTML = pt.map((b, i) => `<div class="sw ${i === B.act ? 'act2' : ''} ${S.hp[b.id] <= 0 ? 'out' : ''}" data-i="${i}" style="background-image:url(${A}${b.img}.webp);background-position:50% 12%;background-size:170%"><span class="r">${b.ic}</span></div>`).join('')
+    + `<button class="mini" id="bBag">🎒</button><button class="mini" id="bRun" style="margin-left:6px">🏃 Utéct</button>`;
+  $('bSw').querySelectorAll('.sw').forEach(el => el.onclick = () => switchTo(+el.dataset.i));
+  $('bBag').onclick = () => openBag(true); $('bRun').onclick = () => endBattle(false, true);
+}
+function switchTo(i){
+  if (B.lock || i === B.act) return; const b = party()[i]; if (S.hp[b.id] <= 0) { say(b.name + ' je vyčerpaný. Najezte se v Žabce!'); return; }
+  B.act = i; setBoy(); updCards();
+  if (B.m.kind === 'fight') { say(`Do boje jde <b>${b.name}</b> (${b.role}).`); B.lock = true; setTimeout(enemyTurn, 700); }
+  else renderChallenge(false);
+}
+const wait = ms => new Promise(r => setTimeout(r, ms));
+function anim(el, c){ el.classList.remove(c); void el.offsetWidth; el.classList.add(c); setTimeout(() => el.classList.remove(c), 600); }
+function pop(txt, side, color){ const d = document.createElement('div'); d.className = 'dmg'; d.textContent = txt; if (color) d.style.color = color;
+  const r = side === 'mon' ? {l: '62%', t: '18%'} : {l: '14%', t: '48%'}; d.style.left = r.l; d.style.top = r.t; $('scene').appendChild(d); setTimeout(() => d.remove(), 1000); }
+function flash(){ anim($('flash'), 'go'); }
+const FXPOS = {mon: ['72%', '36%'], boy: ['26%', '68%']};
+function fxi(name, at = 'mon', cls = ''){ const i = document.createElement('img'); i.src = A + 'fx_' + name + '.webp'; i.className = 'fxi ' + cls;
+  if (cls !== 'fxfly') { i.style.left = FXPOS[at][0]; i.style.top = FXPOS[at][1]; }
+  $('scene').appendChild(i); setTimeout(() => i.remove(), 1200); return i; }
+const SKFX = {Jiskra:'sparkle', 'Ochranné kouzlo':'shield', 'Úder':'punch', 'Blok':'shield', 'Analýza':'sparkle', 'Hod knihou':'book', 'Vtípek':'laugh', 'Konfety':'confetti'};
+// částice
+const fx = $('fx'), fxc = fx.getContext('2d'); let parts = [];
+function burst(x, y, col, n = 26){ const r = fx.getBoundingClientRect(); fx.width = r.width; fx.height = r.height;
+  for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, v = 2 + Math.random() * 6; parts.push({x: x * r.width, y: y * r.height, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 2, l: 1, c: col[i % col.length], s: 3 + Math.random() * 5}); }
+  if (!burst.run) { burst.run = 1; requestAnimationFrame(fxLoop); } }
+function fxLoop(){ fxc.clearRect(0, 0, fx.width, fx.height); parts = parts.filter(p => (p.l -= .025) > 0);
+  for (const p of parts) { p.x += p.vx; p.y += p.vy; p.vy += .15; fxc.globalAlpha = p.l; fxc.fillStyle = p.c; fxc.beginPath(); fxc.arc(p.x, p.y, p.s, 0, 7); fxc.fill(); }
+  if (parts.length) requestAnimationFrame(fxLoop); else { burst.run = 0; fxc.clearRect(0, 0, fx.width, fx.height); } }
+
+function renderFight(){
+  const b = cur(), up = S.up[b.id];
+  $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '';
+  $('bActs').innerHTML = b.sk.map((s, i) => `<button class="act ${b.cls}" data-s="${i}">${s.n}<small>${s.h}${s.t === 'dmg' ? ' · ' + dmgOf(b, s) + ' dmg' : ''}</small></button>`).join('')
+    + `<button class="act" disabled>🔒 Ultimátka<small>odemkne kostým</small></button><button class="act" data-s="cola" ${S.inv.cola ? '' : 'disabled'}>🥤 Cola<small>tah navíc (${S.inv.cola || 0}×)</small></button>`;
+  $('bActs').querySelectorAll('[data-s]').forEach(el => el.onclick = () => playerAct(el.dataset.s));
+}
+const dmgOf = (b, s) => Math.round((s.d + S.up[b.id] * 3) * (1 + .12 * (level() - 1)));
+async function playerAct(si){
+  if (B.lock) return; B.lock = true; const b = cur(), m = B.m;
+  if (si === 'cola') { S.inv.cola--; B.extra = 1; say('🥤 Cola! ' + b.name + ' má tah navíc.'); B.lock = false; renderFight(); return; }
+  const s = b.sk[+si];
+  if (B.confused && Math.random() < .33) { B.confused--; say(`${b.name} je zmatený a praští sám sebe!`); anim($('boyImg'), 'hit'); hurtBoy(6); await wait(900); return afterPlayer(); }
+  if (B.confused) B.confused--;
+  anim($('boyImg'), 'lunge');
+  const fxn = SKFX[s.n];
+  if (s.t === 'dmg') {
+    if (fxn === 'book') { fxi('book', 'mon', 'fxfly'); await wait(500); } else if (fxn) { setTimeout(() => fxi(fxn, 'mon'), 220); }
+    let mult = 1, note = '';
+    if (s.el === 'magic') { if (m.type === 'spirit') { mult = 2; note = ' ✨ super účinné!'; } if (m.type === 'beast') { mult = .5; note = ' (slabé)'; } }
+    if (s.el === 'phys') { if (m.type === 'beast' && b.id === 'jasa') { mult = 2; note = ' 💥 super účinné!'; } if (m.type === 'spirit' && Math.random() < .5) { await wait(350); say(`${s.n}… netrefil!`); pop('MINUL', 'mon', '#ddd'); await wait(900); return afterPlayer(); } }
+    if (B.dodge) { B.dodge = 0; await wait(350); say(`${m.name} uskočil do stínu! Útok minul.`); pop('MINUL', 'mon', '#ddd'); await wait(900); return afterPlayer(); }
+    mult *= B.focus; if (B.focus > 1) note += ' (Analýza!)'; B.focus = 1;
+    if (B.weak) { mult *= .7; B.weak--; }
+    const crit = Math.random() < .12; if (crit) { mult *= 1.5; note += ' KRITICKÝ ZÁSAH!'; }
+    const d = Math.max(1, Math.round(dmgOf(b, s) * mult));
+    await wait(250); flash(); burst(.75, .4, b.id === 'fanda' ? ['#7fd3f5', '#9b7ede', '#fff'] : ['#ffc845', '#ff6f61', '#fff']);
+    B.hp -= d; setMon('hit'); anim($('monImg'), 'hit'); pop('-' + d, 'mon', crit ? '#ffc845' : '#fff');
+    say(`<b>${s.n}</b> −${d}${note}`); updCards(); await wait(800);
+    if (B.hp <= 0) return win();
+    setMon('idle');
+  } else if (s.t === 'shield') { B.shield = s.v; fxi('shield', 'boy', 'fxshield'); say(`🛡️ <b>${s.n}</b>`); await wait(900); }
+  else if (s.t === 'focus') { B.focus = 1.6; fxi('sparkle', 'mon'); say(`🧠 <b>Analýza</b>: další zásah ×1,6`); await wait(800); }
+  else if (s.t === 'stun') { fxi('laugh', 'mon'); await wait(400); if (Math.random() < s.p) { B.stun = 1; say(`😂 <b>Vtípek</b>! ${m.name} se směje a vynechá tah.`); burst(.75, .35, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8']); }
+    else say(`😐 ${m.name} se nezasmál.`); await wait(900); }
+  afterPlayer();
+}
+function afterPlayer(){ if (B.extra) { B.extra = 0; B.lock = false; say(b0() + ' Tah navíc! Vyber další akci.'); renderFight(); return; } enemyTurn(); }
+const b0 = () => '';
+async function enemyTurn(){
+  const m = B.m, b = cur();
+  if (B.stun) { B.stun = 0; B.lock = false; renderFight(); say(`${m.name} se pořád směje. Jsi na tahu!`); return; }
+  const tot = m.moves.reduce((a, x) => a + x.w, 0); let r = Math.random() * tot, mv = m.moves[0]; for (const x of m.moves) { if ((r -= x.w) < 0) { mv = x; break; } }
+  setMon('attack'); anim($('monImg'), 'lungeL'); await wait(380);
+  if (mv.d) { let d = Math.round(mv.d * (1 + .1 * (m.lvl - 1))); if (B.shield) { d = Math.round(d * B.shield); B.shield = 0; fxi('shield', 'boy', 'fxshield'); } fxi('punch', 'boy'); flash(); anim($('boyImg'), 'hit'); pop('-' + d, 'boy', '#ff6f61'); hurtBoy(d); say(`${m.name}: <b>${mv.n}</b> −${d}`); }
+  else if (mv.eff === 'skip') { B.skipNext = 1; say(`${m.name}: <b>${mv.n}</b>! ${b.name} je oslněný a vynechá tah.`); flash(); }
+  else if (mv.eff === 'confuse') { B.confused = 2; say(`${m.name}: <b>${mv.n}</b>! ${b.name} je zmatený (může praštit sám sebe).`); }
+  else if (mv.eff === 'weak') { B.weak = 2; say(`${m.name}: <b>${mv.n}</b>! Útoky party jsou 2 tahy slabší.`); }
+  else if (mv.eff === 'dodge') { B.dodge = 1; say(`${m.name}: <b>${mv.n}</b>! Zmizel ve stínu.`); }
+  updCards(); await wait(900); setMon('idle');
+  if (S.hp[b.id] <= 0) return boyDown();
+  if (B.skipNext) { B.skipNext = 0; await wait(300); return enemyTurn(); }
+  B.lock = false; renderFight();
+}
+function hurtBoy(d){ const b = cur(); S.hp[b.id] = Math.max(0, S.hp[b.id] - d); updCards(); }
+async function boyDown(){
+  const b = cur(); $('boyImg').classList.add('faint'); say(`${b.name} je vyčerpaný!`); await wait(1000);
+  const pt = party(), nxt = pt.findIndex(x => S.hp[x.id] > 0);
+  if (nxt < 0) return lose();
+  B.act = nxt; setBoy(); updCards(); say(`Do boje jde <b>${pt[nxt].name}</b>!`); B.lock = false;
+  if (B.m.kind === 'fight') renderFight(); else renderChallenge(false);
+}
+async function lose(){
+  if (!S.joined) { say('Fanda to nezvládl… Zhluboka se nadechne a zkusí to znovu!'); await wait(1600); healAll(); B.hp = B.m.hp; setBoy(); updCards(); B.lock = false; renderFight(); return; }
+  say('Celá parta je vyčerpaná… Vracíte se do Pevnosti Kolařík nabrat síly.'); await wait(1800);
+  for (const x of BOYS) S.hp[x.id] = Math.ceil(maxHp(x) / 2); S.px = POI.home.x; S.py = POI.home.y; endBattle(false);
+}
+async function win(){
+  const m = B.m; setMon('defeat'); anim($('monImg'), 'hit'); burst(.75, .4, ['#ffc845', '#fff', '#7dff9a'], 40);
+  const before = level(); S.xp += m.xp; S.gold += m.gold; S.beat[B.k] = 1; if (m.loot) S.loot[m.loot.id] = 1;
+  say(`🏆 <b>${m.name}</b> ${m.f ? 'poražena' : 'poražen'}!<br>+${m.xp} XP · +${m.gold} 🪙${m.loot ? ' · ' + m.loot.ic + ' ' + m.loot.n : ''}${level() > before ? '<br>⭐ <b>Nová úroveň ' + level() + '!</b> Parta je silnější a uzdravená.' : ''}`);
+  if (level() > before) healAll();
+  $('bActs').className = 'acts'; $('bActs').innerHTML = `<button class="act" style="grid-column:1/3" id="bOk">Pokračovat ▸</button>`; $('bOk').onclick = () => endBattle(true);
+  save(); refreshHud();
+}
+function endBattle(won, fled){
+  $('battle').classList.remove('show'); B = null; save(); refreshHud(); setQuest();
+  if (fled) { toast('Utekli jste. Příšera počká…'); const m = MONS[pendingBack || 'bludicka']; }
+  if (won && S.step === 1) toast('Cesta je volná! Pokračuj do Pevnosti Kolařík 🏯');
+  if (won && level() >= 5 && S.step >= 4) toast('⭐ Úroveň 5! Hrad Letohrad je otevřený 🏰');
+  if (fled) { // odstoupit od příšery
+    const a = Math.random() * 6.28; const c = snap(S.px + Math.cos(a) * 22, S.py + Math.sin(a) * 22); S.px = c.x; S.py = c.y; }
+}
+let pendingBack = null;
+
+// hádanky a vtipy
+function renderChallenge(first){
+  const m = B.m, b = cur(), need = m.kind === 'riddle' ? 'mata' : 'niky';
+  setMon('talk');
+  if (b.id !== need) {
+    const who = BOYS.find(x => x.id === need);
+    if (!S.joined) { say(m.kind === 'riddle' ? 'Hádanku slyší jen Logik… a ten zatím není v partě.' : 'Tohle zvládne jen Vtipař.'); }
+    else say((first ? m.intro + '<br>' : '') + (m.kind === 'riddle' ? `👉 Hádanku slyší jen <b>Máťa 🧠</b>` : `👉 Hodnotit smí jen <b>Niky 😂</b>`));
+    $('bActs').innerHTML = ''; return;
+  }
+  if (m.kind === 'riddle') {
+    const pool = m.q.map((q, i) => i).filter(i => !B.used.has(i)); if (!pool.length) B.used.clear();
+    const qi = (pool.length ? pool : m.q.map((q, i) => i))[Math.floor(Math.random() * (pool.length || m.q.length))]; B.used.add(qi); const q = m.q[qi]; B.cq = q;
+    say(`🧠 <b>${q[0]}</b>`);
+    $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '1fr';
+    $('bActs').innerHTML = q[1].map((o, i) => `<button class="act log" data-o="${i}" style="text-align:left">${'ABC'[i]}) ${o}</button>`).join('');
+    $('bActs').querySelectorAll('[data-o]').forEach(el => el.onclick = () => answer(+el.dataset.o));
+  } else {
+    const pool = m.j.map((q, i) => i).filter(i => !B.used.has(i)); const list = pool.length ? pool : m.j.map((q, i) => i); if (!pool.length) B.used.clear();
+    const ji = list[Math.floor(Math.random() * list.length)]; B.used.add(ji); B.cj = m.j[ji];
+    say(`🎤 „${B.cj[0]}“`);
+    $('bActs').className = 'aura'; $('bActs').style.gridTemplateColumns = '';
+    $('bActs').innerHTML = AURA.map((a, i) => `<button class="act vti" data-a="${i}">${a}<small>aura</small></button>`).join('');
+    $('bActs').querySelectorAll('[data-a]').forEach(el => el.onclick = () => rate(+el.dataset.a));
+  }
+}
+async function answer(o){
+  if (B.lock) return; B.lock = true; const m = B.m, q = B.cq;
+  if (o === q[2]) { B.progress++; setMon('laugh'); fxi('sparkle', 'mon'); burst(.75, .4, ['#7fd3f5', '#ffc845', '#fff']); say(`✅ Správně: <b>${q[1][q[2]]}</b>!`); }
+  else { setMon('angry'); anim($('monImg'), 'lungeL'); flash(); anim($('boyImg'), 'hit'); pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen); fxi('punch', 'boy'); say(`❌ Správně bylo <b>${q[1][q[2]]}</b>. −${m.pen} HP`); }
+  updCards(); await wait(1500); B.lock = false;
+  if (B.progress >= 3) return win(); if (S.hp[cur().id] <= 0) return boyDown(); renderChallenge(false);
+}
+async function rate(a){
+  if (B.lock) return; B.lock = true; const m = B.m, real = B.cj[1], diff = Math.abs(a - real);
+  if (diff === 0) { B.progress++; B.exactHit = true; setMon('laugh'); flash(); burst(.75, .4, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#fff'], 50); pop('+∞ AURA', 'mon', '#ffc845'); fxi('confetti', 'mon'); setTimeout(() => fxi('laugh', 'mon'), 250); say(`🎯 Přesně ${AURA[real]} aura!`); }
+  else if (diff === 1 || (diff === 2 && S.loot.korunka)) { B.progress++; setMon('laugh'); burst(.75, .4, ['#ffc845', '#7dff9a']); fxi('laugh', 'mon'); say(`😄 Skoro! Pravá aura: ${AURA[real]}`); }
+  else { setMon('angry'); anim($('monImg'), 'lungeL'); flash(); anim($('boyImg'), 'hit'); pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen); fxi('punch', 'boy'); say(`😤 Urazil se! Pravá aura: ${AURA[real]}. −${m.pen} HP`); }
+  updCards(); await wait(1600); B.lock = false;
+  if (B.progress >= 3 && (!m.exact || B.exactHit)) return win();
+  if (B.progress >= 3 && m.exact && !B.exactHit) { B.progress = 2; say(`${m.name}: „Hm. Smál jsem se, ale chci aspoň jednu PŘESNOU trefu!“`); await wait(1400); }
+  if (S.hp[cur().id] <= 0) return boyDown(); renderChallenge(false);
+}
+
+// ====================== OKNA: batoh, Žabka, Expo ======================
+function openWin(html){ $('win').innerHTML = html; $('winOv').classList.add('show'); $('win').querySelector('.x').onclick = closeWin; }
+function closeWin(){ $('winOv').classList.remove('show'); refreshHud(); if (B) updCards(); }
+function useFood(id){
+  const f = FOOD.find(x => x.id === id); if (!S.inv[id]) return;
+  if (id === 'cola') { if (!B) { toast('Colu si nech na souboj 🥤'); return; } }
+  S.inv[id]--;
+  if (id === 'pizza') healAll();
+  else { const pt = party(); const tgt = B ? cur() : pt.filter(b => S.hp[b.id] > 0 || true).sort((a, b) => S.hp[a.id] / maxHp(a) - S.hp[b.id] / maxHp(b))[0];
+    S.hp[tgt.id] = Math.min(maxHp(tgt), S.hp[tgt.id] + f.heal); if (id === 'voda' && B) B.confused = 0; toast(`${f.ic} ${tgt.name} +${f.heal} HP`); }
+  if (id === 'cola' && B) B.extra = 1;
+  save(); closeWin(); if (B && B.m.kind === 'fight' && !B.lock) { renderFight(); }
+}
+function openBag(inBattle){
+  const rows = FOOD.filter(f => S.inv[f.id]).map(f => `<div class="it"><div class="ic">${f.ic}</div><div class="t">${f.n} ×${S.inv[f.id]}<small>${f.h || '+' + f.heal + ' HP'}</small></div><button data-u="${f.id}">Použít</button></div>`).join('') || '<div class="it"><div class="t">Batoh je prázdný. Zajdi do Žabky 🐸</div></div>';
+  const loot = Object.values(MONS).filter(m => S.loot[m.loot.id]).map(m => `<div class="it"><div class="ic">${m.loot.ic}</div><div class="t">${m.loot.n}<small>magický předmět</small></div></div>`).join('');
+  const hp = party().map(b => `<div class="it"><img class="ic" src="${A}${b.img}.webp" style="border-radius:50%;object-fit:cover;object-position:50% 10%"><div class="t">${b.name} · ${b.ic} ${b.role}<small>HP ${S.hp[b.id]} / ${maxHp(b)} · schopnosti +${S.up[b.id]}</small></div></div>`).join('');
+  openWin(`<h2>🎒 Batoh<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold} · Úroveň ${level()} · XP ${S.xp}</div><div class="list"><div class="sec">Jídlo</div>${rows}${loot ? '<div class="sec">Předměty</div>' + loot : ''}<div class="sec">Parta</div>${hp}<div class="sec">Hra</div><div class="it"><div class="t">Začít znovu od prologu<small>smaže uložený postup</small></div><button id="reset">Nová hra</button></div></div>`);
+  $('win').querySelectorAll('[data-u]').forEach(el => el.onclick = () => useFood(el.dataset.u));
+  $('reset').onclick = () => { if (B) return; S = defState(); save(); location.reload(); };
+}
+function openZabka(){
+  const rows = FOOD.map(f => `<div class="it"><div class="ic">${f.ic}</div><div class="t">${f.n}<small>${f.h || '+' + f.heal + ' HP'} · máš ${S.inv[f.id] || 0}</small></div><button data-b="${f.id}" ${S.gold < f.cost ? 'disabled' : ''}>${f.cost} 🪙</button></div>`).join('');
+  openWin(`<h2><img src="${A}npc_zabka_obchod.webp" style="height:44px">Žabka<button class="x">✕</button></h2><div class="goldline">„Kvák! Co si dáte?“ · 🪙 ${S.gold}</div><div class="list">${rows}</div>`);
+  $('win').querySelectorAll('[data-b]').forEach(el => el.onclick = () => { const f = FOOD.find(x => x.id === el.dataset.b); if (S.gold < f.cost) return; S.gold -= f.cost; addInv(f.id, 1); save(); openZabka(); toast(`Koupeno: ${f.ic} ${f.n}`); });
+}
+function openExpo(){
+  const up = BOYS.map(b => { const c = 50 * (S.up[b.id] + 1); return `<div class="it"><img class="ic" src="${A}${b.img}.webp" style="border-radius:50%;object-fit:cover;object-position:50% 10%"><div class="t">${b.name} · ${b.role}<small>schopnosti úroveň ${S.up[b.id]} → ${S.up[b.id] + 1} (+3 síla)</small></div><button data-up="${b.id}" ${S.gold < c ? 'disabled' : ''}>${c} 🪙</button></div>`; }).join('');
+  const skins = [['Mág','Plášť s hvězdami a křišťálová hůl','hero_mag_portrait'],['Silák','Karate gi a ohnivé pěsti',''],['Logik','Runová mikina a holomapa',''],['Vtipař','Záplatovaná bunda a gumové kuře','']]
+    .map(s => `<div class="it">${s[2] ? `<img class="ic" src="${A}${s[2]}.webp">` : '<div class="ic">🧥</div>'}<div class="t">Kostým: ${s[0]}<small>${s[1]} · vybojuj u bossů, nebo koupíš v další verzi</small></div><button disabled>🔒</button></div>`).join('');
+  const items = [['item_fanda_hul','Fandova hůl'],['item_fanda_kniha','Kniha kouzel'],['item_fanda_plast','Hvězdný plášť'],['item_niky_ovecka_aura_plus','Ovečka Aura Plus']]
+    .map(s => `<div class="it"><img class="ic" src="${A}${s[0]}.webp"><div class="t">${s[1]}<small>magický předmět · brzy</small></div><button disabled>🔒</button></div>`).join('');
+  openWin(`<h2><img src="${A}npc_zabka_obchod.webp" style="height:44px">Expo 58<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold}</div><div class="list"><div class="sec">Vylepšit schopnosti</div>${up}<div class="sec">Kostýmy (skiny)</div>${skins}<div class="sec">Magické předměty</div>${items}</div>`);
+  $('win').querySelectorAll('[data-up]').forEach(el => el.onclick = () => { const id = el.dataset.up, c = 50 * (S.up[id] + 1); if (S.gold < c) return; S.gold -= c; S.up[id]++; save(); openExpo(); toast('Vylepšeno! 💪'); });
+}
+$('winOv').addEventListener('click', e => { if (e.target.id === 'winOv') closeWin(); });
+
+const hotStart = d => { if (d && d.step != null) S = d; boot(); };
+try { window.claude?.hot?.ready ? window.claude.hot.ready(hotStart) : hotStart(window.claude?.hot?.data); } catch(e) { boot(); }
+</script>
+</body>
+</html>
