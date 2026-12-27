@@ -42,6 +42,7 @@
     user-select: none;
   }
   .row { display: flex; gap: calc(var(--cell) * 0.015); }
+  .row + .row { margin-top: calc(var(--cell) * -0.21); }
   .cell {
     width: var(--cell); height: calc(var(--cell) * 0.92);
     border: none; cursor: pointer; touch-action: manipulation;
