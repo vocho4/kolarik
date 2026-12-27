@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AZ kvíz</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, #16213e 0%, #1f3a5f 55%, #2b5ea7 100%);
+    color: #fff;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: max(10px, env(safe-area-inset-top)) 10px max(14px, env(safe-area-inset-bottom));
+    gap: 10px;
+  }
+  h1 { margin: 2px 0 0; font-size: clamp(24px, 5vw, 40px); letter-spacing: .04em; }
+  .sub { opacity: .85; font-size: clamp(13px, 2.6vw, 17px); text-align: center; }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;
+    width: min(760px, 100%);
+  }
+  .controls button {
+    border: 3px solid transparent; border-radius: 999px; cursor: pointer;
+    padding: 10px 18px; font-size: clamp(15px, 3.4vw, 19px); font-weight: 700; color: #fff;
+    min-height: 48px; touch-action: manipulation;
+  }
+  .controls button.active { border-color: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,.35); transform: scale(1.05); }
+  .b-blue { background: #2563eb; } .b-red { background: #dc2626; }
+  .b-grey { background: #6b7280; } .b-erase { background: #374151; }
+  .b-reset { background: transparent; border-color: rgba(255,255,255,.6) !important; }
+  #status { min-height: 1.5em; font-size: clamp(17px, 4vw, 24px); font-weight: 800; text-align: center; }
+  .board {
+    --cell: min(15.2vw, 13.5dvh, 104px);
+    display: flex; flex-direction: column; align-items: center;
+    gap: calc(var(--cell) * 0.08);
+    padding: 6px 0 2px;
+    user-select: none;
+  }
+  .row { display: flex; gap: calc(var(--cell) * 0.08); }
+  .cell {
+    width: var(--cell); height: calc(var(--cell) * 0.92);
+    border: none; cursor: pointer; touch-action: manipulation;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    background: #f8fafc; color: #16213e;
+    font-size: calc(var(--cell) * 0.42); font-weight: 900;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .15s, transform .1s;
+  }
+  .cell:active { transform: scale(.94); }
+  .cell.blue { background: #2563eb; color: #fff; }
+  .cell.red { background: #dc2626; color: #fff; }
+  .cell.grey { background: #9ca3af; color: #374151; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; font-size: clamp(13px,3vw,16px); }
+  .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; margin-right: 6px; }
+  /* Landscape phones / wide screens: controls beside board */
+  @media (orientation: landscape) and (max-height: 560px) {
+    body { flex-direction: row; justify-content: center; gap: 22px; }
+    .side { display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: 300px; }
+    .board { --cell: min(13.5dvh, 11vw, 96px); }
+    h1 { font-size: 26px; }
+  }
+  @media (min-width: 900px) and (min-height: 700px) {
+    .board { --cell: min(11vw, 12.5dvh, 118px); }
+  }
+</style>
+</head>
+<body>
+  <div class="side">
+    <h1>AZ kvíz</h1>
+    <div class="sub">Dva týmy vybírají písmena. Vyhrává, kdo svými políčky propojí všechny tři strany trojúhelníku.</div>
+    <div class="controls" role="group" aria-label="Výběr týmu">
+      <button class="b-blue active" data-mode="blue">🔵 Tým 1</button>
+      <button class="b-red" data-mode="red">🔴 Tým 2</button>
+      <button class="b-grey" data-mode="grey">⚪ Šedé</button>
+      <button class="b-erase" data-mode="erase">⌫ Mazat</button>
+      <button class="b-reset" id="reset">↺ Reset</button>
+    </div>
+    <div id="status">Na řadě je Tým 1 🔵</div>
+  </div>
+  <main class="board" id="board" aria-label="Hrací pyramida AZ kvízu"></main>
+  <div class="legend">
+    <span><span class="dot" style="background:#2563eb"></span>Tým 1</span>
+    <span><span class="dot" style="background:#dc2626"></span>Tým 2</span>
+    <span><span class="dot" style="background:#9ca3af"></span>Neuhodnuté</span>
+  </div>
+<script>
+  const rows = [["A"],["B","C"],["D","E","F"],["G","H","I","J"],["K","L","M","N","O"],["P","R","S","T","V","Z"]];
+  const board = document.getElementById('board');
+  const statusEl = document.getElementById('status');
+  let mode = 'blue';
+  const cells = {}; // "r,c" -> button
+  rows.forEach((letters, r) => {
+    const row = document.createElement('div'); row.className = 'row';
+    letters.forEach((letter, c) => {
+      const b = document.createElement('button');
+      b.className = 'cell'; b.textContent = letter; b.dataset.r = r; b.dataset.c = c;
+      b.setAttribute('aria-label', 'Políčko ' + letter);
+      b.addEventListener('click', () => pick(r, c));
+      cells[r + ',' + c] = b; row.appendChild(b);
+    });
+    board.appendChild(row);
+  });
+  function setMode(m) {
+    mode = m;
+    document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === m));
+    statusEl.textContent = m === 'blue' ? 'Na řadě je Tým 1 🔵'
+      : m === 'red' ? 'Na řadě je Tým 2 🔴'
+      : m === 'grey' ? 'Označ neuhodnuté políčko ⚪' : 'Mazání políček ⌫';
+  }
+  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+  document.getElementById('reset').addEventListener('click', () => {
+    Object.values(cells).forEach(b => b.className = 'cell');
+    setMode('blue');
+  });
+  function pick(r, c) {
+    const b = cells[r + ',' + c];
+    if (mode === 'erase') { b.className = 'cell'; return; }
+    b.className = 'cell ' + mode;
+    if (mode === 'blue' || mode === 'red') {
+      if (checkWin(mode)) {
+        statusEl.textContent = (mode === 'blue' ? '🏆 Vyhrává Tým 1 🔵' : '🏆 Vyhrává Tým 2 🔴') + ' — propojil všechny tři strany!';
+        return;
+      }
+      setMode(mode === 'blue' ? 'red' : 'blue'); // teams alternate
+    }
+  }
+  function neighbours(r, c) {
+    return [[r, c-1],[r, c+1],[r-1, c-1],[r-1, c],[r+1, c],[r+1, c+1]]
+      .filter(([rr, cc]) => cells[rr + ',' + cc]);
+  }
+  function checkWin(color) {
+    const seen = new Set();
+    for (const key of Object.keys(cells)) {
+      if (!cells[key].classList.contains(color) || seen.has(key)) continue;
+      // BFS one connected component, note which sides it touches
+      const stack = [key]; seen.add(key);
+      let left = false, right = false, bottom = false;
+      while (stack.length) {
+        const [r, c] = stack.pop().split(',').map(Number);
+        if (c === 0) left = true;
+        if (c === r) right = true;
+        if (r === rows.length - 1) bottom = true;
+        for (const [rr, cc] of neighbours(r, c)) {
+          const k = rr + ',' + cc;
+          if (!seen.has(k) && cells[k].classList.contains(color)) { seen.add(k); stack.push(k); }
+        }
+      }
+      if (left && right && bottom) return true;
+    }
+    return false;
+  }
+</script>
+</body>
+</html>
