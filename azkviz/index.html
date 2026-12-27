@@ -35,7 +35,7 @@
   .b-reset { background: transparent; border-color: rgba(255,255,255,.6) !important; }
   #status { min-height: 1.5em; font-size: clamp(17px, 4vw, 24px); font-weight: 800; text-align: center; }
   .board {
-    --cell: min(15.2vw, 13.5dvh, 104px);
+    --cell: min(15.5vw, 15dvh, 120px);
     display: flex; flex-direction: column; align-items: center;
     gap: calc(var(--cell) * 0.08);
     padding: 6px 0 2px;
@@ -102,12 +102,10 @@
 </head>
 <body>
   <div class="side">
-    <h1>AZ kvíz</h1>
-    <div class="sub">Dva týmy vybírají písmena. Vyhrává, kdo svými políčky propojí všechny tři strany trojúhelníku.</div>
     <div class="controls">
-      <button class="b-reset" id="reset">↺ Reset</button>
+      <button class="b-reset" id="reset" aria-label="Reset" title="Reset">↺</button>
     </div>
-    <div id="status">Vyber políčko 👆</div>
+    <div id="status"></div>
   </div>
   <main class="board" id="board" aria-label="Hrací pyramida AZ kvízu"></main>
   <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="bigTitle">
@@ -121,11 +119,6 @@
         <button class="b-erase" data-result="cancel">Zrušit</button>
       </div>
     </div>
-  </div>
-  <div class="legend">
-    <span><span class="dot" style="background:#2563eb"></span>Tým 1</span>
-    <span><span class="dot" style="background:#dc2626"></span>Tým 2</span>
-    <span><span class="dot" style="background:#9ca3af"></span>Neuhodnuté</span>
   </div>
 <script>
   const rows = [["A"],["B","C"],["D","E","F"],["G","H","I","J"],["K","L","M","N","O"],["P","R","S","T","V","Z"]];
@@ -166,7 +159,7 @@
         if ((result === 'blue' || result === 'red') && checkWin(result)) {
           statusEl.textContent = (result === 'blue' ? '🏆 Vyhrává modrý tým 🔵' : '🏆 Vyhrává červený tým 🔴') + ' — propojil všechny tři strany!';
         } else {
-          statusEl.textContent = 'Vyber další políčko 👆';
+          statusEl.textContent = '';
         }
       }
       selected = null;
