@@ -65,6 +65,9 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 .card .bar i{display:block;height:100%;background:var(--hp);transition:width .5s}
 .card .hpt{font-size:12px;text-align:right}
 .weak{font-size:12px;margin-top:2px}
+.aurabig{position:absolute;left:50%;top:40%;z-index:8;font-size:64px;letter-spacing:2px;color:#fff;-webkit-text-stroke:3px #2b1d2e;paint-order:stroke;text-shadow:0 6px 0 #2b1d2e;pointer-events:none;white-space:nowrap;animation:aura 1.3s cubic-bezier(.2,.9,.3,1.3) forwards}
+.aurabig.plus{color:#7dff9a;filter:drop-shadow(0 0 18px #7dff9a)}.aurabig.minus{color:#ff6f61;filter:drop-shadow(0 0 14px #ff6f61)}
+@keyframes aura{0%{transform:translate(-50%,-50%) scale(.2) rotate(-12deg);opacity:0}25%{transform:translate(-50%,-50%) scale(1.15) rotate(3deg);opacity:1}70%{transform:translate(-50%,-50%) scale(1);opacity:1}100%{transform:translate(-50%,-65%) scale(1.05);opacity:0}}
 .fxi{position:absolute;z-index:6;width:58%;pointer-events:none;mix-blend-mode:screen;animation:fxpop .75s ease-out forwards}
 @keyframes fxpop{from{transform:translate(-50%,-50%) scale(.25) rotate(-20deg);opacity:1}60%{opacity:1}to{transform:translate(-50%,-50%) scale(1.25) rotate(10deg);opacity:0}}
 .fxfly{animation:fxfly .6s ease-in forwards}
@@ -169,7 +172,7 @@ const MONS = {
     intro:'„Vrrr… Tyhle sady patří stínům!“',
     moves:[{n:'Kousnutí',d:15,w:3},{n:'Vytí',eff:'weak',w:1},{n:'Stínový skok',eff:'dodge',w:1}],
     loot:{id:'drapek',n:'Stínový drápek',ic:'🐾'}},
-  vodnik:{name:'Kapitán Šplouch',kind:'riddle',hp:3,lvl:2,x:150,y:276,bg:'bg_vltava_breh',gold:50,xp:70,pen:15,
+  vodnik:{name:'Kapitán Šplouch',kind:'riddle',hp:3,lvl:2,x:150,y:276,bg:'bg_vltava_breh',gold:50,xp:70,pen:8,
     intro:'„Přes můj břeh nepřejdete, dokud nerozlousknete moje hádanky. Tři správně a pustím vás!“',
     q:[['Čím víc z ní bereš, tím je větší. Co je to?',['díra','hrnec','stín'],0],
        ['Mám řeky bez vody, města bez domů a lesy bez stromů. Co jsem?',['sen','mapa','obraz'],1],
@@ -178,7 +181,7 @@ const MONS = {
        ['Táta vodník má tři syny: Kap, Lap a…?',['Šplouch','Hap','Cap'],0],
        ['Co má vodník v hrníčcích, ale nemá to váhu?',['duše','vodu','čaj'],0]],
     loot:{id:'hrnek',n:'Vodníkův hrnek',ic:'🫖'}},
-  chrlic:{name:'Gargo',kind:'riddle',hp:3,lvl:3,x:392,y:-70,bg:'bg_kostel',gold:60,xp:80,pen:18,
+  chrlic:{name:'Gargo',kind:'riddle',hp:3,lvl:3,x:392,y:-70,bg:'bg_kostel',gold:60,xp:80,pen:8,
     intro:'„Hm. Další nevzdělanci. Projdete, jen když prokážete, že vám to myslí.“',
     q:[['Tramvaj 1 jezdí každých 6 minut, tramvaj 8 každé 4 minuty. Teď odjely spolu. Za kolik minut zase odjedou spolu?',['10','12','24'],1],
        ['Doplň řadu: 2, 6, 12, 20, 30, …',['40','36','42'],2],
@@ -187,21 +190,21 @@ const MONS = {
        ['Co má klávesy, ale neodemkne žádné dveře?',['zámečník','klavír','mapa'],1],
        ['Kolik měsíců v roce má 28 dní?',['1','2','všech 12'],2]],
     loot:{id:'pamet',n:'Kamenná paměť',ic:'🗿'}},
-  kral:{name:'Čenich II.',kind:'joke',hp:3,lvl:2,x:172,y:146,bg:'bg_sklep',gold:45,xp:60,pen:20,
+  kral:{name:'Čenich II.',kind:'joke',hp:3,lvl:2,x:172,y:146,bg:'bg_sklep',gold:45,xp:60,pen:8,
     intro:'„Ticho, poddaní! Předvedu vám svůj humor. A vy ho ohodnotíte. Spravedlivě!“',
-    j:[['Jdu po Skalecké, potkám kočku. Kočka říká: Mňau. Já říkám: Sbohem.',0],
-       ['Proč krysy nehrají karty? Kočka by měla eso v tlapce.',1],
-       ['Proč šla myš do posilovny? Aby z ní byla krysa.',2],
-       ['Jak se jmenuje krysa, která umí kouzlit? Hokus-pokus-sýrus!',2],
-       ['Moje babička byla tak stará krysa, že pamatovala, když byla Vltava ještě potůček.',3]],
+    j:[['Proč šla myš do posilovny? Aby z ní byla ___.',['krysa','kočka','veverka'],0],
+       ['Jak se jmenuje krysa, která umí kouzlit? Hokus-pokus-___!',['chlebus','sýrus','myšus'],1],
+       ['Proč krysy nehrají karty? Protože kočka má vždycky ___ v tlapce.',['sýr','mobil','eso'],2],
+       ['Proč si krysí král nekoupil počítač? Bál se ___.',['myši','klávesnice','monitoru'],0],
+       ['Jaký předmět mají krysy ve škole nejradši? ___!',['Tělocvik','Sýrologii','Zeměpis'],1]],
     loot:{id:'korunka',n:'Plechová korunka',ic:'👑'}},
-  tramvaj:{name:'Morous Tramvajdák',kind:'joke',hp:3,lvl:3,x:284,y:-80,noSnap:1,bg:'bg_nabrezi',gold:55,xp:75,pen:20,exact:true,
+  tramvaj:{name:'Morous Tramvajdák',kind:'joke',hp:3,lvl:3,x:284,y:-80,noSnap:1,bg:'bg_nabrezi',gold:55,xp:75,pen:8,
     intro:'„Cink cink! Rozesmějte mě, nebo vás přejedu! …Teda vedle vás. Mám koleje.“',
-    j:[['Proč jsem smutný? Pořád mě někdo nechává na konečné.',1],
-       ['Pantograf říká kolejím: Vy jste ale placaté! Koleje: A ty pořád visíš na drátě!',2],
-       ['Revizor se ptá: Proč jste tak bledý? – Neviděl jsem slunce od konečné v roce 1998.',2],
-       ['Víš, proč tramvaj nikdy neprohraje závod? Protože má vždycky přednost.',3],
-       ['…Cink. (jen zazvoní a dlouze čeká)',4]],
+    j:[['Proč tramvaj nikdy neprohraje závod? Protože má vždycky ___.',['zpoždění','přednost','koleje'],1],
+       ['Pantograf říká kolejím: Vy jste ale placaté! A koleje: A ty pořád visíš na ___!',['drátě','stromě','zdi'],0],
+       ['Co řekne tramvaj, když ji někdo předběhne? To mě ale ___!',['potěšilo','zastavilo','vykolejilo'],2],
+       ['Proč je tramvaj smutná? Pořád ji někdo nechává na ___.',['konečné','mostě','nádraží'],0],
+       ['Proč si revizor nesnědl svačinu? Protože nebyla ___.',['teplá','označená','slaná'],1]],
     loot:{id:'jizdenka',n:'Jízdenka na Kouzelnou linku',ic:'🎫'}},
 };
 const AURA = ['1','10','100','1 000','∞'];
@@ -533,7 +536,7 @@ const CUT = {
   expo:[
     {img:'lm_expo58', name:'Žabka', t:'Kvák! Vítejte v Expu 58, nejkouzelnějším pavilonu na Letné!'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'Za každou poraženou příšeru dostanete XP. Když jich nasbíráte dost, postoupíte na vyšší úroveň a budete silnější.'},
-    {img:'npc_zabka_obchod', name:'Žabka', t:'Za zlaťáky vám tady vylepším schopnosti. Každý z vás má jinou: Mág kouzlí, Silák mlátí, Logik luští hádanky a Vtipař hodnotí vtipy.'},
+    {img:'npc_zabka_obchod', name:'Žabka', t:'Za zlaťáky vám tady vylepším schopnosti. Každý z vás má jinou: Mág kouzlí, Silák mlátí, Logik luští hádanky a Vtipař dokončuje vtipy.'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'Zatím chodíte v civilu. Kostýmy (skiny) a magické předměty si musíte vybojovat, nebo je u mě koupit.'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'Když vám dojdou síly, zajděte do mojí Žabky na rohu Letohradské a Kamenické. Rohlík, Haribo, cola nebo magická pizza vás postaví na nohy.'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'A teď hurá na mapu! Hledejte příšery, sbírejte XP a vyskillujte se na úroveň 5.'},
@@ -561,7 +564,7 @@ const $ = id => document.getElementById(id);
 function startBattle(k){
   path = []; walking = false; const m = MONS[k];
   const pt = party(); let act = pt.findIndex(b => S.hp[b.id] > 0); if (act < 0) { act = 0; }
-  B = {k, m, hp: m.hp, act, shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, exactHit: false, extra: 0};
+  B = {k, m, hp: m.hp, act, cq: null, wrong: new Set(), shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, exactHit: false, extra: 0};
   $('scene').style.backgroundImage = `url(${A}${m.bg}.webp)`;
   $('battle').classList.add('show');
   setMon('idle'); setBoy(); updCards();
@@ -577,7 +580,7 @@ function setBoy(){ const b = cur(); $('boyImg').src = `${A}${b.img}.webp`; $('bo
 function updCards(){
   const m = B.m; $('eName').textContent = m.name; $('eLvl').textContent = 'úr. ' + m.lvl;
   if (m.kind === 'fight') { $('eHp').style.width = Math.max(0, B.hp / m.hp * 100) + '%'; $('eHpt').textContent = Math.max(0, B.hp) + ' / ' + m.hp; $('eHp').style.background = B.hp / m.hp < .3 ? 'var(--hpbad)' : 'var(--hp)'; }
-  else { const need = 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.kind === 'riddle' ? 'hádanky ' : 'smích ') + B.progress + ' / ' + need + (m.exact ? ' (aspoň 1 přesně)' : ''); $('eHp').style.background = '#9b7ede'; }
+  else { const need = 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.kind === 'riddle' ? 'hádanky ' : 'vtipy ') + B.progress + ' / ' + need; $('eHp').style.background = '#9b7ede'; }
   const b = cur(), mh = maxHp(b), h = Math.max(0, S.hp[b.id]);
   $('bName').textContent = b.name; $('bRole').textContent = b.ic + ' ' + b.role;
   $('bHp').style.width = (h / mh * 100) + '%'; $('bHp').style.background = h / mh < .3 ? 'var(--hpbad)' : 'var(--hp)'; $('bHpt').textContent = h + ' / ' + mh;
@@ -700,48 +703,44 @@ function endBattle(won, fled){
 }
 let pendingBack = null;
 
-// hádanky a vtipy
+// hádanky a vtipy – obojí A/B/C, hádá se, dokud se netrefí
+const QUIP_BAD = ['Tohle by nevymyslel ani skřet.','Mozek se zahřívá… zkus to znovu!','Skoro… ale ne.','Příšera se chechtá. Další pokus!','Hmm, to nebylo ono.','Au! To bolelo na auře.'];
+const QUIP_OK = ['Génius!','To sedí!','Mozek na plný výkon!','Přesně tak!'];
+const JOKE_OK = ['Příšera se válí smíchy!','Ha ha ha! To je ono!','Konečně někdo s humorem!'];
+function auraBig(plus){ const d = document.createElement('div'); d.className = 'aurabig ' + (plus ? 'plus' : 'minus'); d.textContent = plus ? 'AURA +' : 'AURA −';
+  $('scene').appendChild(d); setTimeout(() => d.remove(), 1300); }
 function renderChallenge(first){
   const m = B.m, b = cur(), need = m.kind === 'riddle' ? 'mata' : 'niky';
   setMon('talk');
   if (b.id !== need) {
-    const who = BOYS.find(x => x.id === need);
-    if (!S.joined) { say(m.kind === 'riddle' ? 'Hádanku slyší jen Logik… a ten zatím není v partě.' : 'Tohle zvládne jen Vtipař.'); }
-    else say((first ? m.intro + '<br>' : '') + (m.kind === 'riddle' ? `👉 Hádanku slyší jen <b>Máťa 🧠</b>` : `👉 Hodnotit smí jen <b>Niky 😂</b>`));
+    say((first ? m.intro + '<br>' : '') + (m.kind === 'riddle' ? `👉 Hádanku slyší jen <b>Máťa 🧠</b>` : `👉 Vtip dokončí jen <b>Niky 😂</b>`));
     $('bActs').innerHTML = ''; return;
   }
-  if (m.kind === 'riddle') {
-    const pool = m.q.map((q, i) => i).filter(i => !B.used.has(i)); if (!pool.length) B.used.clear();
-    const qi = (pool.length ? pool : m.q.map((q, i) => i))[Math.floor(Math.random() * (pool.length || m.q.length))]; B.used.add(qi); const q = m.q[qi]; B.cq = q;
-    say(`🧠 <b>${q[0]}</b>`);
-    $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '1fr';
-    $('bActs').innerHTML = q[1].map((o, i) => `<button class="act log" data-o="${i}" style="text-align:left">${'ABC'[i]}) ${o}</button>`).join('');
-    $('bActs').querySelectorAll('[data-o]').forEach(el => el.onclick = () => answer(+el.dataset.o));
-  } else {
-    const pool = m.j.map((q, i) => i).filter(i => !B.used.has(i)); const list = pool.length ? pool : m.j.map((q, i) => i); if (!pool.length) B.used.clear();
-    const ji = list[Math.floor(Math.random() * list.length)]; B.used.add(ji); B.cj = m.j[ji];
-    say(`🎤 „${B.cj[0]}“`);
-    $('bActs').className = 'aura'; $('bActs').style.gridTemplateColumns = '';
-    $('bActs').innerHTML = AURA.map((a, i) => `<button class="act vti" data-a="${i}">${a}<small>aura</small></button>`).join('');
-    $('bActs').querySelectorAll('[data-a]').forEach(el => el.onclick = () => rate(+el.dataset.a));
-  }
+  const list = m.kind === 'riddle' ? m.q : m.j;
+  if (!B.cq) { let pool = list.map((q, i) => i).filter(i => !B.used.has(i)); if (!pool.length) { B.used.clear(); pool = list.map((q, i) => i); }
+    const qi = pool[Math.floor(Math.random() * pool.length)]; B.used.add(qi); B.cq = list[qi]; B.wrong = new Set(); }
+  const q = B.cq, txt = q[0].replace('___', '<span style="border-bottom:3px dotted #2b1d2e;padding:0 18px"> </span>');
+  say((m.kind === 'riddle' ? '🧠 ' : '🎤 „') + txt + (m.kind === 'joke' ? '“' : ''));
+  $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '1fr';
+  $('bActs').innerHTML = q[1].map((o, i) => `<button class="act ${m.kind === 'riddle' ? 'log' : 'vti'}" data-o="${i}" style="text-align:left" ${B.wrong.has(i) ? 'disabled' : ''}>${'ABC'[i]}) ${o}</button>`).join('');
+  $('bActs').querySelectorAll('[data-o]').forEach(el => el.onclick = () => answer(+el.dataset.o));
 }
 async function answer(o){
   if (B.lock) return; B.lock = true; const m = B.m, q = B.cq;
-  if (o === q[2]) { B.progress++; setMon('laugh'); fxi('sparkle', 'mon'); burst(.75, .4, ['#7fd3f5', '#ffc845', '#fff']); say(`✅ Správně: <b>${q[1][q[2]]}</b>!`); }
-  else { setMon('angry'); anim($('monImg'), 'lungeL'); flash(); anim($('boyImg'), 'hit'); pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen); fxi('punch', 'boy'); say(`❌ Správně bylo <b>${q[1][q[2]]}</b>. −${m.pen} HP`); }
-  updCards(); await wait(1500); B.lock = false;
-  if (B.progress >= 3) return win(); if (S.hp[cur().id] <= 0) return boyDown(); renderChallenge(false);
-}
-async function rate(a){
-  if (B.lock) return; B.lock = true; const m = B.m, real = B.cj[1], diff = Math.abs(a - real);
-  if (diff === 0) { B.progress++; B.exactHit = true; setMon('laugh'); flash(); burst(.75, .4, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#fff'], 50); pop('+∞ AURA', 'mon', '#ffc845'); fxi('confetti', 'mon'); setTimeout(() => fxi('laugh', 'mon'), 250); say(`🎯 Přesně ${AURA[real]} aura!`); }
-  else if (diff === 1 || (diff === 2 && S.loot.korunka)) { B.progress++; setMon('laugh'); burst(.75, .4, ['#ffc845', '#7dff9a']); fxi('laugh', 'mon'); say(`😄 Skoro! Pravá aura: ${AURA[real]}`); }
-  else { setMon('angry'); anim($('monImg'), 'lungeL'); flash(); anim($('boyImg'), 'hit'); pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen); fxi('punch', 'boy'); say(`😤 Urazil se! Pravá aura: ${AURA[real]}. −${m.pen} HP`); }
-  updCards(); await wait(1600); B.lock = false;
-  if (B.progress >= 3 && (!m.exact || B.exactHit)) return win();
-  if (B.progress >= 3 && m.exact && !B.exactHit) { B.progress = 2; say(`${m.name}: „Hm. Smál jsem se, ale chci aspoň jednu PŘESNOU trefu!“`); await wait(1400); }
-  if (S.hp[cur().id] <= 0) return boyDown(); renderChallenge(false);
+  if (o === q[2]) {
+    B.progress++; auraBig(true); setMon('laugh'); flash();
+    if (m.kind === 'joke') { fxi('confetti', 'mon'); setTimeout(() => fxi('laugh', 'mon'), 250); burst(.75, .4, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#fff'], 50);
+      say(`😂 „${q[0].replace('___', '<b>' + q[1][o] + '</b>')}“<br>${JOKE_OK[Math.floor(Math.random() * JOKE_OK.length)]}`); }
+    else { fxi('sparkle', 'mon'); burst(.75, .4, ['#7fd3f5', '#ffc845', '#fff']); say(`✅ <b>${q[1][o]}</b>! ${QUIP_OK[Math.floor(Math.random() * QUIP_OK.length)]}`); }
+    B.cq = null; updCards(); await wait(1700); B.lock = false;
+    if (B.progress >= 3) return win(); return renderChallenge(false);
+  }
+  B.wrong.add(o); auraBig(false); setMon('angry'); anim($('monImg'), 'lungeL'); anim($('boyImg'), 'hit'); fxi('punch', 'boy');
+  pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen);
+  say(`❌ ${QUIP_BAD[Math.floor(Math.random() * QUIP_BAD.length)]} −${m.pen} HP`);
+  updCards(); await wait(1400); B.lock = false;
+  if (S.hp[cur().id] <= 0) { B.cq = null; return boyDown(); }
+  renderChallenge(false);
 }
 
 // ====================== OKNA: batoh, Žabka, Expo ======================
