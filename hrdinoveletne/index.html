@@ -65,6 +65,30 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 .card .bar i{display:block;height:100%;background:var(--hp);transition:width .5s}
 .card .hpt{font-size:12px;text-align:right}
 .weak{font-size:12px;margin-top:2px}
+.stageb{position:absolute;left:0;right:0;top:34%;z-index:8;text-align:center;background:linear-gradient(90deg,#0000,#2a1d40ee 20%,#2a1d40ee 80%,#0000);padding:10px 0;animation:stg 2.2s forwards;pointer-events:none}
+.stageb b{display:block;font-size:30px;color:#ffc845;-webkit-text-stroke:1px #2b1d2e}.stageb span{font-size:18px}
+@keyframes stg{0%{transform:translateX(-100%)}15%,85%{transform:none}100%{transform:translateX(100%)}}
+.cutin{position:absolute;left:0;right:0;top:22%;height:34%;z-index:9;background:center/cover;border-top:4px solid #ffc845;border-bottom:4px solid #ffc845;animation:cut 1.1s cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes cut{0%{transform:translateX(100%) skewX(-12deg)}20%,80%{transform:none}100%{transform:translateX(-100%) skewX(-12deg)}}
+#boom{z-index:40;background:radial-gradient(circle at 50% 45%,#3a2a55,#0d0818);overflow:hidden}
+#boom canvas{position:absolute;inset:0;z-index:3;pointer-events:none}
+#bSchool{position:absolute;left:50%;top:45%;width:min(92vw,520px);transform:translate(-50%,-50%);z-index:2}
+#bSchool.rumble{animation:rumble .12s infinite}
+@keyframes rumble{0%{transform:translate(-51%,-50%)}50%{transform:translate(-49%,-51%)}100%{transform:translate(-50%,-49%)}}
+#bSchool.blown{animation:blown 1.4s forwards}
+@keyframes blown{0%{transform:translate(-50%,-50%) scale(1);filter:brightness(3)}30%{transform:translate(-50%,-50%) scale(1.15);filter:brightness(2) saturate(0)}100%{transform:translate(-50%,-10%) scale(.6) rotate(8deg);opacity:0;filter:brightness(.3)}}
+.bTxt{position:absolute;left:0;right:0;bottom:14%;text-align:center;font-size:24px;color:#ffe9a8;z-index:4;padding:0 20px}
+.bFlash{position:absolute;inset:0;background:#fff;z-index:5;animation:bfl 1s forwards;pointer-events:none}@keyframes bfl{0%{opacity:1}100%{opacity:0}}
+.bFx{position:absolute;width:90vw;max-width:600px;z-index:4;mix-blend-mode:screen;animation:bfx 1.6s ease-out forwards;pointer-events:none}
+@keyframes bfx{from{transform:translate(-50%,-50%) scale(.2);opacity:1}to{transform:translate(-50%,-50%) scale(1.8);opacity:0}}
+.bParty{position:absolute;left:50%;bottom:14%;width:min(96vw,520px);transform:translateX(-50%);z-index:2;animation:jump .7s cubic-bezier(.2,.9,.3,1.4) backwards}.bParty img{width:100%;animation:hop 1s ease-in-out infinite}
+.bBoys{position:absolute;left:0;right:0;bottom:16%;display:flex;justify-content:center;align-items:flex-end;z-index:2}
+.bBoy{position:relative;width:25%;animation:jump .6s cubic-bezier(.2,.9,.3,1.4) backwards}.bBoy img{width:100%;animation:hop 1s ease-in-out infinite}
+@keyframes jump{from{transform:translateY(120%)}}@keyframes hop{50%{transform:translateY(-12px)}}
+.bBub{position:absolute;left:50%;top:-10%;transform:translateX(-50%);background:#fff8e6;color:#2b1d2e;border:3px solid #2b1d2e;border-radius:14px;padding:4px 8px;font-size:16px;white-space:nowrap;z-index:3;animation:pp .4s cubic-bezier(.2,.9,.3,1.6) backwards}
+@keyframes pp{from{transform:translateX(-50%) scale(0)}}
+.bBig{position:absolute;left:0;right:0;top:14%;text-align:center;font-size:40px;color:#ffc845;-webkit-text-stroke:2px #2b1d2e;text-shadow:0 5px 0 #2b1d2e;z-index:4;animation:pp .6s 1.6s backwards}
+.bCont{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 20px);transform:translateX(-50%);z-index:5}
 .aurabig{position:absolute;left:50%;top:40%;z-index:8;font-size:64px;letter-spacing:2px;color:#fff;-webkit-text-stroke:3px #2b1d2e;paint-order:stroke;text-shadow:0 6px 0 #2b1d2e;pointer-events:none;white-space:nowrap;animation:aura 1.3s cubic-bezier(.2,.9,.3,1.3) forwards}
 .aurabig.plus{color:#7dff9a;filter:drop-shadow(0 0 18px #7dff9a)}.aurabig.minus{color:#ff6f61;filter:drop-shadow(0 0 14px #ff6f61)}
 @keyframes aura{0%{transform:translate(-50%,-50%) scale(.2) rotate(-12deg);opacity:0}25%{transform:translate(-50%,-50%) scale(1.15) rotate(3deg);opacity:1}70%{transform:translate(-50%,-50%) scale(1);opacity:1}100%{transform:translate(-50%,-65%) scale(1.05);opacity:0}}
@@ -114,7 +138,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 #loading{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#1b1530;font-size:22px;text-align:center}
 #loading .b{width:200px;height:10px;border-radius:6px;background:#0006;margin:10px auto;overflow:hidden}#loading .b i{display:block;height:100%;width:0;background:var(--gold)}
 .title{font-size:34px;color:#ffe9a8;-webkit-text-stroke:1px var(--ink);text-shadow:0 3px 0 var(--ink)}
-.bigbtn{font:inherit;font-size:22px;border:3px solid var(--ink);border-radius:18px;background:linear-gradient(#fff3c4,#ffc845);color:var(--ink);padding:10px 26px;box-shadow:0 5px 0 #0007;margin:6px}
+.bigbtn{white-space:nowrap;font:inherit;font-size:22px;border:3px solid var(--ink);border-radius:18px;background:linear-gradient(#fff3c4,#ffc845);color:var(--ink);padding:10px 26px;box-shadow:0 5px 0 #0007;margin:6px}
 </style>
 </head>
 <body>
@@ -147,6 +171,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
   </div>
 </div>
 
+<div class="ov" id="boom"></div>
 <div class="ov" id="winOv"><div class="win" id="win"></div></div>
 
 <div id="loading"><div><div class="title">Hrdinové<br>Kouzelné Letné</div><div class="b"><i id="lb"></i></div><div id="lt">Načítám…</div></div></div>
@@ -207,6 +232,75 @@ const MONS = {
        ['Proč si revizor nesnědl svačinu? Protože nebyla ___.',['teplá','označená','slaná'],1]],
     loot:{id:'jizdenka',n:'Jízdenka na Kouzelnou linku',ic:'🎫'}},
 };
+// nové příšery – zobrazí se, až bude v assets jejich mapový obrázek (mon_KLIC_map.webp)
+Object.assign(MONS, {
+  holub:{nw:1,name:'Generál Vrkoč',kind:'fight',type:'beast',hp:110,lvl:3,x:368,y:-44,bg:'bg_kostel',gold:45,xp:70,intro:'„Vrků! Strossmayerovo náměstí patří holubí armádě!“',
+    moves:[{n:'Klovanec',d:14,w:3},{n:'Peříčková bouře',eff:'confuse',w:1},{n:'Nálet',d:18,w:1}],loot:{id:'pero',n:'Holubí pero',ic:'🪶'}},
+  skret:{nw:1,name:'Šrotík Koloběžkář',kind:'fight',type:'beast',hp:100,lvl:2,x:120,y:62,bg:'bg_nabrezi',gold:40,xp:60,intro:'„Uhni z cesty! Mám zelenou a vybitou baterku!“',
+    moves:[{n:'Náraz koloběžkou',d:15,w:3},{n:'Zvonek',eff:'skip',w:1},{n:'Smyk',eff:'dodge',w:1}],loot:{id:'baterka',n:'Šrotíkova baterka',ic:'🔋'}},
+  lampar:{nw:1,name:'Lampář Šerosvit',kind:'fight',type:'spirit',hp:95,lvl:3,x:10,y:232,bg:'bg_sady',gold:45,xp:70,intro:'„Zhasnu vám všechny lampy v sadech… hehehe.“',
+    moves:[{n:'Plamínek',d:13,w:3},{n:'Tma',eff:'skip',w:1},{n:'Bludné světlo',eff:'confuse',w:1}],loot:{id:'knot',n:'Věčný knot',ic:'🕯️'}},
+  rusalka:{nw:1,name:'Rusalka Vltavěnka',f:1,kind:'fight',type:'spirit',hp:100,lvl:3,x:40,y:292,bg:'bg_vltava_breh',gold:50,xp:70,intro:'„Pojďte blíž k vodě… zazpívám vám.“',
+    moves:[{n:'Vodní bič',d:14,w:3},{n:'Píseň',eff:'confuse',w:1},{n:'Mlha',eff:'dodge',w:1}],loot:{id:'perla',n:'Vltavská perla',ic:'🦪'}},
+  kyvadlo:{nw:1,name:'Tik-Tak, kyvadlový duch',kind:'fight',type:'spirit',hp:120,lvl:4,x:-100,y:262,bg:'bg_sady',gold:60,xp:90,intro:'„Tik… tak… váš čas právě vypršel!“',
+    moves:[{n:'Kyvadlový úder',d:17,w:3},{n:'Zastavení času',eff:'skip',w:1},{n:'Tikání',eff:'weak',w:1}],loot:{id:'hodinky',n:'Kouzelné hodinky',ic:'⏱️'}},
+  kvadr:{nw:1,name:'Sklepní golem Kvádr',kind:'fight',type:'beast',hp:150,lvl:4,x:140,y:190,bg:'bg_sklep',gold:65,xp:95,intro:'„KDO… BUDÍ… KVÁDRA?!“',
+    moves:[{n:'Kamenná pěst',d:19,w:3},{n:'Zához',eff:'weak',w:1},{n:'Dupnutí',d:22,w:1}],loot:{id:'kamen',n:'Runový kámen',ic:'🪨'}},
+  sova:{nw:1,name:'Profesorka Hú',f:1,kind:'riddle',hp:3,lvl:3,x:-60,y:205,bg:'bg_sady',gold:50,xp:75,pen:8,intro:'„Hú hú! Kdo chce projít mým lesem, musí myslet.“',
+    q:[['Co má krk, ale nemá hlavu?',['láhev','had','žirafa'],0],['Čím víc schnu, tím víc jsem mokrý. Co jsem?',['ručník','houba','déšť'],0],
+       ['Kolik nohou mají dohromady 3 sovy a 2 kočky?',['10','14','12'],1],['Které slovo se vždycky píše špatně?',['špatně','chyba','omyl'],0],
+       ['Co patří tobě, ale ostatní to používají víc než ty?',['tvoje jméno','tvoje boty','tvůj mobil'],0],['Doplň řadu: 3, 6, 12, 24, …',['36','48','30'],1]],
+    loot:{id:'bryle',n:'Sovní brýle',ic:'👓'}},
+  robot:{nw:1,name:'Robot Expoid',kind:'riddle',hp:3,lvl:4,x:100,y:182,bg:'bg_sady',gold:60,xp:90,pen:8,intro:'„BZZZ. Spouštím test inteligence. Selhání znamená… šroubek do nosu.“',
+    q:[['Kolik je 1 + 1 ve dvojkové soustavě?',['2','10','11'],1],['Kolik je 15 % ze 200?',['15','30','20'],1],['Které z těchto čísel je prvočíslo?',['21','27','23'],2],
+       ['Expo 58 bylo v roce 1958. Kolik let uplynulo do roku 2026?',['58','68','78'],1],['Robot ujde 3 metry za sekundu. Kolik ujde za minutu?',['180 m','60 m','300 m'],0],['Kolik hran má krychle?',['8','12','6'],1]],
+    loot:{id:'cip',n:'Expoidův čip',ic:'💾'}},
+  zongler:{nw:1,name:'Žonglér Bublifuk',kind:'joke',hp:3,lvl:3,x:300,y:40,bg:'bg_kostel',gold:50,xp:75,pen:8,intro:'„Hop, hop! Kdo dokončí moje vtipy, toho pustím dál!“',
+    j:[['Proč mají sloni zelené ponožky? Aby nebyli vidět v ___.',['sněhu','hrášku','čokoládě'],1],
+       ['Pepíček: „Paní učitelko, můžu dostat trest za něco, co jsem neudělal?“ – „Ne.“ – „Super, tak jsem neudělal ___.“',['úkol','svačinu','hluk'],0],
+       ['Proč žonglér neudrží tajemství? Protože všechno ___ do vzduchu.',['vyhodí','sní','zamkne'],0],
+       ['Co řekne nula osmičce? Pěkný ___!',['pásek','klobouk','účes'],0],
+       ['Jak se pozdraví dvě zdi na rohu ulice? Sejdeme se na ___!',['rohu','střeše','mostě'],0]],
+    loot:{id:'micky',n:'Žonglovací míčky',ic:'🤹'}},
+  kocour:{nw:1,name:'Kocour Mňaukal',kind:'joke',hp:3,lvl:3,x:203,y:-30,bg:'bg_kostel',gold:50,xp:75,pen:8,intro:'„Mňau. Rozesměj mě, nebo ti poškrábu boty.“',
+    j:[['Kocour v obchodě: „Prosím mléko.“ – „Polotučné?“ – „Ne, ___.“',['plnotučné','mňautučné','vodu'],1],
+       ['Kocour se dívá do akvária. Ryby: „Co tak koukáš?“ – „Vybírám si ___.“',['oběd','kamarády','barvu'],0],
+       ['Kocour si koupil mobil. Jakou aplikaci má nejradši? ___-Tube!',['You','Fish','Mňau'],2],
+       ['Co řekne kocour, když šlápne na lego? ___!',['Haf','Mňauuu','Bú'],1],
+       ['Proč kocour nehraje počítačové hry? Bojí se, že sní ___.',['myš','klávesnici','monitor'],0]],
+    loot:{id:'rolnicka',n:'Kočičí rolnička',ic:'🔔'}},
+});
+const BOSS = {
+  christian:{name:'Christian',lvl:5,bg:'bg_kostel',gold:100,xp:120,img:'boss_christian',fallback:'boss_placeholder',
+    stages:[
+      {kind:'riddle',need:'mata',count:3,title:'Hádanky pro Logika',intro:'„Ke vchodu vede jen jedna cesta. Nejdřív tvoje hlava, Logiku!“',
+       q:[['Christian si myslí číslo. Vynásobí ho 3 a přičte 4. Vyjde 19. Jaké číslo?',['5','6','7'],0],['Doplň řadu: 1, 1, 2, 3, 5, 8, …',['11','13','12'],1],
+          ['Kód zámku má 3 číslice. První je 1, poslední 9 a prostřední je jejich průměr. Jaký je kód?',['159','195','150'],0],['Kolik minut má jeden den?',['1440','2400','1200'],0]]},
+      {kind:'fight',need:'fanda',hp:80,title:'Kouzelný souboj',intro:'„Hádanky zvládnete. A co kouzla? Mágu, ukaž se!“',moves:[{n:'Sponkový blesk',d:12,w:3},{n:'Razítko zmatení',eff:'confuse',w:1},{n:'Dvojitý formulář',d:16,w:1}]},
+      {kind:'fight',need:'jasa',hp:90,title:'Silový souboj',intro:'„Tak dobře… a teď na férovku. Siláku, pojď sem!“',moves:[{n:'Úder třídnicí',d:14,w:3},{n:'Kancelářský štít',eff:'dodge',w:1},{n:'Přetahovaná',d:18,w:1}]},
+    ]},
+  magda:{name:'Paní ředitelka Magda',f:1,lvl:7,bg:'bg_kostel',gold:300,xp:300,img:'boss_magda',fallback:'skola_car_a_kouzel_magda',
+    stages:[
+      {kind:'riddle',need:'mata',count:5,title:'5 otázek pro Logika',intro:'„Vítejte v mé škole. Nejdřív zkouška z logiky. Pět otázek, Logiku!“',
+       q:[['Ve třídě je 28 žáků. Čtvrtina má kočku. Kolik dětí má kočku?',['7','14','4'],0],['Které číslo do řady nepatří: 2, 4, 6, 9, 10?',['4','9','10'],1],
+          ['Kolik jsou 3/4 ze 100?',['25','75','34'],1],['Hodina začíná v 8:00 a trvá 45 minut. Kdy končí?',['8:45','9:00','8:40'],0],
+          ['Co je těžší: kilo peří, nebo kilo železa?',['železo','peří','obojí stejně'],2],['Pondělí, středa, pátek, … Co dál?',['sobota','neděle','úterý'],1]]},
+      {kind:'joke',eng:1,need:'niky',count:5,title:'Angličtina pro Vtipaře',label:'angličtina',intro:'„And now… English! Pět vět, Vtipaři. Doplň správné slovo.“',
+       j:[['My brother ___ football every Saturday.',['play','plays','playing'],1],['Yesterday we ___ to the zoo.',['go','went','gone'],1],
+          ['There ___ two cats in the garden.',['is','are','am'],1],['My sister is ___ than me.',['tall','taller','tallest'],1],
+          ['What ___ you doing now?',['is','are','do'],1],['I have ___ apple in my bag.',['a','an','the'],1],
+          ['How ___ milk do we need?',['many','much','more'],1],['She ___ like spiders.',['don\'t','doesn\'t','isn\'t'],1]]},
+      {kind:'fight',need:'fanda',hp:140,title:'Blesky a kouzla',intro:'„Dost! Teď uvidíte skutečnou magii. Mágu, braň se!“',moves:[{n:'Blesk z tabule',d:18,w:3},{n:'Ohnivá křída',d:14,w:2},{n:'Ticho ve třídě!',eff:'skip',w:1}]},
+      {kind:'fight',need:'jasa',hp:160,title:'Monstrum paní ředitelky',name:'Golem ze žákovských knížek',img:'boss_golem',fallback:'mon_chrlic_idle',
+       intro:'Paní ředitelka luskla prsty a ze skříně vylezl Golem ze žákovských knížek! Siláku, je to na tobě!',moves:[{n:'Pětka z chování',d:18,w:3},{n:'Poznámka do žákovské',eff:'weak',w:1},{n:'Těžká aktovka',d:22,w:1}]},
+    ]},
+};
+const ROLEKEY = {fanda:'mag', mata:'logik', jasa:'silak', niky:'vtipar'};
+const SKINS = {fanda:{n:'Kostým Mága',img:'outfit_fanda_1'}, mata:{n:'Kostým Logika',img:'outfit_mata_1'}, jasa:{n:'Kostým Siláka',img:'outfit_jasa_1'}, niky:{n:'Kostým Vtipaře',img:'outfit_niky_1'}};
+const ITEMS = {hul:{n:'Fandova hůl',img:'item_fanda_hul',h:'Fanda: kouzla +4 síla'}, kniha:{n:'Kniha kouzel',img:'item_fanda_kniha',h:'Ochranné kouzlo je silnější'},
+  plast:{n:'Hvězdný plášť',img:'item_fanda_plast',h:'Fanda dostává o čtvrtinu méně zranění'}, ovecka:{n:'Ovečka Aura Plus',img:'item_niky_ovecka_aura_plus',h:'Nikymu se za špatnou odpověď bere jen polovina HP'}};
+const boyImg = b => S.skin && S.skin[b.id] ? 'hero_' + ROLEKEY[b.id] + '_idle' : b.img;
+const boyFace = b => S.skin && S.skin[b.id] ? 'hero_' + ROLEKEY[b.id] + '_portrait' : b.img;
 const AURA = ['1','10','100','1 000','∞'];
 const BOYS = [
   {id:'fanda',name:'Fanda',role:'Mág',ic:'✨',cls:'mag',img:'char_fanda_mag',hp:60,
@@ -230,7 +324,7 @@ const LVLXP = 100;
 
 // ====================== STAV ======================
 const defState = () => ({step:0, gold:0, xp:0, joined:false, inv:{}, beat:{}, loot:{}, up:{fanda:0,mata:0,jasa:0,niky:0},
-  hp:{fanda:60,mata:55,jasa:75,niky:60}, px:POI.start.x, py:POI.start.y, expoGift:false});
+  hp:{fanda:60,mata:55,jasa:75,niky:60}, px:POI.start.x, py:POI.start.y, expoGift:false, skin:{}, items:{}, picks:null, destroyed:0});
 let S = load() || defState();
 try { window.claude?.hot?.snapshot(() => S); } catch(e) {}
 function save(){ try{ localStorage.setItem('hkl_v2', JSON.stringify(S)); }catch(e){} }
@@ -241,10 +335,10 @@ const party = () => S.joined ? BOYS : [BOYS[0]];
 
 // ====================== NAČÍTÁNÍ ======================
 const IMG = {};
-const LIST = ['map','party_map_down','party_map_up','party_map_idle','fanda_map_idle','npc_zabka_obchod','hero_mag_portrait','skola_car_a_kouzel_magda',
+const LIST = ['map','map_ruins','party_map_down','party_map_up','party_map_idle','fanda_map_idle','npc_zabka_obchod','hero_mag_portrait','skola_car_a_kouzel_magda',
   'char_fanda_mag','char_mata_logik','char_jasa_silak','char_niky_vtipar',
   'lm_expo58','lm_kolarik','lm_letohrad',
-  ...Object.keys(MONS).map(k => 'mon_' + k + '_map')];
+  ...Object.keys(MONS).map(k => 'mon_' + k + '_map'), 'outfit_fanda_1','outfit_mata_1','outfit_jasa_1','outfit_niky_1','item_fanda_hul','item_fanda_kniha','item_fanda_plast','item_niky_ovecka_aura_plus'];
 function loadImg(n){ return new Promise(r => { const i = new Image(); i.onload = () => { IMG[n] = i; r(); }; i.onerror = () => r(); i.src = A + n + '.webp'; }); }
 let walk, gw, gh;
 async function boot(){
@@ -257,6 +351,7 @@ async function boot(){
     const d = g.getImageData(0, 0, i.width, i.height).data; gw = i.width; gh = i.height; walk = new Uint8Array(gw * gh);
     for (let k = 0; k < gw * gh; k++) walk[k] = d[k * 4] > 127 ? 1 : 0; r(); }; i.src = A + 'walk.png'; });
   // přichytit body na chodník
+  if (!S.skin) S.skin = {}; if (!S.items) S.items = {};
   for (const p of [...Object.values(POI), ...Object.values(MONS)]) { if (p.noSnap) continue; const c = snap(p.x, p.y); p.x = c.x; p.y = c.y; }
   if (S.step <= 1 && !S.movedOnce) { S.px = POI.start.x; S.py = POI.start.y; }
   document.getElementById('lt').innerHTML = '<button class="bigbtn" id="go">' + (S.step > 0 ? '▶ Pokračovat' : '▶ Hrát') + '</button>' + (S.step > 0 ? '<br><button class="bigbtn" id="new" style="font-size:16px">Nová hra</button>' : '');
@@ -264,6 +359,7 @@ async function boot(){
   const nb = document.getElementById('new'); if (nb) nb.onclick = () => { S = defState(); save(); start(); };
 }
 function start(){
+  if (!S.picks) { S.picks = genPicks(); save(); }
   document.getElementById('loading').style.display = 'none';
   resize(); cam.x = wx(S.px); cam.y = wy(S.py); cam.z = followZ();
   refreshHud(); setQuest(); requestAnimationFrame(loop);
@@ -317,7 +413,7 @@ let path = [], pending = null, walking = false, tAnim = 0, facing = 1, dirUp = f
 const SPEED = 24; // m/s (herní)
 function loop(ts){
   const dt = Math.min(.05, (ts - (loop.t || ts)) / 1000); loop.t = ts; tAnim += dt;
-  if (!document.querySelector('.ov.show')) { stepWalk(dt); updHint(dt); }
+  if (!document.querySelector('.ov.show')) { stepWalk(dt); checkPicks(); }
   // kamera
   const tz = cam.overview ? fitZ() : (cam.tz || followZ());
   cam.z += (tz - cam.z) * Math.min(1, dt * 6);
@@ -333,7 +429,7 @@ const toWorld = (sx, sy) => [(sx - VW / 2) / cam.z + cam.x, (sy - VH / 2) / cam.
 function draw(){
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.fillStyle = '#1b1530'; ctx.fillRect(0, 0, VW, VH);
   ctx.save(); ctx.translate(VW / 2, VH / 2); ctx.scale(cam.z, cam.z); ctx.translate(-cam.x, -cam.y);
-  ctx.drawImage(IMG.map, 0, 0);
+  ctx.drawImage(S.destroyed && IMG.map_ruins ? IMG.map_ruins : IMG.map, 0, 0);
   // trasa
   if (path.length) { ctx.setLineDash([4, 12]); ctx.lineCap = 'round'; ctx.lineWidth = 7 / cam.z * 1.2; ctx.strokeStyle = '#2b1d2ecc'; tracePath(); ctx.stroke();
     ctx.lineWidth = 4 / cam.z * 1.2; ctx.strokeStyle = '#7dff9a'; tracePath(); ctx.stroke(); ctx.setLineDash([]);
@@ -341,6 +437,8 @@ function draw(){
   const items = [];
   for (const [k, p] of Object.entries(POI)) if (k !== 'start' && poiVisible(k)) items.push({y: p.y, f: () => drawPoi(k, p)});
   for (const [k, m] of Object.entries(MONS)) if (monVisible(k)) items.push({y: m.y, f: () => drawMon(k, m)});
+  if (S.picks) for (const p of S.picks) if (!p.got) items.push({y: p.y, f: () => drawPick(p)});
+  if (S.destroyed) items.push({y: 8, f: drawRuins});
   items.push({y: S.py, f: drawPlayer});
   items.sort((a, b) => a.y - b.y).forEach(i => i.f());
   ctx.restore();
@@ -384,8 +482,38 @@ function label(X, Y, txt, sub, hot){
   ctx.restore();
 }
 function rr(x, y, w, h, r){ ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
-function poiVisible(k){ if (k === 'home') return true; if (k === 'expo') return S.step >= 3; return S.step >= 4; }
-function monVisible(k){ return S.joined && S.step >= 3 && !S.beat[k]; }
+function drawPick(p){
+  const X = wx(p.x), Y = wy(p.y), k = ovK(), bob = Math.sin(tAnim * 3 + p.x) * 3;
+  if (p.t === 'coin') { const r = 3.2 * META.S * k * .5; shadow(X, Y, r); ctx.beginPath(); ctx.arc(X, Y - r - 4 - bob, r, 0, 7); ctx.fillStyle = '#ffc845'; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = '#2b1d2e'; ctx.stroke();
+    ctx.beginPath(); ctx.arc(X - r * .3, Y - r * 1.3 - 4 - bob, r * .25, 0, 7); ctx.fillStyle = '#fff8'; ctx.fill(); return; }
+  const im = IMG[p.t === 'skin' ? SKINS[p.id].img : ITEMS[p.id].img]; const h = 13 * META.S * k;
+  const g = ctx.createRadialGradient(X, Y - h * .45, 2, X, Y - h * .45, h * .7); g.addColorStop(0, '#fff6c0cc'); g.addColorStop(1, '#ffc84500');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y - h * .45, h * .7 * (1 + .08 * Math.sin(tAnim * 4)), 0, 7); ctx.fill();
+  if (im) { const w = im.width / im.height * h; ctx.drawImage(im, X - w / 2, Y - h - bob, w, h); }
+}
+function drawRuins(){
+  const X = wx(91), Y = wy(-12), R = 20 * META.S;
+  ctx.save(); const cols = ['#7a6a5e', '#9b8b7a', '#5e5048', '#b0a090'];
+  for (let i = 0; i < 26; i++) { const a = i * 2.39, d = (i % 7) / 7 * R; ctx.beginPath(); const x = X + Math.cos(a) * d, y = Y + Math.sin(a) * d * .55, s = 6 + (i * 37 % 11);
+    ctx.moveTo(x - s, y); ctx.lineTo(x - s * .3, y - s * .9); ctx.lineTo(x + s, y - s * .3); ctx.lineTo(x + s * .6, y + s * .4); ctx.closePath(); ctx.fillStyle = cols[i % 4]; ctx.fill(); ctx.strokeStyle = '#2b1d2e'; ctx.lineWidth = 1.5; ctx.stroke(); }
+  for (let i = 0; i < 6; i++) { const t = (tAnim * .25 + i / 6) % 1; ctx.globalAlpha = .45 * (1 - t); ctx.beginPath(); ctx.arc(X + Math.sin(i * 3) * R * .4, Y - t * R * 2.2, 10 + t * 40, 0, 7); ctx.fillStyle = '#d8d0c8'; ctx.fill(); }
+  ctx.restore(); label(X, Y - 30, 'Trosky školy 🎉', '', false);
+}
+function genPicks(){
+  const pts = [], avoid = [POI.start, POI.home, POI.expo, POI.zabka, POI.hrad, ...Object.values(MONS)];
+  const want = [...Array(22).fill(0).map(() => ({t:'coin', v: 5 + Math.floor(Math.random() * 5) * 5})), ...Object.keys(SKINS).map(id => ({t:'skin', id})), ...Object.keys(ITEMS).map(id => ({t:'item', id}))];
+  for (const w of want) { for (let tries = 0; tries < 400; tries++) { const i = Math.floor(Math.random() * gw), j = Math.floor(Math.random() * gh); if (!ok(i, j)) continue; const c = cellC(i, j);
+      if ([...avoid, ...pts].some(p => Math.hypot(p.x - c.x, p.y - c.y) < (w.t === 'coin' ? 18 : 40))) continue; pts.push({...w, x: c.x, y: c.y, got: 0}); break; } }
+  return pts;
+}
+function checkPicks(){ if (!S.picks || !S.joined) return; for (const p of S.picks) { if (p.got || Math.hypot(p.x - S.px, p.y - S.py) > 7) continue; p.got = 1;
+  if (p.t === 'coin') { S.gold += p.v; toast(`🪙 +${p.v} zlaťáků`); refreshHud(); }
+  else if (p.t === 'skin') { S.skin[p.id] = 1; const b = BOYS.find(x => x.id === p.id); showFind(SKINS[p.id].img, SKINS[p.id].n, `${b.name} ho hned obléká! Od teď bojuje v kostýmu a má odemčenou ⚡ ultimátku.`); }
+  else { S.items[p.id] = 1; showFind(ITEMS[p.id].img, ITEMS[p.id].n, ITEMS[p.id].h); }
+  save(); } }
+function showFind(img, title, txt){ path = []; openWin(`<h2>✨ Nález!<button class="x">✕</button></h2><div class="list" style="align-items:center;text-align:center"><img src="${A}${img}.webp" style="max-height:46vh;max-width:90%;filter:drop-shadow(0 0 24px #ffc845)"><div style="font-size:24px;color:#ffe9a8">${title}</div><div style="font-size:16px">${txt}</div><button class="bigbtn" id="fOk">Super!</button></div>`); $('fOk').onclick = closeWin; refreshHud(); }
+function poiVisible(k){ if (k === 'home') return true; if (k === 'hrad' && S.destroyed) return false; if (k === 'expo') return S.step >= 3; return S.step >= 4; }
+function monVisible(k){ return S.joined && S.step >= 3 && !S.beat[k] && (!MONS[k].nw || IMG['mon_' + k + '_map']); }
 function drawPoi(k, p){
   const X = wx(p.x), Y = wy(p.y), tgt = questTarget(), hot = tgt && tgt.k === k;
   const s = (1 + (hot ? .12 * Math.sin(tAnim * 5) : 0)) * ovK();
@@ -411,7 +539,7 @@ function questTarget(){
   if (S.step === 2) return {k:'home', ...POI.home};
   if (S.step === 3) return {k:'expo', ...POI.expo};
   if (S.step >= 4) {
-    if (level() >= 5) return {k:'hrad', ...POI.hrad};
+    if (level() >= 5 && !S.destroyed) return {k:'hrad', ...POI.hrad};
     let best = null, bd = 1e9; for (const [k, m] of Object.entries(MONS)) { if (S.beat[k]) continue; const d = Math.hypot(m.x - S.px, m.y - S.py); if (d < bd) { bd = d; best = {k, ...m}; } }
     return best || {k:'hrad', ...POI.hrad};
   }
@@ -459,8 +587,11 @@ function arrive(){
     else openExpo(); pending = null; return; }
   if (S.step >= 4 && near(POI.zabka, 14)) { openZabka(); pending = null; return; }
   if (S.step >= 4 && near(POI.hrad, 14)) { pending = null;
+    if (S.destroyed) { toast('Ze školy zbyly jen trosky. 3 roky prázdnin! 🎉'); return; }
     if (level() < 5) toast('🏰 Brána je zamčená. Potřebujete úroveň 5 (teď ' + level() + ').');
-    else playCut(CUT.hrad, () => {}); return; }
+    else if (!S.beat.christian) playCut(CUT.christian, () => startBattle('christian'));
+    else if (!S.beat.magda) playCut(CUT.inside, () => startBattle('magda'));
+    else showChoice(); return; }
 }
 
 // ====================== VSTUP ======================
@@ -495,7 +626,7 @@ function refreshHud(){
   document.getElementById('xpb').style.width = (S.xp % LVLXP) + '%';
   document.getElementById('gold').textContent = S.gold;
   document.getElementById('faces').innerHTML = party().map(b => { const mh = maxHp(b), h = S.hp[b.id];
-    return `<div class="face ${h <= 0 ? 'out' : ''}" style="background-image:url(${A}${b.img}.webp);background-position:50% 12%;background-size:160%"><b><i style="width:${h / mh * 100}%"></i></b></div>`; }).join('');
+    return `<div class="face ${h <= 0 ? 'out' : ''}" style="background-image:url(${A}${boyFace(b)}.webp);background-position:50% 12%;background-size:160%"><b><i style="width:${h / mh * 100}%"></i></b></div>`; }).join('');
 }
 function setQuest(){ hintDirty = 1;
   const q = document.getElementById('qtext'), h = document.getElementById('qhead');
@@ -505,6 +636,7 @@ function setQuest(){ hintDirty = 1;
     3: ['ÚKOL · EXPO 58', 'Dojděte do Kouzelného stánku Expo 58 v Letenských sadech 🎪'],
   };
   let t = T[S.step];
+  if (S.destroyed) { h.textContent = 'KAPITOLA 1 HOTOVÁ 🎉'; q.textContent = '3 roky prázdnin! Sbírej poklady, kostýmy a hledej další příšery.'; return; }
   if (S.step >= 4) { const left = Object.keys(MONS).filter(k => !S.beat[k]).length;
     t = level() >= 5 ? ['FINÁLE', 'Jste dost silní! Hrad Letohrad (škola) čeká 🏰'] : ['VYSKILLUJ SE · úroveň ' + level() + ' / 5', `Porazte příšery na Letné (zbývá ${left}). Jídlo v Žabce 🐸, vylepšení v Expu 🛸`]; }
   if (!t) t = ['', '']; h.textContent = t[0]; q.textContent = t[1];
@@ -542,6 +674,14 @@ const CUT = {
     {img:'npc_zabka_obchod', name:'Žabka', t:'A teď hurá na mapu! Hledejte příšery, sbírejte XP a vyskillujte se na úroveň 5.'},
     {img:'skola_car_a_kouzel_magda', name:'Žabka', t:'Pak vás čeká hrad Letohrad. Bránu hlídá asistent Christian a uvnitř paní ředitelka Magda, Strážkyně hradu. Hodně štěstí!'},
   ],
+  christian:[
+    {img:'lm_letohrad', name:'Hrad Letohrad', t:'Před bránou školy stojí asistent paní ředitelky.'},
+    {img:'boss_christian', fb:'boss_placeholder', name:'Christian', t:'Stát! Do školy projde jen ten, kdo porazí mě. A to musí zvládnout Logik, Mág i Silák!'},
+  ],
+  inside:[
+    {img:'lm_letohrad', name:'Vypravěč', t:'Brána se otevírá. Chodby jsou tiché… až moc tiché.'},
+    {img:'boss_magda', fb:'skola_car_a_kouzel_magda', name:'Paní ředitelka Magda', t:'Tak vy jste ti hrdinové z Letné? Moji školu musí dobýt všichni čtyři. Logik, Vtipař, Mág i Silák. Začínáme!'},
+  ],
   hrad:[
     {img:'lm_letohrad', name:'Hrad Letohrad', t:'Brána se se skřípěním otevírá… Christian a paní ředitelka Magda vás čekají v další verzi hry!'},
   ],
@@ -552,7 +692,7 @@ function nextCut(){
   const el = document.getElementById('cut');
   if (!cutQ.length) { el.classList.remove('show'); const d = cutDone; cutDone = null; d && d(); return; }
   const c = cutQ.shift(); const st = document.getElementById('cutStage');
-  st.innerHTML = c.img ? `<img src="${A}${c.img}.webp" class="${c.glow ? 'glow' : ''}">` : '';
+  st.innerHTML = c.img ? `<img src="${A}${c.img}.webp" class="${c.glow ? 'glow' : ''}" ${c.fb ? `onerror="this.onerror=null;this.src='${A}${c.fb}.webp'"` : ''}>` : '';
   document.getElementById('cutName').textContent = c.name; document.getElementById('cutText').textContent = c.t;
   el.classList.remove('shake'); if (c.shake) { void el.offsetWidth; el.classList.add('shake'); }
 }
@@ -562,25 +702,37 @@ document.getElementById('cut').addEventListener('click', nextCut);
 let B = null;
 const $ = id => document.getElementById(id);
 function startBattle(k){
-  path = []; walking = false; const m = MONS[k];
-  const pt = party(); let act = pt.findIndex(b => S.hp[b.id] > 0); if (act < 0) { act = 0; }
-  B = {k, m, hp: m.hp, act, cq: null, wrong: new Set(), shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, exactHit: false, extra: 0};
-  $('scene').style.backgroundImage = `url(${A}${m.bg}.webp)`;
+  path = []; walking = false; const def = MONS[k] || BOSS[k];
+  const pt = party(); let act = pt.findIndex(b => S.hp[b.id] > 0); if (act < 0) act = 0;
+  B = {k, def, stages: def.stages || [def], si: 0, act, cq: null, wrong: new Set(), shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, extra: 0, ultUsed: false};
   $('battle').classList.add('show');
-  setMon('idle'); setBoy(); updCards();
-  // nejlepší kluk pro typ
-  const hintRole = m.kind === 'riddle' ? '🧠 Logik' : m.kind === 'joke' ? '😂 Vtipař' : m.type === 'spirit' ? '✨ Mág' : '💪 Silák';
-  $('eWeak').textContent = 'slabina: ' + hintRole;
-  say(m.intro);
-  if (m.kind === 'fight') renderFight(); else renderChallenge(true);
+  enterStage(0, true);
 }
+function enterStage(i, first){
+  const def = B.def, st = Object.assign({}, def, B.stages[i] === def ? {} : B.stages[i]);
+  B.si = i; B.m = st; B.hp = st.hp; B.progress = 0; B.cq = null; B.used = new Set(); B.wrong = new Set(); B.shield = 0; B.focus = 1; B.confused = 0; B.weak = 0; B.dodge = 0; B.monFail = 0;
+  $('scene').style.backgroundImage = `url(${A}${st.bg}.webp)`;
+  if (st.need) { const pi = party().findIndex(b => b.id === st.need); if (pi >= 0 && S.hp[st.need] > 0) B.act = pi; }
+  setMon('idle'); setBoy(); updCards();
+  const who = {mata:'🧠 Logik', niky:'😂 Vtipař', fanda:'✨ Mág', jasa:'💪 Silák'};
+  const hintRole = st.need ? who[st.need] : st.kind === 'riddle' ? who.mata : st.kind === 'joke' ? who.niky : st.type === 'spirit' ? who.fanda : who.jasa;
+  $('eWeak').textContent = (B.stages.length > 1 ? `fáze ${i + 1}/${B.stages.length} · ` : '') + (st.need ? 'bojuje: ' : 'slabina: ') + hintRole;
+  if (B.stages.length > 1) stageBanner(`Fáze ${i + 1}/${B.stages.length}`, st.title || '');
+  say(st.intro);
+  if (st.kind === 'fight') renderFight(); else renderChallenge(true);
+}
+function stageBanner(t1, t2){ const d = document.createElement('div'); d.className = 'stageb'; d.innerHTML = `<b>${t1}</b><span>${t2}</span>`; $('scene').appendChild(d); setTimeout(() => d.remove(), 2200); }
 function cur(){ return party()[B.act]; }
-function setMon(p){ const m = $('monImg'); const src = `${A}mon_${B.k}_${p}.webp`; if (!m.src.endsWith(src)) m.src = src; }
-function setBoy(){ const b = cur(); $('boyImg').src = `${A}${b.img}.webp`; $('boyImg').classList.remove('faint'); }
+function setMon(p){ const m = $('monImg'), pre = B.m.img || ('mon_' + B.k), src = `${A}${pre}_${p}.webp`;
+  m.style.filter = B.m.filter ? B.m.filter + ' drop-shadow(0 8px 10px #000a)' : '';
+  if (B.monFail) { m.src = `${A}${B.m.fallback}.webp`; return; }
+  m.onerror = () => { if (B && B.m.fallback) { B.monFail = 1; m.onerror = null; m.src = `${A}${B.m.fallback}.webp`; } else if (!m.src.endsWith('_idle.webp')) { m.src = `${A}${pre}_idle.webp`; } };
+  if (!m.src.endsWith(src)) m.src = src; }
+function setBoy(){ const b = cur(); $('boyImg').src = `${A}${boyImg(b)}.webp`; $('boyImg').classList.remove('faint'); }
 function updCards(){
   const m = B.m; $('eName').textContent = m.name; $('eLvl').textContent = 'úr. ' + m.lvl;
   if (m.kind === 'fight') { $('eHp').style.width = Math.max(0, B.hp / m.hp * 100) + '%'; $('eHpt').textContent = Math.max(0, B.hp) + ' / ' + m.hp; $('eHp').style.background = B.hp / m.hp < .3 ? 'var(--hpbad)' : 'var(--hp)'; }
-  else { const need = 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.kind === 'riddle' ? 'hádanky ' : 'vtipy ') + B.progress + ' / ' + need; $('eHp').style.background = '#9b7ede'; }
+  else { const need = m.count || 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.label || (m.kind === 'riddle' ? 'hádanky' : 'vtipy')) + ' ' + B.progress + ' / ' + need; $('eHp').style.background = '#9b7ede'; }
   const b = cur(), mh = maxHp(b), h = Math.max(0, S.hp[b.id]);
   $('bName').textContent = b.name; $('bRole').textContent = b.ic + ' ' + b.role;
   $('bHp').style.width = (h / mh * 100) + '%'; $('bHp').style.background = h / mh < .3 ? 'var(--hpbad)' : 'var(--hp)'; $('bHpt').textContent = h + ' / ' + mh;
@@ -588,7 +740,7 @@ function updCards(){
 }
 function say(h){ $('bMsg').innerHTML = h; }
 function renderSwitch(){
-  const pt = party(); $('bSw').innerHTML = pt.map((b, i) => `<div class="sw ${i === B.act ? 'act2' : ''} ${S.hp[b.id] <= 0 ? 'out' : ''}" data-i="${i}" style="background-image:url(${A}${b.img}.webp);background-position:50% 12%;background-size:170%"><span class="r">${b.ic}</span></div>`).join('')
+  const pt = party(); $('bSw').innerHTML = pt.map((b, i) => `<div class="sw ${i === B.act ? 'act2' : ''} ${S.hp[b.id] <= 0 ? 'out' : ''}" data-i="${i}" style="background-image:url(${A}${boyFace(b)}.webp);background-position:50% 12%;background-size:170%"><span class="r">${b.ic}</span></div>`).join('')
     + `<button class="mini" id="bBag">🎒</button><button class="mini" id="bRun" style="margin-left:6px">🏃 Utéct</button>`;
   $('bSw').querySelectorAll('.sw').forEach(el => el.onclick = () => switchTo(+el.dataset.i));
   $('bBag').onclick = () => openBag(true); $('bRun').onclick = () => endBattle(false, true);
@@ -622,13 +774,25 @@ function renderFight(){
   const b = cur(), up = S.up[b.id];
   $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '';
   $('bActs').innerHTML = b.sk.map((s, i) => `<button class="act ${b.cls}" data-s="${i}">${s.n}<small>${s.h}${s.t === 'dmg' ? ' · ' + dmgOf(b, s) + ' dmg' : ''}</small></button>`).join('')
-    + `<button class="act" disabled>🔒 Ultimátka<small>odemkne kostým</small></button><button class="act" data-s="cola" ${S.inv.cola ? '' : 'disabled'}>🥤 Cola<small>tah navíc (${S.inv.cola || 0}×)</small></button>`;
+    + (S.skin && S.skin[b.id] ? `<button class="act ${b.cls}" data-s="ult" ${B.ultUsed ? 'disabled' : ''}>⚡ Ultimátka<small>${B.ultUsed ? 'použita' : 'jednou za souboj'}</small></button>` : `<button class="act" disabled>🔒 Ultimátka<small>odemkne kostým</small></button>`) + `<button class="act" data-s="cola" ${S.inv.cola ? '' : 'disabled'}>🥤 Cola<small>tah navíc (${S.inv.cola || 0}×)</small></button>`;
   $('bActs').querySelectorAll('[data-s]').forEach(el => el.onclick = () => playerAct(el.dataset.s));
+}
+async function ultimate(){
+  const b = cur(), m = B.m; B.ultUsed = true; const r = ROLEKEY[b.id];
+  const c = document.createElement('div'); c.className = 'cutin'; c.style.backgroundImage = `url(${A}hero_${r}_cutin.webp)`; $('scene').appendChild(c);
+  $('boyImg').src = `${A}hero_${r}_ultimate.webp`; await wait(1100); c.remove();
+  const fxn = {mag:'sparkle', silak:'punch', logik:'book', vtipar:'confetti'}[r];
+  fxi(fxn, 'mon'); setTimeout(() => fxi(fxn === 'confetti' ? 'laugh' : 'sparkle', 'mon'), 200); flash(); setTimeout(flash, 250);
+  let d = Math.round(32 * (1 + .12 * (level() - 1))); if (m.need && b.id !== m.need) d = Math.round(d * .4);
+  B.hp -= d; setMon('hit'); anim($('monImg'), 'hit'); pop('-' + d, 'mon', '#ffc845'); burst(.75, .4, ['#ffc845', '#ff6f61', '#7fd3f5', '#fff'], 60);
+  say(`⚡ <b>ULTIMÁTKA!</b> −${d}`); updCards(); await wait(1100); setBoy();
+  if (B.hp <= 0) return win(); setMon('idle'); afterPlayer();
 }
 const dmgOf = (b, s) => Math.round((s.d + S.up[b.id] * 3) * (1 + .12 * (level() - 1)));
 async function playerAct(si){
   if (B.lock) return; B.lock = true; const b = cur(), m = B.m;
   if (si === 'cola') { S.inv.cola--; B.extra = 1; say('🥤 Cola! ' + b.name + ' má tah navíc.'); B.lock = false; renderFight(); return; }
+  if (si === 'ult') return ultimate();
   const s = b.sk[+si];
   if (B.confused && Math.random() < .33) { B.confused--; say(`${b.name} je zmatený a praští sám sebe!`); anim($('boyImg'), 'hit'); hurtBoy(6); await wait(900); return afterPlayer(); }
   if (B.confused) B.confused--;
@@ -640,6 +804,8 @@ async function playerAct(si){
     if (s.el === 'magic') { if (m.type === 'spirit') { mult = 2; note = ' ✨ super účinné!'; } if (m.type === 'beast') { mult = .5; note = ' (slabé)'; } }
     if (s.el === 'phys') { if (m.type === 'beast' && b.id === 'jasa') { mult = 2; note = ' 💥 super účinné!'; } if (m.type === 'spirit' && Math.random() < .5) { await wait(350); say(`${s.n}… netrefil!`); pop('MINUL', 'mon', '#ddd'); await wait(900); return afterPlayer(); } }
     if (B.dodge) { B.dodge = 0; await wait(350); say(`${m.name} uskočil do stínu! Útok minul.`); pop('MINUL', 'mon', '#ddd'); await wait(900); return afterPlayer(); }
+    if (m.need && b.id !== m.need) { mult *= .25; note = ' (tohle zvládne hlavně ' + BOYS.find(x => x.id === m.need).name + ')'; }
+    if (b.id === 'fanda' && S.items && S.items.hul && s.el === 'magic') mult *= 1 + 4 / s.d;
     mult *= B.focus; if (B.focus > 1) note += ' (Analýza!)'; B.focus = 1;
     if (B.weak) { mult *= .7; B.weak--; }
     const crit = Math.random() < .12; if (crit) { mult *= 1.5; note += ' KRITICKÝ ZÁSAH!'; }
@@ -649,7 +815,7 @@ async function playerAct(si){
     say(`<b>${s.n}</b> −${d}${note}`); updCards(); await wait(800);
     if (B.hp <= 0) return win();
     setMon('idle');
-  } else if (s.t === 'shield') { B.shield = s.v; fxi('shield', 'boy', 'fxshield'); say(`🛡️ <b>${s.n}</b>`); await wait(900); }
+  } else if (s.t === 'shield') { B.shield = (b.id === 'fanda' && S.items && S.items.kniha) ? .15 : s.v; fxi('shield', 'boy', 'fxshield'); say(`🛡️ <b>${s.n}</b>`); await wait(900); }
   else if (s.t === 'focus') { B.focus = 1.6; fxi('sparkle', 'mon'); say(`🧠 <b>Analýza</b>: další zásah ×1,6`); await wait(800); }
   else if (s.t === 'stun') { fxi('laugh', 'mon'); await wait(400); if (Math.random() < s.p) { B.stun = 1; say(`😂 <b>Vtípek</b>! ${m.name} se směje a vynechá tah.`); burst(.75, .35, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8']); }
     else say(`😐 ${m.name} se nezasmál.`); await wait(900); }
@@ -662,7 +828,7 @@ async function enemyTurn(){
   if (B.stun) { B.stun = 0; B.lock = false; renderFight(); say(`${m.name} se pořád směje. Jsi na tahu!`); return; }
   const tot = m.moves.reduce((a, x) => a + x.w, 0); let r = Math.random() * tot, mv = m.moves[0]; for (const x of m.moves) { if ((r -= x.w) < 0) { mv = x; break; } }
   setMon('attack'); anim($('monImg'), 'lungeL'); await wait(380);
-  if (mv.d) { let d = Math.round(mv.d * (1 + .1 * (m.lvl - 1))); if (B.shield) { d = Math.round(d * B.shield); B.shield = 0; fxi('shield', 'boy', 'fxshield'); } fxi('punch', 'boy'); flash(); anim($('boyImg'), 'hit'); pop('-' + d, 'boy', '#ff6f61'); hurtBoy(d); say(`${m.name}: <b>${mv.n}</b> −${d}`); }
+  if (mv.d) { let d = Math.round(mv.d * (1 + .1 * (m.lvl - 1))); if (b.id === 'fanda' && S.items && S.items.plast) d = Math.round(d * .75); if (B.shield) { d = Math.round(d * B.shield); B.shield = 0; fxi('shield', 'boy', 'fxshield'); } fxi('punch', 'boy'); flash(); anim($('boyImg'), 'hit'); pop('-' + d, 'boy', '#ff6f61'); hurtBoy(d); say(`${m.name}: <b>${mv.n}</b> −${d}`); }
   else if (mv.eff === 'skip') { B.skipNext = 1; say(`${m.name}: <b>${mv.n}</b>! ${b.name} je oslněný a vynechá tah.`); flash(); }
   else if (mv.eff === 'confuse') { B.confused = 2; say(`${m.name}: <b>${mv.n}</b>! ${b.name} je zmatený (může praštit sám sebe).`); }
   else if (mv.eff === 'weak') { B.weak = 2; say(`${m.name}: <b>${mv.n}</b>! Útoky party jsou 2 tahy slabší.`); }
@@ -687,17 +853,26 @@ async function lose(){
 }
 async function win(){
   const m = B.m; setMon('defeat'); anim($('monImg'), 'hit'); burst(.75, .4, ['#ffc845', '#fff', '#7dff9a'], 40);
-  const before = level(); S.xp += m.xp; S.gold += m.gold; S.beat[B.k] = 1; if (m.loot) S.loot[m.loot.id] = 1;
-  say(`🏆 <b>${m.name}</b> ${m.f ? 'poražena' : 'poražen'}!<br>+${m.xp} XP · +${m.gold} 🪙${m.loot ? ' · ' + m.loot.ic + ' ' + m.loot.n : ''}${level() > before ? '<br>⭐ <b>Nová úroveň ' + level() + '!</b> Parta je silnější a uzdravená.' : ''}`);
+  if (B.si < B.stages.length - 1) {
+    for (const x of party()) if (S.hp[x.id] > 0) S.hp[x.id] = Math.min(maxHp(x), S.hp[x.id] + 20);
+    say(`✅ <b>Fáze ${B.si + 1} zvládnutá!</b> Parta si trochu odpočine (+20 HP).`); updCards();
+    $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = ''; $('bActs').innerHTML = `<button class="act" style="grid-column:1/3" id="bOk">Další fáze ▸</button>`;
+    $('bOk').onclick = () => enterStage(B.si + 1); save(); return;
+  }
+  const d = B.def, k = B.k;
+  const before = level(); S.xp += d.xp; S.gold += d.gold; S.beat[k] = 1; if (d.loot) S.loot[d.loot.id] = 1;
+  say(`🏆 <b>${d.name}</b> ${d.f ? 'poražena' : 'poražen'}!<br>+${d.xp} XP · +${d.gold} 🪙${d.loot ? ' · ' + d.loot.ic + ' ' + d.loot.n : ''}${level() > before ? '<br>⭐ <b>Nová úroveň ' + level() + '!</b>' : ''}`);
   if (level() > before) healAll();
-  $('bActs').className = 'acts'; $('bActs').innerHTML = `<button class="act" style="grid-column:1/3" id="bOk">Pokračovat ▸</button>`; $('bOk').onclick = () => endBattle(true);
+  const next = k === 'christian' ? 'Vstoupit do školy ▸' : k === 'magda' ? 'Pokračovat ▸' : 'Pokračovat ▸';
+  $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = ''; $('bActs').innerHTML = `<button class="act" style="grid-column:1/3" id="bOk">${next}</button>`;
+  $('bOk').onclick = () => { endBattle(true); if (k === 'christian') { healAll(); playCut(CUT.inside, () => startBattle('magda')); } if (k === 'magda') showChoice(); };
   save(); refreshHud();
 }
 function endBattle(won, fled){
   $('battle').classList.remove('show'); B = null; save(); refreshHud(); setQuest();
   if (fled) { toast('Utekli jste. Příšera počká…'); const m = MONS[pendingBack || 'bludicka']; }
   if (won && S.step === 1) toast('Cesta je volná! Pokračuj do Pevnosti Kolařík 🏯');
-  if (won && level() >= 5 && S.step >= 4) toast('⭐ Úroveň 5! Hrad Letohrad je otevřený 🏰');
+  if (won && level() >= 5 && S.step >= 4 && !S.beat.christian) toast('⭐ Úroveň 5! Hrad Letohrad je otevřený 🏰');
   if (fled) { // odstoupit od příšery
     const a = Math.random() * 6.28; const c = snap(S.px + Math.cos(a) * 22, S.py + Math.sin(a) * 22); S.px = c.x; S.py = c.y; }
 }
@@ -710,17 +885,17 @@ const JOKE_OK = ['Příšera se válí smíchy!','Ha ha ha! To je ono!','Konečn
 function auraBig(plus){ const d = document.createElement('div'); d.className = 'aurabig ' + (plus ? 'plus' : 'minus'); d.textContent = plus ? 'AURA +' : 'AURA −';
   $('scene').appendChild(d); setTimeout(() => d.remove(), 1300); }
 function renderChallenge(first){
-  const m = B.m, b = cur(), need = m.kind === 'riddle' ? 'mata' : 'niky';
+  const m = B.m, b = cur(), need = m.need || (m.kind === 'riddle' ? 'mata' : 'niky');
   setMon('talk');
   if (b.id !== need) {
-    say((first ? m.intro + '<br>' : '') + (m.kind === 'riddle' ? `👉 Hádanku slyší jen <b>Máťa 🧠</b>` : `👉 Vtip dokončí jen <b>Niky 😂</b>`));
+    say((first ? m.intro + '<br>' : '') + (m.kind === 'riddle' ? `👉 Hádanku slyší jen <b>Máťa 🧠</b>` : m.eng ? `👉 Angličtinu zvládne jen <b>Niky 😂</b>` : `👉 Vtip dokončí jen <b>Niky 😂</b>`));
     $('bActs').innerHTML = ''; return;
   }
   const list = m.kind === 'riddle' ? m.q : m.j;
   if (!B.cq) { let pool = list.map((q, i) => i).filter(i => !B.used.has(i)); if (!pool.length) { B.used.clear(); pool = list.map((q, i) => i); }
     const qi = pool[Math.floor(Math.random() * pool.length)]; B.used.add(qi); B.cq = list[qi]; B.wrong = new Set(); }
   const q = B.cq, txt = q[0].replace('___', '<span style="border-bottom:3px dotted #2b1d2e;padding:0 18px"> </span>');
-  say((m.kind === 'riddle' ? '🧠 ' : '🎤 „') + txt + (m.kind === 'joke' ? '“' : ''));
+  say(m.eng ? '🇬🇧 ' + txt : (m.kind === 'riddle' ? '🧠 ' : '🎤 „') + txt + (m.kind === 'joke' ? '“' : ''));
   $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '1fr';
   $('bActs').innerHTML = q[1].map((o, i) => `<button class="act ${m.kind === 'riddle' ? 'log' : 'vti'}" data-o="${i}" style="text-align:left" ${B.wrong.has(i) ? 'disabled' : ''}>${'ABC'[i]}) ${o}</button>`).join('');
   $('bActs').querySelectorAll('[data-o]').forEach(el => el.onclick = () => answer(+el.dataset.o));
@@ -729,15 +904,17 @@ async function answer(o){
   if (B.lock) return; B.lock = true; const m = B.m, q = B.cq;
   if (o === q[2]) {
     B.progress++; auraBig(true); setMon('laugh'); flash();
-    if (m.kind === 'joke') { fxi('confetti', 'mon'); setTimeout(() => fxi('laugh', 'mon'), 250); burst(.75, .4, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#fff'], 50);
+    if (m.eng) { fxi('sparkle', 'mon'); say(`✅ ${q[0].replace('___', '<b>' + q[1][o] + '</b>')}<br>Great job! 🇬🇧`); }
+    else if (m.kind === 'joke') { fxi('confetti', 'mon'); setTimeout(() => fxi('laugh', 'mon'), 250); burst(.75, .4, ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#fff'], 50);
       say(`😂 „${q[0].replace('___', '<b>' + q[1][o] + '</b>')}“<br>${JOKE_OK[Math.floor(Math.random() * JOKE_OK.length)]}`); }
     else { fxi('sparkle', 'mon'); burst(.75, .4, ['#7fd3f5', '#ffc845', '#fff']); say(`✅ <b>${q[1][o]}</b>! ${QUIP_OK[Math.floor(Math.random() * QUIP_OK.length)]}`); }
     B.cq = null; updCards(); await wait(1700); B.lock = false;
-    if (B.progress >= 3) return win(); return renderChallenge(false);
+    if (B.progress >= (m.count || 3)) return win(); return renderChallenge(false);
   }
   B.wrong.add(o); auraBig(false); setMon('angry'); anim($('monImg'), 'lungeL'); anim($('boyImg'), 'hit'); fxi('punch', 'boy');
-  pop('-' + m.pen, 'boy', '#ff6f61'); hurtBoy(m.pen);
-  say(`❌ ${QUIP_BAD[Math.floor(Math.random() * QUIP_BAD.length)]} −${m.pen} HP`);
+  const pen = (cur().id === 'niky' && S.items && S.items.ovecka) ? Math.ceil((m.pen || 8) / 2) : (m.pen || 8);
+  pop('-' + pen, 'boy', '#ff6f61'); hurtBoy(pen);
+  say(`❌ ${m.eng ? 'Wrong! ' : ''}${QUIP_BAD[Math.floor(Math.random() * QUIP_BAD.length)]} −${pen} HP`);
   updCards(); await wait(1400); B.lock = false;
   if (S.hp[cur().id] <= 0) { B.cq = null; return boyDown(); }
   renderChallenge(false);
@@ -758,9 +935,11 @@ function useFood(id){
 }
 function openBag(inBattle){
   const rows = FOOD.filter(f => S.inv[f.id]).map(f => `<div class="it"><div class="ic">${f.ic}</div><div class="t">${f.n} ×${S.inv[f.id]}<small>${f.h || '+' + f.heal + ' HP'}</small></div><button data-u="${f.id}">Použít</button></div>`).join('') || '<div class="it"><div class="t">Batoh je prázdný. Zajdi do Žabky 🐸</div></div>';
-  const loot = Object.values(MONS).filter(m => S.loot[m.loot.id]).map(m => `<div class="it"><div class="ic">${m.loot.ic}</div><div class="t">${m.loot.n}<small>magický předmět</small></div></div>`).join('');
+  const found = [...Object.entries(SKINS).filter(([id]) => S.skin[id]).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>oblečeno · ultimátka ⚡</small></div></div>`),
+    ...Object.entries(ITEMS).filter(([id]) => S.items[id]).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>${k.h}</small></div></div>`)].join('');
+  const loot = found + Object.values(MONS).filter(m => m.loot && S.loot[m.loot.id]).map(m => `<div class="it"><div class="ic">${m.loot.ic}</div><div class="t">${m.loot.n}<small>magický předmět</small></div></div>`).join('');
   const hp = party().map(b => `<div class="it"><img class="ic" src="${A}${b.img}.webp" style="border-radius:50%;object-fit:cover;object-position:50% 10%"><div class="t">${b.name} · ${b.ic} ${b.role}<small>HP ${S.hp[b.id]} / ${maxHp(b)} · schopnosti +${S.up[b.id]}</small></div></div>`).join('');
-  openWin(`<h2>🎒 Batoh<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold} · Úroveň ${level()} · XP ${S.xp}</div><div class="list"><div class="sec">Jídlo</div>${rows}${loot ? '<div class="sec">Předměty</div>' + loot : ''}<div class="sec">Parta</div>${hp}<div class="sec">Hra</div><div class="it"><div class="t">Začít znovu od prologu<small>smaže uložený postup</small></div><button id="reset">Nová hra</button></div></div>`);
+  openWin(`<h2>🎒 Batoh<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold} · Úroveň ${level()} · XP ${S.xp}</div><div class="list"><div class="sec">Jídlo</div>${rows}${loot ? '<div class="sec">Kostýmy a předměty</div>' + loot : ''}<div class="sec">Parta</div>${hp}<div class="sec">Hra</div><div class="it"><div class="t">Začít znovu od prologu<small>smaže uložený postup</small></div><button id="reset">Nová hra</button></div></div>`);
   $('win').querySelectorAll('[data-u]').forEach(el => el.onclick = () => useFood(el.dataset.u));
   $('reset').onclick = () => { if (B) return; S = defState(); save(); location.reload(); };
 }
@@ -771,15 +950,40 @@ function openZabka(){
 }
 function openExpo(){
   const up = BOYS.map(b => { const c = 50 * (S.up[b.id] + 1); return `<div class="it"><img class="ic" src="${A}${b.img}.webp" style="border-radius:50%;object-fit:cover;object-position:50% 10%"><div class="t">${b.name} · ${b.role}<small>schopnosti úroveň ${S.up[b.id]} → ${S.up[b.id] + 1} (+3 síla)</small></div><button data-up="${b.id}" ${S.gold < c ? 'disabled' : ''}>${c} 🪙</button></div>`; }).join('');
-  const skins = [['Mág','Plášť s hvězdami a křišťálová hůl','hero_mag_portrait'],['Silák','Karate gi a ohnivé pěsti',''],['Logik','Runová mikina a holomapa',''],['Vtipař','Záplatovaná bunda a gumové kuře','']]
-    .map(s => `<div class="it">${s[2] ? `<img class="ic" src="${A}${s[2]}.webp">` : '<div class="ic">🧥</div>'}<div class="t">Kostým: ${s[0]}<small>${s[1]} · vybojuj u bossů, nebo koupíš v další verzi</small></div><button disabled>🔒</button></div>`).join('');
-  const items = [['item_fanda_hul','Fandova hůl'],['item_fanda_kniha','Kniha kouzel'],['item_fanda_plast','Hvězdný plášť'],['item_niky_ovecka_aura_plus','Ovečka Aura Plus']]
-    .map(s => `<div class="it"><img class="ic" src="${A}${s[0]}.webp"><div class="t">${s[1]}<small>magický předmět · brzy</small></div><button disabled>🔒</button></div>`).join('');
+  const skins = Object.entries(SKINS).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>${S.skin[id] ? 'už ho máte ✔' : 'najdeš na mapě, nebo kup · odemkne ultimátku'}</small></div><button data-skin="${id}" ${S.skin[id] || S.gold < 150 ? 'disabled' : ''}>${S.skin[id] ? '✔' : '150 🪙'}</button></div>`).join('');
+  const items = Object.entries(ITEMS).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>${k.h} · ${S.items[id] ? 'máte ✔' : 'hledej na mapě'}</small></div></div>`).join('');
   openWin(`<h2><img src="${A}npc_zabka_obchod.webp" style="height:44px">Expo 58<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold}</div><div class="list"><div class="sec">Vylepšit schopnosti</div>${up}<div class="sec">Kostýmy (skiny)</div>${skins}<div class="sec">Magické předměty</div>${items}</div>`);
+  $('win').querySelectorAll('[data-skin]').forEach(el => el.onclick = () => { const id = el.dataset.skin; if (S.gold < 150 || S.skin[id]) return; S.gold -= 150; S.skin[id] = 1; save(); openExpo(); toast('Kostým koupen! ⚡ Ultimátka odemčena'); });
   $('win').querySelectorAll('[data-up]').forEach(el => el.onclick = () => { const id = el.dataset.up, c = 50 * (S.up[id] + 1); if (S.gold < c) return; S.gold -= c; S.up[id]++; save(); openExpo(); toast('Vylepšeno! 💪'); });
 }
 $('winOv').addEventListener('click', e => { if (e.target.id === 'winOv') closeWin(); });
 
+function showChoice(){
+  openWin(`<h2>🏆 Škola dobyta!<button class="x">✕</button></h2><div class="list" style="text-align:center;align-items:center"><img src="${A}lm_letohrad.webp" style="max-height:34vh"><div style="font-size:20px">Výborně, dobyli jste školu Letohrad!<br>Přejete si školu obsadit a bydlet v ní, nebo školu zničit?</div>
+    <button class="bigbtn" id="chOcc">🏠 Obsadit a bydlet v ní</button><button class="bigbtn" id="chBoom" style="background:linear-gradient(#ffb0a0,#ff6f61)">💥 Zničit</button></div>`);
+  $('chOcc').onclick = () => openWin(`<h2>🤔 Opravdu?<button class="x">✕</button></h2><div class="list" style="text-align:center;align-items:center"><div style="font-size:22px;margin-top:20px">Seš si jistý?<br>Vážně nechceš školu zničit?</div><button class="bigbtn" id="chBoom2" style="background:linear-gradient(#ffb0a0,#ff6f61);font-size:28px">💥 Zničit</button></div>`) || ($('chBoom2').onclick = boom);
+  $('chBoom').onclick = boom;
+}
+async function boom(){
+  closeWin(); const o = $('boom'); o.classList.add('show'); o.innerHTML = `<canvas id="boomFx"></canvas><img id="bSchool" src="${A}lm_letohrad.webp"><div class="bTxt" id="bTxt">Paní ředitelka Magda a Christian odlétají na koštěti… 🧹✨</div>`;
+  const sc = $('bSchool'); await wait(1800); $('bTxt').textContent = '3… 2… 1…'; sc.classList.add('rumble'); await wait(1600);
+  $('bTxt').textContent = ''; const fl = document.createElement('div'); fl.className = 'bFlash'; o.appendChild(fl);
+  for (const [n, d] of [['punch', 0], ['sparkle', 120], ['confetti', 260], ['punch', 380], ['sparkle', 520]]) setTimeout(() => { const i = document.createElement('img'); i.src = `${A}fx_${n}.webp`; i.className = 'bFx'; i.style.left = (35 + Math.random() * 30) + '%'; i.style.top = (30 + Math.random() * 25) + '%'; o.appendChild(i); setTimeout(() => i.remove(), 1600); }, d);
+  sc.classList.remove('rumble'); sc.classList.add('blown');
+  const c = $('boomFx'); c.width = innerWidth; c.height = innerHeight; const g = c.getContext('2d'); let ps = [];
+  for (let i = 0; i < 160; i++) { const a = Math.random() * 6.28, v = 3 + Math.random() * 13; ps.push({x: c.width / 2, y: c.height * .45, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 5, s: 3 + Math.random() * 9, c: ['#7a6a5e', '#9b8b7a', '#ffc845', '#ff6f61', '#7d5cc6', '#fff'][i % 6], l: 1}); }
+  const st = performance.now(); await new Promise(r => { (function f(){ g.clearRect(0, 0, c.width, c.height); ps = ps.filter(p => (p.l -= .008) > 0);
+    for (const p of ps) { p.x += p.vx; p.y += p.vy; p.vy += .25; g.globalAlpha = p.l; g.fillStyle = p.c; g.fillRect(p.x, p.y, p.s, p.s); }
+    if (performance.now() - st < 2600) requestAnimationFrame(f); else r(); })(); });
+  S.destroyed = 1; S.step = Math.max(S.step, 5); save();
+  const lines = [['char_fanda_mag', 'Wow!'], ['char_mata_logik', 'Skvělý!'], ['char_jasa_silak', 'Pecka! Bomba!'], ['char_niky_vtipar', 'Superstar!']];
+  o.innerHTML = `<canvas id="boomFx"></canvas><div class="bParty"><img src="${A}party_celebrate.webp">${['Wow!', 'Skvělý!', 'Pecka! Bomba!', 'Superstar!'].map((t, i) => `<div class="bBub" style="left:${14 + i * 24}%;top:${i % 2 ? 2 : -6}%;animation-delay:${.6 + i * .4}s">${t}</div>`).join('')}</div>
+    <div class="bBig">3 roky prázdnin! 🎉</div><button class="bigbtn bCont" id="bCont">Pokračovat ▸</button>`;
+  const c2 = $('boomFx'); c2.width = innerWidth; c2.height = innerHeight; const g2 = c2.getContext('2d'); let cf = [];
+  const t0 = performance.now(); (function f(){ if (!o.classList.contains('show')) return; if (cf.length < 160) cf.push({x: Math.random() * c2.width, y: -10, vy: 2 + Math.random() * 3, vx: Math.random() * 2 - 1, s: 5 + Math.random() * 6, c: ['#ffc845', '#7dff9a', '#ff6f61', '#4fb3e8', '#9b7ede'][Math.floor(Math.random() * 5)]});
+    g2.clearRect(0, 0, c2.width, c2.height); for (const p of cf) { p.x += p.vx; p.y += p.vy; if (p.y > c2.height) p.y = -10; g2.fillStyle = p.c; g2.fillRect(p.x, p.y, p.s, p.s * .6); } requestAnimationFrame(f); })();
+  $('bCont').onclick = () => { o.classList.remove('show'); o.innerHTML = ''; setQuest(); refreshHud(); toast('Kapitola 1 dokončena! 🎉'); };
+}
 const hotStart = d => { if (d && d.step != null) S = d; boot(); };
 try { window.claude?.hot?.ready ? window.claude.hot.ready(hotStart) : hotStart(window.claude?.hot?.data); } catch(e) { boot(); }
 </script>
