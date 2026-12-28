@@ -457,6 +457,20 @@ function drawHintPath(){ if (!hintPath.length || cam.overview && false) return;
 function tracePath(){ ctx.beginPath(); ctx.moveTo(wx(S.px), wy(S.py)); for (const p of path) ctx.lineTo(wx(p.x), wy(p.y)); }
 function ring(X, Y, r, c){ ctx.beginPath(); ctx.ellipse(X, Y, r * 1.4, r * .6, 0, 0, 7); ctx.strokeStyle = c; ctx.lineWidth = 3; ctx.stroke(); }
 function shadow(X, Y, w){ ctx.beginPath(); ctx.ellipse(X, Y, w, w * .35, 0, 0, 7); ctx.fillStyle = '#2b1d2e55'; ctx.fill(); }
+function feetShadow(X, Y, w){ // měkký stín pod nohama
+  ctx.save(); ctx.translate(X, Y); ctx.scale(1, .26);
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, w); g.addColorStop(0, '#1a1030d0'); g.addColorStop(.65, '#1a103077'); g.addColorStop(1, '#1a103000');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, w, 0, 7); ctx.fill(); ctx.restore();
+}
+const GLOW = new Map(); // aura: rozmazaná silueta postavy (cache)
+function glowOf(img){
+  if (GLOW.has(img)) return GLOW.get(img);
+  const pad = Math.round(img.height * .12), c = document.createElement('canvas');
+  c.width = img.width + pad * 2; c.height = img.height + pad * 2; const g = c.getContext('2d');
+  g.shadowColor = '#fff2b0'; g.shadowBlur = pad * .6; g.shadowOffsetX = c.width;
+  for (let i = 0; i < 3; i++) g.drawImage(img, pad - c.width, pad);
+  const o = {c, pad}; GLOW.set(img, o); return o;
+}
 const SPR_H = 26 * 3.4; // výška postavy v px mapy
 const LMS = [ // ilustrace budov: střed spodní hrany půdorysu (m), šířka (m)
   {img:'lm_kolarik', x:252, y:140, w:58},
@@ -470,9 +484,12 @@ function drawPlayer(){
   let img; if (!S.joined) img = IMG.fanda_map_idle; else img = walking ? (dirUp ? IMG.party_map_up : IMG.party_map_down) : IMG.party_map_idle;
   const h = (S.joined ? SPR_H * 1.0 : SPR_H * .95) * ovK(), w = img.width / img.height * h;
   const bob = walking ? Math.abs(Math.sin(tAnim * 12)) * 5 : Math.sin(tAnim * 2.5) * 1.5;
-  shadow(X, Y, w * .45);
+  feetShadow(X, Y + h * .01, w * .56);
   ctx.save(); ctx.translate(X, Y - bob); if (facing < 0 && S.joined) ctx.scale(-1, 1);
-  ctx.drawImage(img, -w / 2, -h, w, h); ctx.restore();
+  const gl = glowOf(img), k = h / img.height;
+  ctx.globalAlpha = .8 + .2 * Math.sin(tAnim * 3);
+  ctx.drawImage(gl.c, -w / 2 - gl.pad * k, -h - gl.pad * k, gl.c.width * k, gl.c.height * k);
+  ctx.globalAlpha = 1; ctx.drawImage(img, -w / 2, -h, w, h); ctx.restore();
 }
 function label(X, Y, txt, sub, hot){
   const fs = (cam.overview ? 10 : 12) / cam.z; ctx.save(); ctx.font = `800 ${fs}px Baloo, sans-serif`;
@@ -772,7 +789,7 @@ function fxLoop(){ fxc.clearRect(0, 0, fx.width, fx.height); parts = parts.filte
   for (const p of parts) { p.x += p.vx; p.y += p.vy; p.vy += .15; fxc.globalAlpha = p.l; fxc.fillStyle = p.c; fxc.beginPath(); fxc.arc(p.x, p.y, p.s, 0, 7); fxc.fill(); }
   if (parts.length) requestAnimationFrame(fxLoop); else { burst.run = 0; fxc.clearRect(0, 0, fx.width, fx.height); } }
 
-function renderFight(){
+function renderFight(){ requestAnimationFrame(fitBoy);
   const b = cur(), up = S.up[b.id];
   $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '';
   $('bActs').innerHTML = b.sk.map((s, i) => `<button class="act ${b.cls}" data-s="${i}">${s.n}<small>${s.h}${s.t === 'dmg' ? ' · ' + dmgOf(b, s) + ' dmg' : ''}</small></button>`).join('')
@@ -991,6 +1008,15 @@ async function boom(){
 }
 const hotStart = d => { if (d && d.step != null) S = d; boot(); };
 try { window.claude?.hot?.ready ? window.claude.hot.ready(hotStart) : hotStart(window.claude?.hot?.data); } catch(e) { boot(); }
+
+function fitBoy(){ // hlava kluka vždy pod tabulkou se skóre
+  const sc = document.querySelector('#battle .scene'), c = document.getElementById('bCard'), im = document.getElementById('boyImg');
+  if (!sc || !c || !im || !sc.offsetHeight) return;
+  const top = c.offsetTop + c.offsetHeight + 6, H = sc.clientHeight;
+  im.style.height = Math.max(80, Math.min(H * .8, H - top)) + 'px';
+}
+new ResizeObserver(fitBoy).observe(document.getElementById('bCard'));
+addEventListener('resize', fitBoy);
 </script>
 </body>
 </html>
