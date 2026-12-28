@@ -45,10 +45,10 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 @keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 /* souboj */
 #battle{background:#120c20}
-#battle .scene{position:absolute;left:0;right:0;top:0;height:63%;background:#000 center/cover;overflow:hidden}
+#battle .scene{position:absolute;left:50%;transform:translateX(-50%);width:min(100%,680px);top:0;height:63%;background:#000 center/cover;overflow:hidden}
 #battle .scene::after{content:'';position:absolute;inset:0;background:linear-gradient(#0000 60%,#120c20)}
-.mon{position:absolute;right:-2%;top:9%;height:66%;max-width:74%;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);transition:transform .2s;z-index:1}
-.boy{position:absolute;left:-4%;bottom:0;height:72%;max-width:62%;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);z-index:2}
+.mon{position:absolute;right:1%;top:8%;height:68%;max-width:60%;object-position:right bottom;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);transition:transform .2s;z-index:1}
+.boy{position:absolute;left:1%;bottom:0;height:80%;max-width:56%;object-position:left bottom;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);z-index:2}
 .idle{animation:breathe 2.4s ease-in-out infinite}
 @keyframes breathe{50%{transform:translateY(-6px) scale(1.01)}}
 .hit{animation:hitf .45s}
@@ -106,7 +106,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 .flash{position:absolute;inset:0;z-index:7;background:#fff;opacity:0;pointer-events:none}
 .flash.go{animation:fl .35s}
 @keyframes fl{30%{opacity:.8}}
-#battle .panel{position:absolute;left:0;right:0;bottom:0;top:63%;padding:8px 10px calc(env(safe-area-inset-bottom) + 10px);display:flex;flex-direction:column;gap:8px}
+#battle .panel{position:absolute;left:50%;transform:translateX(-50%);width:min(100%,680px);bottom:0;top:63%;padding:8px 10px calc(env(safe-area-inset-bottom) + 10px);display:flex;flex-direction:column;gap:8px}
 .msg{background:#fff8e6;color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:6px 12px;font-size:16px;line-height:1.2;min-height:44px}
 .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .act{border:3px solid var(--ink);border-radius:14px;padding:8px 6px;font:inherit;font-size:16px;color:var(--ink);background:linear-gradient(#fff3c4,#ffd76a);box-shadow:0 4px 0 #0006;line-height:1.1}
