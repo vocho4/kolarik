@@ -65,6 +65,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 .card .bar i{display:block;height:100%;background:var(--hp);transition:width .5s}
 .card .hpt{font-size:12px;text-align:right}
 .weak{font-size:12px;margin-top:2px}
+.gear{display:flex;gap:4px;margin-top:3px;align-items:center}.gear:empty{display:none}.gear img{width:28px;height:28px;object-fit:contain;filter:drop-shadow(0 0 4px #ffc845)}.gear span{font-size:18px}
 .stageb{position:absolute;left:0;right:0;top:34%;z-index:8;text-align:center;background:linear-gradient(90deg,#0000,#2a1d40ee 20%,#2a1d40ee 80%,#0000);padding:10px 0;animation:stg 2.2s forwards;pointer-events:none}
 .stageb b{display:block;font-size:30px;color:#ffc845;-webkit-text-stroke:1px #2b1d2e}.stageb span{font-size:18px}
 @keyframes stg{0%{transform:translateX(-100%)}15%,85%{transform:none}100%{transform:translateX(100%)}}
@@ -161,7 +162,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
     <div class="card" id="eCard"><div class="n"><span id="eName"></span><span id="eLvl"></span></div><div class="bar"><i id="eHp"></i></div><div class="hpt" id="eHpt"></div><div class="weak" id="eWeak"></div></div>
     <img class="mon idle" id="monImg" alt="">
     <img class="boy idle" id="boyImg" alt="">
-    <div class="card" id="bCard"><div class="n"><span id="bName"></span><span id="bRole"></span></div><div class="bar"><i id="bHp"></i></div><div class="hpt" id="bHpt"></div></div>
+    <div class="card" id="bCard"><div class="n"><span id="bName"></span><span id="bRole"></span></div><div class="bar"><i id="bHp"></i></div><div class="hpt" id="bHpt"></div><div class="gear" id="bGear"></div></div>
     <canvas class="fx" id="fx"></canvas><div class="flash" id="flash"></div>
   </div>
   <div class="panel">
@@ -296,9 +297,9 @@ const BOSS = {
     ]},
 };
 const ROLEKEY = {fanda:'mag', mata:'logik', jasa:'silak', niky:'vtipar'};
-const SKINS = {fanda:{n:'Kostým Mága',img:'outfit_fanda_1'}, mata:{n:'Kostým Logika',img:'outfit_mata_1'}, jasa:{n:'Kostým Siláka',img:'outfit_jasa_1'}, niky:{n:'Kostým Vtipaře',img:'outfit_niky_1'}};
+const SKINS = {fanda:{n:'Hvězdný plášť (kostým Mága)',img:'item_fanda_plast'}, mata:{n:'Kostým Logika',img:'outfit_mata_1'}, jasa:{n:'Kostým Siláka',img:'outfit_jasa_1'}, niky:{n:'Kostým Vtipaře',img:'outfit_niky_1'}};
 const ITEMS = {hul:{n:'Fandova hůl',img:'item_fanda_hul',h:'Fanda: kouzla +4 síla'}, kniha:{n:'Kniha kouzel',img:'item_fanda_kniha',h:'Ochranné kouzlo je silnější'},
-  plast:{n:'Hvězdný plášť',img:'item_fanda_plast',h:'Fanda dostává o čtvrtinu méně zranění'}, ovecka:{n:'Ovečka Aura Plus',img:'item_niky_ovecka_aura_plus',h:'Nikymu se za špatnou odpověď bere jen polovina HP'}};
+  plast:{n:'Hvězdný plášť',img:'item_fanda_plast',h:'Fanda ho nosí: kostým Mága, ⚡ ultimátka a o čtvrtinu méně zranění'}, ovecka:{n:'Ovečka Aura Plus',img:'item_niky_ovecka_aura_plus',h:'Nikymu se za špatnou odpověď bere jen polovina HP'}};
 const boyImg = b => S.skin && S.skin[b.id] ? 'hero_' + ROLEKEY[b.id] + '_idle' : b.img;
 const boyFace = b => S.skin && S.skin[b.id] ? 'hero_' + ROLEKEY[b.id] + '_portrait' : b.img;
 const AURA = ['1','10','100','1 000','∞'];
@@ -351,7 +352,7 @@ async function boot(){
     const d = g.getImageData(0, 0, i.width, i.height).data; gw = i.width; gh = i.height; walk = new Uint8Array(gw * gh);
     for (let k = 0; k < gw * gh; k++) walk[k] = d[k * 4] > 127 ? 1 : 0; r(); }; i.src = A + 'walk.png'; });
   // přichytit body na chodník
-  if (!S.skin) S.skin = {}; if (!S.items) S.items = {};
+  if (!S.skin) S.skin = {}; if (!S.items) S.items = {}; if (S.items.plast) S.skin.fanda = 1; if (S.skin.fanda) S.items.plast = 1;
   for (const p of [...Object.values(POI), ...Object.values(MONS)]) { if (p.noSnap) continue; const c = snap(p.x, p.y); p.x = c.x; p.y = c.y; }
   if (S.step <= 1 && !S.movedOnce) { S.px = POI.start.x; S.py = POI.start.y; }
   document.getElementById('lt').innerHTML = '<button class="bigbtn" id="go">' + (S.step > 0 ? '▶ Pokračovat' : '▶ Hrát') + '</button>' + (S.step > 0 ? '<br><button class="bigbtn" id="new" style="font-size:16px">Nová hra</button>' : '');
@@ -501,7 +502,7 @@ function drawRuins(){
 }
 function genPicks(){
   const pts = [], avoid = [POI.start, POI.home, POI.expo, POI.zabka, POI.hrad, ...Object.values(MONS)];
-  const want = [...Array(22).fill(0).map(() => ({t:'coin', v: 5 + Math.floor(Math.random() * 5) * 5})), ...Object.keys(SKINS).map(id => ({t:'skin', id})), ...Object.keys(ITEMS).map(id => ({t:'item', id}))];
+  const want = [...Array(22).fill(0).map(() => ({t:'coin', v: 5 + Math.floor(Math.random() * 5) * 5})), ...Object.keys(SKINS).filter(id => id !== 'fanda').map(id => ({t:'skin', id})), ...Object.keys(ITEMS).map(id => ({t:'item', id}))];
   for (const w of want) { for (let tries = 0; tries < 400; tries++) { const i = Math.floor(Math.random() * gw), j = Math.floor(Math.random() * gh); if (!ok(i, j)) continue; const c = cellC(i, j);
       if ([...avoid, ...pts].some(p => Math.hypot(p.x - c.x, p.y - c.y) < (w.t === 'coin' ? 18 : 40))) continue; pts.push({...w, x: c.x, y: c.y, got: 0}); break; } }
   return pts;
@@ -509,7 +510,7 @@ function genPicks(){
 function checkPicks(){ if (!S.picks || !S.joined) return; for (const p of S.picks) { if (p.got || Math.hypot(p.x - S.px, p.y - S.py) > 7) continue; p.got = 1;
   if (p.t === 'coin') { S.gold += p.v; toast(`🪙 +${p.v} zlaťáků`); refreshHud(); }
   else if (p.t === 'skin') { S.skin[p.id] = 1; const b = BOYS.find(x => x.id === p.id); showFind(SKINS[p.id].img, SKINS[p.id].n, `${b.name} ho hned obléká! Od teď bojuje v kostýmu a má odemčenou ⚡ ultimátku.`); }
-  else { S.items[p.id] = 1; showFind(ITEMS[p.id].img, ITEMS[p.id].n, ITEMS[p.id].h); }
+  else { S.items[p.id] = 1; if (p.id === 'plast') { S.skin.fanda = 1; showFind(ITEMS.plast.img, ITEMS.plast.n, 'Fanda si ho hned obléká! Od teď bojuje v kostýmu Mága, má ⚡ ultimátku a dostává méně zranění.'); } else showFind(ITEMS[p.id].img, ITEMS[p.id].n, ITEMS[p.id].h); }
   save(); } }
 function showFind(img, title, txt){ path = []; openWin(`<h2>✨ Nález!<button class="x">✕</button></h2><div class="list" style="align-items:center;text-align:center"><img src="${A}${img}.webp" style="max-height:46vh;max-width:90%;filter:drop-shadow(0 0 24px #ffc845)"><div style="font-size:24px;color:#ffe9a8">${title}</div><div style="font-size:16px">${txt}</div><button class="bigbtn" id="fOk">Super!</button></div>`); $('fOk').onclick = closeWin; refreshHud(); }
 function poiVisible(k){ if (k === 'home') return true; if (k === 'hrad' && S.destroyed) return false; if (k === 'expo') return S.step >= 3; return S.step >= 4; }
@@ -735,6 +736,7 @@ function updCards(){
   else { const need = m.count || 3; $('eHp').style.width = ((need - B.progress) / need * 100) + '%'; $('eHpt').textContent = (m.label || (m.kind === 'riddle' ? 'hádanky' : 'vtipy')) + ' ' + B.progress + ' / ' + need; $('eHp').style.background = '#9b7ede'; }
   const b = cur(), mh = maxHp(b), h = Math.max(0, S.hp[b.id]);
   $('bName').textContent = b.name; $('bRole').textContent = b.ic + ' ' + b.role;
+  const GEAR = {fanda:['plast','hul','kniha'], niky:['ovecka']}; $('bGear').innerHTML = (GEAR[b.id] || []).filter(i => S.items && S.items[i]).map(i => `<img src="${A}${ITEMS[i].img}.webp" title="${ITEMS[i].n}">`).join('') + (S.skin && S.skin[b.id] ? '<span>⚡</span>' : '');
   $('bHp').style.width = (h / mh * 100) + '%'; $('bHp').style.background = h / mh < .3 ? 'var(--hpbad)' : 'var(--hp)'; $('bHpt').textContent = h + ' / ' + mh;
   renderSwitch(); refreshHud();
 }
@@ -953,7 +955,7 @@ function openExpo(){
   const skins = Object.entries(SKINS).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>${S.skin[id] ? 'už ho máte ✔' : 'najdeš na mapě, nebo kup · odemkne ultimátku'}</small></div><button data-skin="${id}" ${S.skin[id] || S.gold < 150 ? 'disabled' : ''}>${S.skin[id] ? '✔' : '150 🪙'}</button></div>`).join('');
   const items = Object.entries(ITEMS).map(([id, k]) => `<div class="it"><img class="ic" src="${A}${k.img}.webp"><div class="t">${k.n}<small>${k.h} · ${S.items[id] ? 'máte ✔' : 'hledej na mapě'}</small></div></div>`).join('');
   openWin(`<h2><img src="${A}npc_zabka_obchod.webp" style="height:44px">Expo 58<button class="x">✕</button></h2><div class="goldline">🪙 ${S.gold}</div><div class="list"><div class="sec">Vylepšit schopnosti</div>${up}<div class="sec">Kostýmy (skiny)</div>${skins}<div class="sec">Magické předměty</div>${items}</div>`);
-  $('win').querySelectorAll('[data-skin]').forEach(el => el.onclick = () => { const id = el.dataset.skin; if (S.gold < 150 || S.skin[id]) return; S.gold -= 150; S.skin[id] = 1; save(); openExpo(); toast('Kostým koupen! ⚡ Ultimátka odemčena'); });
+  $('win').querySelectorAll('[data-skin]').forEach(el => el.onclick = () => { const id = el.dataset.skin; if (S.gold < 150 || S.skin[id]) return; S.gold -= 150; S.skin[id] = 1; if (id === 'fanda') S.items.plast = 1; save(); openExpo(); toast('Kostým koupen! ⚡ Ultimátka odemčena'); });
   $('win').querySelectorAll('[data-up]').forEach(el => el.onclick = () => { const id = el.dataset.up, c = 50 * (S.up[id] + 1); if (S.gold < c) return; S.gold -= c; S.up[id]++; save(); openExpo(); toast('Vylepšeno! 💪'); });
 }
 $('winOv').addEventListener('click', e => { if (e.target.id === 'winOv') closeWin(); });
