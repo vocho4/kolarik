@@ -927,13 +927,16 @@ function openWin(html){ $('win').innerHTML = html; $('winOv').classList.add('sho
 function closeWin(){ $('winOv').classList.remove('show'); refreshHud(); if (B) updCards(); }
 function useFood(id){
   const f = FOOD.find(x => x.id === id); if (!S.inv[id]) return;
-  if (id === 'cola') { if (!B) { toast('Colu si nech na souboj 🥤'); return; } }
-  S.inv[id]--;
-  if (id === 'pizza') healAll();
-  else { const pt = party(); const tgt = B ? cur() : pt.filter(b => S.hp[b.id] > 0 || true).sort((a, b) => S.hp[a.id] / maxHp(a) - S.hp[b.id] / maxHp(b))[0];
-    S.hp[tgt.id] = Math.min(maxHp(tgt), S.hp[tgt.id] + f.heal); if (id === 'voda' && B) B.confused = 0; toast(`${f.ic} ${tgt.name} +${f.heal} HP`); }
-  if (id === 'cola' && B) B.extra = 1;
-  save(); closeWin(); if (B && B.m.kind === 'fight' && !B.lock) { renderFight(); }
+  if (id === 'cola') { if (!B) { toast('Colu si nech na souboj 🥤'); return; } S.inv.cola--; B.extra = 1; save(); closeWin(); toast('🥤 Tah navíc!'); if (B.m.kind === 'fight' && !B.lock) renderFight(); return; }
+  if (id === 'pizza') { S.inv[id]--; healAll(); save(); closeWin(); toast('🍕 Magická pizza: celá parta má plné HP!'); if (B) updCards(); return; }
+  // výběr, komu jídlo dát
+  const rows = party().map(b => { const mh = maxHp(b), h = S.hp[b.id], full = h >= mh;
+    return `<div class="it"><img class="ic" src="${A}${boyFace(b)}.webp" style="border-radius:50%;object-fit:cover;object-position:50% 10%;${h <= 0 ? 'filter:grayscale(1)' : ''}"><div class="t">${b.name} · ${b.ic} ${b.role}<small>${h <= 0 ? '💤 vyčerpaný · ' : ''}HP ${h} / ${mh}</small><div class="xpbar" style="width:100%;margin-top:3px"><i style="width:${h / mh * 100}%;background:${h / mh < .3 ? '#ff6f61' : '#5fd36a'}"></i></div></div><button data-feed="${b.id}" ${full ? 'disabled' : ''}>${full ? 'plné' : 'Dát'}</button></div>`; }).join('');
+  openWin(`<h2>${f.ic} ${f.n}<button class="x">✕</button></h2><div class="goldline">Komu ho dáš? (+${f.heal} HP)</div><div class="list">${rows}</div>`);
+  $('win').querySelectorAll('[data-feed]').forEach(el => el.onclick = () => {
+    const tgt = BOYS.find(x => x.id === el.dataset.feed); S.inv[id]--;
+    S.hp[tgt.id] = Math.min(maxHp(tgt), S.hp[tgt.id] + f.heal); if (id === 'voda' && B && cur().id === tgt.id) B.confused = 0;
+    save(); closeWin(); toast(`${f.ic} ${tgt.name} +${f.heal} HP`); refreshHud(); if (B) { updCards(); if (B.m.kind === 'fight' && !B.lock) renderFight(); } });
 }
 function openBag(inBattle){
   const rows = FOOD.filter(f => S.inv[f.id]).map(f => `<div class="it"><div class="ic">${f.ic}</div><div class="t">${f.n} ×${S.inv[f.id]}<small>${f.h || '+' + f.heal + ' HP'}</small></div><button data-u="${f.id}">Použít</button></div>`).join('') || '<div class="it"><div class="t">Batoh je prázdný. Zajdi do Žabky 🐸</div></div>';
