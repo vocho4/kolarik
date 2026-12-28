@@ -705,13 +705,13 @@ const $ = id => document.getElementById(id);
 function startBattle(k){
   path = []; walking = false; const def = MONS[k] || BOSS[k];
   const pt = party(); let act = pt.findIndex(b => S.hp[b.id] > 0); if (act < 0) act = 0;
-  B = {k, def, stages: def.stages || [def], si: 0, act, cq: null, wrong: new Set(), shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, extra: 0, ultUsed: false};
+  B = {k, def, stages: def.stages || [def], si: 0, act, cq: null, wrong: new Set(), shield: 0, focus: 1, confused: 0, weak: 0, dodge: 0, lock: false, used: new Set(), progress: 0, extra: 0, ultUsed: new Set()};
   $('battle').classList.add('show');
   enterStage(0, true);
 }
 function enterStage(i, first){
   const def = B.def, st = Object.assign({}, def, B.stages[i] === def ? {} : B.stages[i]);
-  B.si = i; B.m = st; B.hp = st.hp; B.progress = 0; B.cq = null; B.used = new Set(); B.wrong = new Set(); B.shield = 0; B.focus = 1; B.confused = 0; B.weak = 0; B.dodge = 0; B.monFail = 0;
+  B.si = i; B.lock = false; B.stun = 0; B.extra = 0; B.skipNext = 0; B.m = st; B.hp = st.hp; B.progress = 0; B.cq = null; B.used = new Set(); B.wrong = new Set(); B.shield = 0; B.focus = 1; B.confused = 0; B.weak = 0; B.dodge = 0; B.monFail = 0;
   $('scene').style.backgroundImage = `url(${A}${st.bg}.webp)`;
   if (st.need) { const pi = party().findIndex(b => b.id === st.need); if (pi >= 0 && S.hp[st.need] > 0) B.act = pi; }
   setMon('idle'); setBoy(); updCards();
@@ -776,11 +776,11 @@ function renderFight(){
   const b = cur(), up = S.up[b.id];
   $('bActs').className = 'acts'; $('bActs').style.gridTemplateColumns = '';
   $('bActs').innerHTML = b.sk.map((s, i) => `<button class="act ${b.cls}" data-s="${i}">${s.n}<small>${s.h}${s.t === 'dmg' ? ' · ' + dmgOf(b, s) + ' dmg' : ''}</small></button>`).join('')
-    + (S.skin && S.skin[b.id] ? `<button class="act ${b.cls}" data-s="ult" ${B.ultUsed ? 'disabled' : ''}>⚡ Ultimátka<small>${B.ultUsed ? 'použita' : 'jednou za souboj'}</small></button>` : `<button class="act" disabled>🔒 Ultimátka<small>odemkne kostým</small></button>`) + `<button class="act" data-s="cola" ${S.inv.cola ? '' : 'disabled'}>🥤 Cola<small>tah navíc (${S.inv.cola || 0}×)</small></button>`;
+    + (S.skin && S.skin[b.id] ? `<button class="act ${b.cls}" data-s="ult" ${B.ultUsed.has(b.id) ? 'disabled' : ''}>⚡ Ultimátka<small>${B.ultUsed.has(b.id) ? 'použita' : 'jednou za souboj'}</small></button>` : `<button class="act" disabled>🔒 Ultimátka<small>odemkne kostým</small></button>`) + `<button class="act" data-s="cola" ${S.inv.cola ? '' : 'disabled'}>🥤 Cola<small>tah navíc (${S.inv.cola || 0}×)</small></button>`;
   $('bActs').querySelectorAll('[data-s]').forEach(el => el.onclick = () => playerAct(el.dataset.s));
 }
 async function ultimate(){
-  const b = cur(), m = B.m; B.ultUsed = true; const r = ROLEKEY[b.id];
+  const b = cur(), m = B.m; B.ultUsed.add(b.id); const r = ROLEKEY[b.id];
   const c = document.createElement('div'); c.className = 'cutin'; c.style.backgroundImage = `url(${A}hero_${r}_cutin.webp)`; $('scene').appendChild(c);
   $('boyImg').src = `${A}hero_${r}_ultimate.webp`; await wait(1100); c.remove();
   const fxn = {mag:'sparkle', silak:'punch', logik:'book', vtipar:'confetti'}[r];
