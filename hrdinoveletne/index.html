@@ -48,7 +48,7 @@ html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:n
 #battle .scene{position:absolute;left:50%;transform:translateX(-50%);width:min(100%,680px);top:0;height:63%;background:#000 center/cover;overflow:hidden}
 #battle .scene::after{content:'';position:absolute;inset:0;background:linear-gradient(#0000 60%,#120c20)}
 .mon{position:absolute;right:1%;top:8%;height:68%;max-width:60%;object-position:right bottom;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);transition:transform .2s;z-index:1}
-.boy{position:absolute;left:1%;bottom:0;height:80%;max-width:56%;object-position:left bottom;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);z-index:2}
+.boy{position:absolute;left:1%;bottom:0;height:80%;max-width:56%;object-position:left bottom;object-fit:contain;filter:drop-shadow(0 8px 10px #000a);z-index:4;pointer-events:none}
 .idle{animation:breathe 2.4s ease-in-out infinite}
 @keyframes breathe{50%{transform:translateY(-6px) scale(1.01)}}
 .hit{animation:hitf .45s}
@@ -1012,7 +1012,7 @@ try { window.claude?.hot?.ready ? window.claude.hot.ready(hotStart) : hotStart(w
 function fitBoy(){ // hlava kluka vždy pod tabulkou se skóre
   const sc = document.querySelector('#battle .scene'), c = document.getElementById('bCard'), im = document.getElementById('boyImg');
   if (!sc || !c || !im || !sc.offsetHeight) return;
-  const top = c.offsetTop + c.offsetHeight + 6, H = sc.clientHeight;
+  const top = c.offsetTop + c.offsetHeight * .5, H = sc.clientHeight;
   im.style.height = Math.max(80, Math.min(H * .8, H - top)) + 'px';
 }
 new ResizeObserver(fitBoy).observe(document.getElementById('bCard'));
