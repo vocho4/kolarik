@@ -187,7 +187,7 @@ const POI = {   // souřadnice v metrech (systém mapy)
   home:    {x:270, y:124, name:'Pevnost Kolařík', icon:'🏯', sub:'Dukelských hrdinů 15'},
   expo:    {x:58,  y:168, name:'Expo 58', icon:'🛸', sub:'Kouzelný stánek'},
   zabka:   {x:-58, y:-24, name:'Žabka', icon:'🐸', sub:'Letohradská × Kamenická'},
-  hrad:    {x:112, y:-46, name:'Hrad Letohrad (škola)', icon:'🏰', sub:'Christian a paní ředitelka Magda'},
+  hrad:    {x:112, y:-46, name:'Hrad Letohrad (škola)', icon:'🏰', sub:'Pan učitel Křeček a paní ředitelka Majda'},
 };
 const MONS = {
   bludicka:{name:'Světlinka',f:1,kind:'fight',type:'spirit',hp:70,lvl:1,x:228,y:80,bg:'bg_kostel',gold:35,xp:60,
@@ -272,15 +272,15 @@ Object.assign(MONS, {
     loot:{id:'rolnicka',n:'Kočičí rolnička',ic:'🔔'}},
 });
 const BOSS = {
-  christian:{name:'Christian',lvl:5,bg:'bg_kostel',gold:100,xp:120,img:'boss_christian',fallback:'boss_placeholder',
+  christian:{name:'Pan učitel Křeček',lvl:5,bg:'bg_kostel',gold:100,xp:120,img:'boss_christian',fallback:'boss_placeholder',
     stages:[
       {kind:'riddle',need:'mata',count:3,title:'Hádanky pro Logika',intro:'„Ke vchodu vede jen jedna cesta. Nejdřív tvoje hlava, Logiku!“',
-       q:[['Christian si myslí číslo. Vynásobí ho 3 a přičte 4. Vyjde 19. Jaké číslo?',['5','6','7'],0],['Doplň řadu: 1, 1, 2, 3, 5, 8, …',['11','13','12'],1],
+       q:[['Pan učitel Křeček si myslí číslo. Vynásobí ho 3 a přičte 4. Vyjde 19. Jaké číslo?',['5','6','7'],0],['Doplň řadu: 1, 1, 2, 3, 5, 8, …',['11','13','12'],1],
           ['Kód zámku má 3 číslice. První je 1, poslední 9 a prostřední je jejich průměr. Jaký je kód?',['159','195','150'],0],['Kolik minut má jeden den?',['1440','2400','1200'],0]]},
       {kind:'fight',need:'fanda',hp:80,title:'Kouzelný souboj',intro:'„Hádanky zvládnete. A co kouzla? Mágu, ukaž se!“',moves:[{n:'Sponkový blesk',d:12,w:3},{n:'Razítko zmatení',eff:'confuse',w:1},{n:'Dvojitý formulář',d:16,w:1}]},
       {kind:'fight',need:'jasa',hp:90,title:'Silový souboj',intro:'„Tak dobře… a teď na férovku. Siláku, pojď sem!“',moves:[{n:'Úder třídnicí',d:14,w:3},{n:'Kancelářský štít',eff:'dodge',w:1},{n:'Přetahovaná',d:18,w:1}]},
     ]},
-  magda:{name:'Paní ředitelka Magda',f:1,lvl:7,bg:'bg_kostel',gold:300,xp:300,img:'boss_magda',fallback:'skola_car_a_kouzel_magda',
+  magda:{name:'Paní ředitelka Majda',f:1,lvl:7,bg:'bg_kostel',gold:300,xp:300,img:'boss_magda',fallback:'skola_car_a_kouzel_magda',
     stages:[
       {kind:'riddle',need:'mata',count:5,title:'5 otázek pro Logika',intro:'„Vítejte v mé škole. Nejdřív zkouška z logiky. Pět otázek, Logiku!“',
        q:[['Ve třídě je 28 žáků. Čtvrtina má kočku. Kolik dětí má kočku?',['7','14','4'],0],['Které číslo do řady nepatří: 2, 4, 6, 9, 10?',['4','9','10'],1],
@@ -690,18 +690,18 @@ const CUT = {
     {img:'npc_zabka_obchod', name:'Žabka', t:'Zatím chodíte v civilu. Kostýmy (skiny) a magické předměty si musíte vybojovat, nebo je u mě koupit.'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'Když vám dojdou síly, zajděte do mojí Žabky na rohu Letohradské a Kamenické. Rohlík, Haribo, cola nebo magická pizza vás postaví na nohy.'},
     {img:'npc_zabka_obchod', name:'Žabka', t:'A teď hurá na mapu! Hledejte příšery, sbírejte XP a vyskillujte se na úroveň 5.'},
-    {img:'skola_car_a_kouzel_magda', name:'Žabka', t:'Pak vás čeká hrad Letohrad. Bránu hlídá asistent Christian a uvnitř paní ředitelka Magda, Strážkyně hradu. Hodně štěstí!'},
+    {img:'skola_car_a_kouzel_magda', name:'Žabka', t:'Pak vás čeká hrad Letohrad. Bránu hlídá pan učitel Křeček a uvnitř paní ředitelka Majda, Strážkyně hradu. Hodně štěstí!'},
   ],
   christian:[
     {img:'lm_letohrad', name:'Hrad Letohrad', t:'Před bránou školy stojí asistent paní ředitelky.'},
-    {img:'boss_christian', fb:'boss_placeholder', name:'Christian', t:'Stát! Do školy projde jen ten, kdo porazí mě. A to musí zvládnout Logik, Mág i Silák!'},
+    {img:'boss_christian', fb:'boss_placeholder', name:'Pan učitel Křeček', t:'Stát! Do školy projde jen ten, kdo porazí mě. A to musí zvládnout Logik, Mág i Silák!'},
   ],
   inside:[
     {img:'lm_letohrad', name:'Vypravěč', t:'Brána se otevírá. Chodby jsou tiché… až moc tiché.'},
-    {img:'boss_magda', fb:'skola_car_a_kouzel_magda', name:'Paní ředitelka Magda', t:'Tak vy jste ti hrdinové z Letné? Moji školu musí dobýt všichni čtyři. Logik, Vtipař, Mág i Silák. Začínáme!'},
+    {img:'boss_magda', fb:'skola_car_a_kouzel_magda', name:'Paní ředitelka Majda', t:'Tak vy jste ti hrdinové z Letné? Moji školu musí dobýt všichni čtyři. Logik, Vtipař, Mág i Silák. Začínáme!'},
   ],
   hrad:[
-    {img:'lm_letohrad', name:'Hrad Letohrad', t:'Brána se se skřípěním otevírá… Christian a paní ředitelka Magda vás čekají v další verzi hry!'},
+    {img:'lm_letohrad', name:'Hrad Letohrad', t:'Brána se se skřípěním otevírá… pan učitel Křeček a paní ředitelka Majda vás čekají v další verzi hry!'},
   ],
 };
 let cutQ = null, cutDone = null;
@@ -987,7 +987,7 @@ function showChoice(){
   $('chBoom').onclick = boom;
 }
 async function boom(){
-  closeWin(); const o = $('boom'); o.classList.add('show'); o.innerHTML = `<canvas id="boomFx"></canvas><img id="bSchool" src="${A}lm_letohrad.webp"><div class="bTxt" id="bTxt">Paní ředitelka Magda a Christian odlétají na koštěti… 🧹✨</div>`;
+  closeWin(); const o = $('boom'); o.classList.add('show'); o.innerHTML = `<canvas id="boomFx"></canvas><img id="bSchool" src="${A}lm_letohrad.webp"><div class="bTxt" id="bTxt">Paní ředitelka Majda a pan učitel Křeček odlétají na koštěti… 🧹✨</div>`;
   const sc = $('bSchool'); await wait(1800); $('bTxt').textContent = '3… 2… 1…'; sc.classList.add('rumble'); await wait(1600);
   $('bTxt').textContent = ''; const fl = document.createElement('div'); fl.className = 'bFlash'; o.appendChild(fl);
   for (const [n, d] of [['punch', 0], ['sparkle', 120], ['confetti', 260], ['punch', 380], ['sparkle', 520]]) setTimeout(() => { const i = document.createElement('img'); i.src = `${A}fx_${n}.webp`; i.className = 'bFx'; i.style.left = (35 + Math.random() * 30) + '%'; i.style.top = (30 + Math.random() * 25) + '%'; o.appendChild(i); setTimeout(() => i.remove(), 1600); }, d);
