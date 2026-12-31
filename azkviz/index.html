@@ -56,5 +56,26 @@
       <span class="desc">Jen pyramida, otázky si vymýšlíte sami</span>
     </a>
   </div>
+
+<script>
+(function(){
+  function addBtn(){
+    if(document.getElementById('fsBtn')) return;
+    var b=document.createElement('button');
+    b.id='fsBtn'; b.textContent='⛶ Celá obrazovka';
+    b.style.cssText='position:fixed;right:12px;bottom:12px;z-index:9999;padding:10px 14px;border:0;border-radius:999px;background:#facc15;color:#111;font-weight:800;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer';
+    b.onclick=function(){
+      var el=document.documentElement;
+      if(document.fullscreenElement){ document.exitFullscreen(); }
+      else if(el.requestFullscreen){ el.requestFullscreen().catch(function(){}); }
+    };
+    document.body.appendChild(b);
+    document.addEventListener('fullscreenchange',function(){
+      b.textContent=document.fullscreenElement?'✕ Zavřít celou obrazovku':'⛶ Celá obrazovka';
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',addBtn); else addBtn();
+})();
+</script>
 </body>
 </html>
