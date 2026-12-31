@@ -352,7 +352,17 @@
 
       /* ---------- výběr sady otázek ---------- */
       .sada-bar {
-        display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+        position: fixed; right: 12px; bottom: 64px; z-index: 30;
+        display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+        text-align: right;
+      }
+      .sada-bar strong {
+        background: rgba(13,21,61,.72); border: 2px solid rgba(255,255,255,.28);
+        border-radius: 999px; padding: 6px 14px; max-width: 62vw;
+      }
+      .sada-bar .back-link {
+        background: rgba(13,21,61,.72); border: 2px solid rgba(255,255,255,.28);
+        border-radius: 999px; padding: 6px 14px;
       }
       .sada-bar label { font-weight: 800; font-size: 1.05rem; }
       .sada-bar select {
@@ -399,7 +409,7 @@
         box-shadow: 0 8px 20px rgba(0,0,0,.4);
       }
       .qflag[hidden] { display: none; }
-      .qlogo { image-rendering: pixelated; filter: blur(2px) saturate(1.2); background: #fff; padding: 18px; max-width: min(220px, 60%); }
+      .qgame { max-width: min(460px, 92%); }
       .nova-hra-btn {
         font: inherit; font-weight: 800; color: var(--ink);
         background: rgba(255,255,255,.12);
@@ -430,25 +440,6 @@
       <div class="win-banner" id="winBanner" role="alert"></div>
     </main>
 
-    <div class="controls" role="group" aria-label="Ovládání">
-      <button type="button" class="ctl" data-mode="1" aria-pressed="true" aria-label="Modrý" title="Modrý">
-        <span class="check" aria-hidden="true">✓</span>
-      </button>
-      <button type="button" class="ctl" data-mode="2" aria-pressed="false" aria-label="Oranžový" title="Oranžový">
-        <span class="check" aria-hidden="true">✓</span>
-      </button>
-      <button type="button" class="ctl" data-mode="3" aria-pressed="false" aria-label="Šedé – neuhodnuto" title="Šedé – neuhodnuto">
-        <span class="check" aria-hidden="true">✓</span>
-      </button>
-      <button type="button" class="ctl" data-mode="erase" aria-pressed="false" aria-label="Mazat políčko" title="Mazat políčko">
-        <span aria-hidden="true">✕</span>
-        <span class="check" aria-hidden="true">✓</span>
-      </button>
-      <span class="divider" aria-hidden="true"></span>
-      <button type="button" class="ctl" id="resetBtn" aria-label="Reset hry" title="Reset hry">
-        <span aria-hidden="true">↻</span>
-      </button>
-    </div>
 
     <div class="overlay" id="qOverlay" hidden>
       <section class="qcard" role="dialog" aria-modal="true" aria-labelledby="qText">
@@ -494,7 +485,7 @@
           QUESTIONS = {};
           Object.keys(otazky || {}).forEach(function (pismeno) {
             var q = otazky[pismeno];
-            QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null, q.logo || null];
+            QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null, q.obrazek || null, q.kategorie || null];
           });
         }
         function nactiSadu(i) {
@@ -511,7 +502,7 @@
           LETTERS.forEach(function (pismeno) {
             var kandidati = [];
             SADY.forEach(function (sada) {
-              if (sada.otazky && sada.otazky[pismeno]) kandidati.push(sada.otazky[pismeno]);
+              if (sada.otazky && sada.otazky[pismeno]) { var kopie = Object.assign({}, sada.otazky[pismeno]); kopie.kategorie = (sada.tema ? sada.tema + " – " : "") + (sada.nazev || ""); kandidati.push(kopie); }
             });
             if (kandidati.length) {
               otazky[pismeno] = kandidati[Math.floor(Math.random() * kandidati.length)];
@@ -775,22 +766,24 @@
             openKind = "letter";
             var q = QUESTIONS[letter];
             if (!q) {
-              qLabel.textContent = "BONUS pole zdarma 🎁";
-              qText.textContent = "BONUS pole zdarma! Pro písmeno " + letter + " v téhle sadě není otázka, políčko si můžete obarvit bez odpovídání.";
-              qAnswerText.textContent = "BONUS pole zdarma";
+              qLabel.textContent = "";
+              qText.textContent = "Bonus - vyhráváš pole zdarma";
+              qAnswerText.textContent = "Bonus - vyhráváš pole zdarma";
+              qReveal.hidden = true;
+              qVerdicts.hidden = false;
             } else {
-              qLabel.textContent = "Otázka na písmeno " + letter;
+              qLabel.textContent = (q[4] ? "Kategorie: " + q[4] + " • " : "") + "Otázka na písmeno " + letter;
               qText.textContent = q[0];
               qAnswerText.textContent = q[1];
-              qFlag.classList.remove("qlogo");
+              qFlag.classList.remove("qgame");
               if (q[2]) {
                 qFlag.src = "https://flagcdn.com/w320/" + q[2] + ".png";
                 qFlag.alt = "Vlajka";
                 qFlag.hidden = false;
               } else if (q[3]) {
-                qFlag.src = "https://logo.clearbit.com/" + q[3] + "?size=128";
-                qFlag.alt = "Logo značky";
-                qFlag.classList.add("qlogo");
+                qFlag.src = q[3];
+                qFlag.alt = "Obrázek ze hry";
+                qFlag.classList.add("qgame");
                 qFlag.hidden = false;
                 qFlag.onerror = function () { qFlag.hidden = true; };
               }
@@ -851,11 +844,13 @@
         // reset: první kliknutí tlačítko rozsvítí, druhé smaže
         function disarmReset() {
           resetArmed = false;
-          resetBtn.classList.remove("armed");
-          resetBtn.setAttribute("aria-label", "Reset hry");
+          if (resetBtn) {
+            resetBtn.classList.remove("armed");
+            resetBtn.setAttribute("aria-label", "Reset hry");
+          }
           if (resetTimer) { clearTimeout(resetTimer); resetTimer = null; }
         }
-        resetBtn.addEventListener("click", function () {
+        if (resetBtn) resetBtn.addEventListener("click", function () {
           if (!resetArmed) {
             resetArmed = true;
             resetBtn.classList.add("armed");

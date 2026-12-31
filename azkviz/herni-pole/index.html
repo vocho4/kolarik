@@ -20,9 +20,9 @@
   }
   h1 { margin: 2px 0 0; font-size: clamp(24px, 5vw, 40px); letter-spacing: .04em; }
   .sub { opacity: .85; font-size: clamp(13px, 2.6vw, 17px); text-align: center; }
+  .side { position: fixed; right: 12px; bottom: 64px; z-index: 30; }
   .controls {
-    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;
-    width: min(760px, 100%);
+    display: flex; flex-direction: column; gap: 8px; align-items: flex-end;
   }
   .controls button {
     border: 3px solid transparent; border-radius: 999px; cursor: pointer;

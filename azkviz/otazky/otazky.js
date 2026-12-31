@@ -12,7 +12,9 @@
 //    začínat tímto písmenem. CH a Ž mají vlastní políčka.
 //  - U vlajek může být navíc vlajka: "cz" (kód státu),
 //    obrázek vlajky se pak ukáže u otázky.
-//  - Když písmeno v sadě chybí, hra ho nechá prázdné.
+//  - U hádání her může být navíc obrazek: "https://..."
+//    s adresou obrázku, který se ukáže u otázky.
+//  - Když písmeno v sadě chybí, hra ukáže bonusové pole zdarma.
 //  - Novou sadu přidáš zkopírováním celého bloku jedné sady
 //    (nezapomeň na čárku mezi sadami) a přepsáním textů.
 //  - Pozor na uvozovky a čárky: každá otázka končí čárkou,
@@ -9438,769 +9440,1740 @@ const SADY = [
     }
   },
   {
-    "tema": "Loga",
-    "nazev": "Loga aut 1",
+    "tema": "Dějepis",
+    "nazev": "Doba Karla IV. 1",
     "otazky": {
       "A": {
-        "otazka": "Automobilka se čtyřmi propojenými kruhy v řadě.",
-        "odpoved": "Audi",
-        "logo": "audi.com"
+        "otazka": "Jak se jmenovala třetí manželka Karla IV., matka Václava IV.?",
+        "odpoved": "Anna Svídnická"
       },
       "B": {
-        "otazka": "Automobilka s modro-bílým kruhem připomínajícím vrtuli.",
-        "odpoved": "BMW",
-        "logo": "bmw.com"
+        "otazka": "Jak se jmenovala první manželka Karla IV., francouzská princezna?",
+        "odpoved": "Blanka z Valois"
       },
       "C": {
-        "otazka": "Automobilka se dvěma šípy mířícími nahoru nad sebou.",
-        "odpoved": "Citroën",
-        "logo": "citroen.com"
+        "otazka": "Kterému království vládl Karel IV. jako český král?",
+        "odpoved": "České království"
       },
       "D": {
-        "otazka": "Automobilka se zeleným propojeným znakem ve tvaru písmen D a C.",
-        "odpoved": "Dacia",
-        "logo": "dacia.cz"
-      },
-      "F": {
-        "otazka": "Automobilka s bílým psacím nápisem v modrém oválu.",
-        "odpoved": "Ford",
-        "logo": "ford.com"
-      },
-      "G": {
-        "otazka": "Americká automobilka se třemi červenými písmeny v rámečku.",
-        "odpoved": "GMC",
-        "logo": "gmc.com"
-      },
-      "H": {
-        "otazka": "Automobilka s nakloněným písmenem H v oválu.",
-        "odpoved": "Hyundai",
-        "logo": "hyundai.com"
-      },
-      "CH": {
-        "otazka": "Automobilka se zlatým znakem ve tvaru mašle.",
-        "odpoved": "Chevrolet",
-        "logo": "chevrolet.com"
-      },
-      "I": {
-        "otazka": "Japonská automobilka s červeným nápisem, jejíž logo tvoří dva sloupy.",
-        "odpoved": "Isuzu",
-        "logo": "isuzu.com"
-      },
-      "J": {
-        "otazka": "Automobilka se skákajícím jaguárem v logu.",
-        "odpoved": "Jaguar",
-        "logo": "jaguar.com"
-      },
-      "K": {
-        "otazka": "Korejská automobilka s černým nápisem z propojených písmen.",
-        "odpoved": "Kia",
-        "logo": "kia.com"
-      },
-      "L": {
-        "otazka": "Automobilka se zlatým býkem ve štítu.",
-        "odpoved": "Lamborghini",
-        "logo": "lamborghini.com"
-      },
-      "M": {
-        "otazka": "Automobilka s tříramennou hvězdou v kruhu.",
-        "odpoved": "Mercedes-Benz",
-        "logo": "mercedes-benz.com"
-      },
-      "N": {
-        "otazka": "Japonská automobilka s nápisem přes kruh.",
-        "odpoved": "Nissan",
-        "logo": "nissan.cz"
-      },
-      "O": {
-        "otazka": "Automobilka s bleskem v kruhu.",
-        "odpoved": "Opel",
-        "logo": "opel.com"
-      },
-      "P": {
-        "otazka": "Automobilka se lvem ve štítu.",
-        "odpoved": "Peugeot",
-        "logo": "peugeot.com"
-      },
-      "R": {
-        "otazka": "Automobilka se znakem ve tvaru kosočtverce.",
-        "odpoved": "Renault",
-        "logo": "renault.cz"
-      },
-      "S": {
-        "otazka": "Automobilka s modrým oválem a šesti hvězdami.",
-        "odpoved": "Subaru",
-        "logo": "subaru.com"
-      },
-      "T": {
-        "otazka": "Japonská automobilka se znakem ze tří oválů.",
-        "odpoved": "Toyota",
-        "logo": "toyota.cz"
-      },
-      "V": {
-        "otazka": "Automobilka s písmenem V nad písmenem W v kruhu.",
-        "odpoved": "Volkswagen",
-        "logo": "volkswagen.cz"
-      },
-      "Z": {
-        "otazka": "Čínská značka elektromobilů s jednoduchým černým nápisem.",
-        "odpoved": "Zeekr",
-        "logo": "zeekr.eu"
-      }
-    }
-  },
-  {
-    "tema": "Loga",
-    "nazev": "Loga aut 2",
-    "otazky": {
-      "A": {
-        "otazka": "Italská automobilka s kruhovým znakem s křížem a hadem.",
-        "odpoved": "Alfa Romeo",
-        "logo": "alfaromeo.com"
-      },
-      "B": {
-        "otazka": "Automobilka s okřídleným písmenem B.",
-        "odpoved": "Bentley",
-        "logo": "bentleymotors.com"
-      },
-      "C": {
-        "otazka": "Španělská značka s měděným trojúhelníkovým znakem.",
-        "odpoved": "Cupra",
-        "logo": "cupraofficial.com"
-      },
-      "D": {
-        "otazka": "Americká automobilka se dvěma červenými šikmými pruhy.",
-        "odpoved": "Dodge",
-        "logo": "dodge.com"
+        "otazka": "Jak se nazývalo sídlo panovníka s jeho družinou a úředníky?",
+        "odpoved": "Dvůr"
       },
       "E": {
-        "otazka": "Čínská prémiová značka s geometrickým znakem připomínajícím diamant.",
-        "odpoved": "Exeed",
-        "logo": "exeedcars.com"
+        "otazka": "Jak se jmenovala matka Karla IV. z rodu Přemyslovců?",
+        "odpoved": "Eliška Přemyslovna"
       },
       "F": {
-        "otazka": "Automobilka se vzpínajícím se černým koněm na žlutém poli.",
-        "odpoved": "Ferrari",
-        "logo": "ferrari.com"
+        "otazka": "V které zemi byl Karel IV. jako chlapec vychováván na královském dvoře?",
+        "odpoved": "Francie"
       },
       "G": {
-        "otazka": "Korejská prémiová značka s okřídleným štítem.",
-        "odpoved": "Genesis",
-        "logo": "genesis.com"
+        "otazka": "V jakém uměleckém slohu se za Karla IV. stavěly chrámy s lomenými oblouky?",
+        "odpoved": "Gotika"
       },
       "H": {
-        "otazka": "Japonská automobilka s písmenem H v rámečku.",
-        "odpoved": "Honda",
-        "logo": "honda.cz"
+        "otazka": "Jak se říká zdi na Petříně, kterou Karel IV. nechal postavit i jako práci pro chudé?",
+        "odpoved": "Hladová zeď"
       },
       "CH": {
-        "otazka": "Americká automobilka s okřídleným znakem.",
-        "odpoved": "Chrysler",
-        "logo": "chrysler.com"
+        "otazka": "Jak se jmenuje velký chrám na Pražském hradě, jehož stavbu Karel IV. podporoval?",
+        "odpoved": "Chrám svatého Víta"
       },
       "I": {
-        "otazka": "Výrobce nákladních aut a dodávek s modrým nápisem.",
-        "odpoved": "Iveco",
-        "logo": "iveco.com"
+        "otazka": "Do které země jel Karel IV. do Říma pro císařskou korunu?",
+        "odpoved": "Itálie"
       },
       "J": {
-        "otazka": "Automobilka terénních aut s jednoduchým nápisem v zelené barvě.",
-        "odpoved": "Jeep",
-        "logo": "jeep.com"
+        "otazka": "Jak se jmenoval otec Karla IV., český král padlý u Kresčaku?",
+        "odpoved": "Jan Lucemburský"
       },
       "K": {
-        "otazka": "Švédská automobilka supersportů se štítem v logu.",
-        "odpoved": "Koenigsegg",
-        "logo": "koenigsegg.com"
+        "otazka": "Jak se jmenuje kamenný most přes Vltavu v Praze pojmenovaný po Karlovi IV.?",
+        "odpoved": "Karlův most"
       },
       "L": {
-        "otazka": "Automobilka terénních aut se zeleným oválem.",
-        "odpoved": "Land Rover",
-        "logo": "landrover.com"
+        "otazka": "Z kterého rodu pocházel Karel IV.?",
+        "odpoved": "Lucemburkové"
       },
       "M": {
-        "otazka": "Italská automobilka s trojzubcem v logu.",
-        "odpoved": "Maserati",
-        "logo": "maserati.com"
+        "otazka": "Která země vedle Čech patřila ke Koruně české a jejím centrem bylo Brno?",
+        "odpoved": "Morava"
       },
       "N": {
-        "otazka": "Čínská značka elektromobilů se znakem z oblouku a šipek.",
-        "odpoved": "NIO",
-        "logo": "nio.com"
+        "otazka": "Jakou novou pražskou čtvrť Karel IV. založil v roce 1348?",
+        "odpoved": "Nové Město pražské"
       },
       "O": {
-        "otazka": "Čínská značka aut se stylizovaným písmenem O.",
-        "odpoved": "Omoda",
-        "logo": "omoda.com"
+        "otazka": "Jakou přezdívku dostal Karel IV. za péči o české země?",
+        "odpoved": "Otec vlasti"
       },
       "P": {
-        "otazka": "Automobilka se štítem s koněm, parohy a pruhy.",
-        "odpoved": "Porsche",
-        "logo": "porsche.com"
+        "otazka": "Které město bylo za Karla IV. hlavním městem říše a sídelním městem císaře?",
+        "odpoved": "Praha"
       },
       "R": {
-        "otazka": "Britská automobilka se znakem ze dvou písmen R.",
-        "odpoved": "Rolls-Royce",
-        "logo": "rolls-roycemotorcars.com"
+        "otazka": "V kterém městě byl Karel IV. v roce 1355 korunován císařem?",
+        "odpoved": "Řím"
       },
       "S": {
-        "otazka": "Japonská automobilka s červeným stylizovaným písmenem S.",
-        "odpoved": "Suzuki",
-        "logo": "suzuki.com"
+        "otazka": "Jak se jmenovala říše, jejímž císařem se Karel IV. stal?",
+        "odpoved": "Svatá říše římská"
       },
       "T": {
-        "otazka": "Značka elektromobilů se stylizovaným písmenem T.",
-        "odpoved": "Tesla",
-        "logo": "tesla.com"
-      },
-      "V": {
-        "otazka": "Švédská automobilka s kruhem se šipkou mířící vpravo nahoru.",
-        "odpoved": "Volvo",
-        "logo": "volvocars.com"
-      },
-      "X": {
-        "otazka": "Čínská značka elektromobilů se stylizovaným písmenem X.",
-        "odpoved": "XPeng",
-        "logo": "xpeng.com"
-      }
-    }
-  },
-  {
-    "tema": "Loga",
-    "nazev": "Loga českých značek 1",
-    "otazky": {
-      "A": {
-        "otazka": "Český e-shop se zelenou postavičkou s tykadly.",
-        "odpoved": "Alza",
-        "logo": "alza.cz"
-      },
-      "B": {
-        "otazka": "Česká obuvnická značka s červeným nápisem.",
-        "odpoved": "Baťa",
-        "logo": "bata.cz"
-      },
-      "C": {
-        "otazka": "Potravinový řetězec s červeným nápisem.",
-        "odpoved": "Coop",
-        "logo": "coop.cz"
-      },
-      "D": {
-        "otazka": "Lékárny se zeleným křížem v logu.",
-        "odpoved": "Dr. Max",
-        "logo": "drmax.cz"
-      },
-      "E": {
-        "otazka": "Česká značka domácích spotřebičů s červeným nápisem.",
-        "odpoved": "ETA",
-        "logo": "eta.cz"
-      },
-      "F": {
-        "otazka": "Česká banka s modrým nápisem.",
-        "odpoved": "Fio banka",
-        "logo": "fio.cz"
-      },
-      "G": {
-        "otazka": "Česká pivní značka s mužem v logu.",
-        "odpoved": "Gambrinus",
-        "logo": "gambrinus.cz"
-      },
-      "H": {
-        "otazka": "Česká potravinářská značka s červeným oválem.",
-        "odpoved": "Hamé",
-        "logo": "hame.cz"
-      },
-      "CH": {
-        "otazka": "Český pivovar s erbem v logu.",
-        "odpoved": "Chodovar",
-        "logo": "chodovar.cz"
-      },
-      "I": {
-        "otazka": "Český zpravodajský web s modrým nápisem.",
-        "odpoved": "iDNES.cz",
-        "logo": "idnes.cz"
-      },
-      "J": {
-        "otazka": "Česká kávová značka s červeným nápisem.",
-        "odpoved": "Jihlavanka",
-        "logo": "jihlavanka.cz"
-      },
-      "K": {
-        "otazka": "Český nápoj s hnědým nápisem a lístkem.",
-        "odpoved": "Kofola",
-        "logo": "kofola.cz"
-      },
-      "L": {
-        "otazka": "Česká online lékárna se zeleným křížem.",
-        "odpoved": "Lékárna.cz",
-        "logo": "lekarna.cz"
-      },
-      "M": {
-        "otazka": "Česká mlékárna s modrým nápisem.",
-        "odpoved": "Madeta",
-        "logo": "madeta.cz"
-      },
-      "N": {
-        "otazka": "Český e-shop s kosmetikou a černým nápisem.",
-        "odpoved": "Notino",
-        "logo": "notino.cz"
-      },
-      "O": {
-        "otazka": "Mobilní operátor s modrou bublinou v logu.",
-        "odpoved": "O2",
-        "logo": "o2.cz"
-      },
-      "P": {
-        "otazka": "Česká značka tvarohových dezertů s kočkou.",
-        "odpoved": "Pribina",
-        "logo": "pribina.cz"
-      },
-      "R": {
-        "otazka": "Český online supermarket se zeleným nápisem.",
-        "odpoved": "Rohlík",
-        "logo": "rohlik.cz"
-      },
-      "S": {
-        "otazka": "Český internetový portál s červeným písmenem S.",
-        "odpoved": "Seznam.cz",
-        "logo": "seznam.cz"
-      },
-      "T": {
-        "otazka": "Drogerie s růžovým nápisem.",
-        "odpoved": "Teta drogerie",
-        "logo": "tetadrogerie.cz"
+        "otazka": "Jak se jmenovalo rytířské klání s kopími na koních?",
+        "odpoved": "Turnaj"
       },
       "U": {
-        "otazka": "Značka salátů a šťáv se zeleným nápisem.",
-        "odpoved": "UGO",
-        "logo": "ugo.cz"
+        "otazka": "Kterou vysokou školu Karel IV. založil v Praze v roce 1348?",
+        "odpoved": "Univerzita Karlova"
       },
       "V": {
-        "otazka": "České pivo s kozlem držícím půllitr.",
-        "odpoved": "Velkopopovický Kozel",
-        "logo": "kozel.cz"
+        "otazka": "Jak se jmenoval syn Karla IV., který po něm nastoupil na český trůn?",
+        "odpoved": "Václav IV."
       },
       "Z": {
-        "otazka": "Česká doručovací služba s červeným balíčkem v logu.",
-        "odpoved": "Zásilkovna",
-        "logo": "zasilkovna.cz"
+        "otazka": "Jak se jmenuje Karlův slavný zákoník říše z roku 1356 s pečetí ze zlata?",
+        "odpoved": "Zlatá bula"
       },
       "Ž": {
-        "otazka": "Síť malých prodejen se zeleným nápisem.",
-        "odpoved": "Žabka",
-        "logo": "zabka.cz"
+        "otazka": "Jak se česky nazývá vlastní životopis Karla IV. zvaný Vita Caroli?",
+        "odpoved": "Životopis Karla IV."
       }
     }
   },
   {
-    "tema": "Loga",
-    "nazev": "Loga českých značek 2",
+    "tema": "Dějepis",
+    "nazev": "Doba Karla IV. 2",
     "otazky": {
       "A": {
-        "otazka": "Česká antivirová firma s oranžovým znakem.",
-        "odpoved": "Avast",
-        "logo": "avast.com"
+        "otazka": "Jak se jmenoval první pražský arcibiskup a Karlův rádce?",
+        "odpoved": "Arnošt z Pardubic"
       },
       "B": {
-        "otazka": "Supermarket se žlutým nápisem na červeném pozadí.",
-        "odpoved": "Billa",
-        "logo": "billa.cz"
+        "otazka": "Kterou zemi na severu Karel IV. získal pro Korunu českou a jejím centrem byl Berlín?",
+        "odpoved": "Braniborsko"
       },
       "C": {
-        "otazka": "Úvěrová společnost se zeleným nápisem.",
-        "odpoved": "Cetelem",
-        "logo": "cetelem.cz"
+        "otazka": "Jaký nejvyšší titul získal Karel IV. v Římě v roce 1355?",
+        "odpoved": "Císař"
       },
       "D": {
-        "otazka": "Rozvoz jídla s červeným nápisem.",
-        "odpoved": "Dáme jídlo",
-        "logo": "damejidlo.cz"
+        "otazka": "Čím je vykládaná kaple svatého Kříže na Karlštejně?",
+        "odpoved": "Drahými kameny"
       },
       "E": {
-        "otazka": "Energetická společnost s červeným nápisem.",
-        "odpoved": "E.ON",
-        "logo": "eon.cz"
+        "otazka": "Jak se jmenuje pražský klášter, který Karel IV. založil pro slovanské mnichy?",
+        "odpoved": "Emauzy"
       },
       "F": {
-        "otazka": "Sázková kancelář se žlutým písmenem F.",
-        "odpoved": "Fortuna",
-        "logo": "ifortuna.cz"
+        "otazka": "Jak se říká malbám nanášeným na čerstvou omítku, jaké zdobí Karlštejn?",
+        "odpoved": "Fresky"
       },
       "G": {
-        "otazka": "Hypermarket s červeným nápisem.",
-        "odpoved": "Globus",
-        "logo": "globus.cz"
+        "otazka": "Jak se jmenovala stříbrná mince ražená v Kutné Hoře?",
+        "odpoved": "Groš"
       },
       "H": {
-        "otazka": "Potravinový řetězec se zelenou hruškou v logu.",
-        "odpoved": "Hruška",
-        "logo": "hruska.cz"
+        "otazka": "Jak se jmenuje pražská čtvrť kolem Pražského hradu?",
+        "odpoved": "Hradčany"
       },
       "CH": {
-        "otazka": "Značka brambůrků s červeným nápisem.",
-        "odpoved": "Chio",
-        "logo": "chio.cz"
+        "otazka": "Jak se říkalo strážcům jihozápadní hranice Čech u Domažlic?",
+        "odpoved": "Chodové"
       },
       "I": {
-        "otazka": "Česká televize s růžovým nápisem.",
-        "odpoved": "iPrima",
-        "logo": "iprima.cz"
+        "otazka": "Jak se latinsky řekne císař?",
+        "odpoved": "Imperátor"
       },
       "J": {
-        "otazka": "Banka s modrým nápisem ze dvou písmen spojených znaménkem.",
-        "odpoved": "J&T Banka",
-        "logo": "jtbank.cz"
+        "otazka": "Jak se jmenoval dědeček Karla IV., císař z rodu Lucemburků?",
+        "odpoved": "Jindřich VII. Lucemburský"
       },
       "K": {
-        "otazka": "Česká banka s modro-červeným čtvercovým znakem.",
-        "odpoved": "Komerční banka",
-        "logo": "kb.cz"
+        "otazka": "Ve kterém městě se těžilo stříbro a razily pražské groše?",
+        "odpoved": "Kutná Hora"
       },
       "L": {
-        "otazka": "Supermarket s modrým kruhem, žlutým nápisem a červeným okrajem.",
-        "odpoved": "Lidl",
-        "logo": "lidl.cz"
+        "otazka": "Kterou zemi na sever od Čech Karel IV. připojil ke Koruně české?",
+        "odpoved": "Lužice"
       },
       "M": {
-        "otazka": "Česká minerální voda s orlem v logu.",
-        "odpoved": "Mattoni",
-        "logo": "mattoni.cz"
+        "otazka": "Jak se jmenoval francouzský stavitel, který začal stavět chrám svatého Víta?",
+        "odpoved": "Matyáš z Arrasu"
       },
       "N": {
-        "otazka": "Český zpravodajský web s červeným nápisem.",
-        "odpoved": "Novinky.cz",
-        "logo": "novinky.cz"
+        "otazka": "Ve kterém německém městě byla vydána první část Zlaté buly?",
+        "odpoved": "Norimberk"
       },
       "O": {
-        "otazka": "Benzínky s červeným orlem v logu.",
-        "odpoved": "Orlen",
-        "logo": "orlen.cz"
+        "otazka": "Které moravské město bylo sídlem biskupa?",
+        "odpoved": "Olomouc"
       },
       "P": {
-        "otazka": "Supermarket s červeným nápisem na žlutém pozadí.",
-        "odpoved": "Penny",
-        "logo": "penny.cz"
+        "otazka": "Jak se jmenoval slavný stavitel Karlova mostu a chrámu svatého Víta?",
+        "odpoved": "Petr Parléř"
       },
       "R": {
-        "otazka": "Dopravce vlaků a autobusů se žlutým nápisem.",
-        "odpoved": "RegioJet",
-        "logo": "regiojet.cz"
+        "otazka": "Jak se říká vzácným ostatkům svatých, které Karel IV. sbíral a ukládal na Karlštejně?",
+        "odpoved": "Relikvie"
       },
       "S": {
-        "otazka": "Česká loterijní společnost s modrým nápisem.",
-        "odpoved": "Sazka",
-        "logo": "sazka.cz"
+        "otazka": "Která země s centrem ve Vratislavi patřila za Karla IV. ke Koruně české?",
+        "odpoved": "Slezsko"
       },
       "T": {
-        "otazka": "Supermarket s modrým nápisem a červenými čárkami pod písmeny.",
-        "odpoved": "Tesco",
-        "logo": "tesco.cz"
+        "otazka": "Jak se jmenuje chrám na Staroměstském náměstí, jehož stavba začala za Karla IV.?",
+        "odpoved": "Týnský chrám"
       },
       "U": {
-        "otazka": "Banka s červeným kruhovým znakem.",
-        "odpoved": "UniCredit Bank",
-        "logo": "unicreditbank.cz"
+        "otazka": "Které království na východ od Moravy sousedilo s českými zeměmi?",
+        "odpoved": "Uherské království"
       },
       "V": {
-        "otazka": "Mobilní operátor s červenou kapkou v kruhu.",
-        "odpoved": "Vodafone",
-        "logo": "vodafone.cz"
-      },
-      "W": {
-        "otazka": "Stavební spořitelna s modrým nápisem.",
-        "odpoved": "Wüstenrot",
-        "logo": "wuestenrot.cz"
+        "otazka": "Přes kterou řeku vede v Praze Karlův most?",
+        "odpoved": "Vltava"
       },
       "Z": {
-        "otazka": "Výrobce léků s modrým nápisem.",
-        "odpoved": "Zentiva",
-        "logo": "zentiva.cz"
+        "otazka": "Jak se jmenoval mladší syn Karla IV., pozdější císař a český král?",
+        "odpoved": "Zikmund Lucemburský"
+      },
+      "Ž": {
+        "otazka": "Jak se jmenuje královský hrad u Točníka ve středních Čechách?",
+        "odpoved": "Žebrák"
       }
     }
   },
   {
-    "tema": "Loga",
-    "nazev": "Loga světových značek 1",
+    "tema": "Dějepis",
+    "nazev": "Husitství 1",
     "otazky": {
       "A": {
-        "otazka": "Značka telefonů s nakousnutým jablkem.",
-        "odpoved": "Apple",
-        "logo": "apple.com"
+        "otazka": "Jak se říkalo radikální husitské skupině, která chtěla žít jako první křesťané?",
+        "odpoved": "Adamité"
       },
       "B": {
-        "otazka": "Restaurace s nápisem mezi dvěma půlkami housky.",
-        "odpoved": "Burger King",
-        "logo": "burgerking.com"
+        "otazka": "Jak se jmenuje slavná bitva roku 1420, v níž Jan Žižka ubránil pražský vrch?",
+        "odpoved": "Bitva na Vítkově"
       },
       "C": {
-        "otazka": "Nápoj s bílým psacím nápisem na červeném pozadí.",
-        "odpoved": "Coca-Cola",
-        "logo": "coca-cola.com"
+        "otazka": "Jak se jmenoval husitský program ve čtyřech bodech?",
+        "odpoved": "Čtyři pražské artikuly"
       },
       "D": {
-        "otazka": "Filmové studio s hradem a psacím písmenem D.",
-        "odpoved": "Disney",
-        "logo": "disney.com"
+        "otazka": "U kterého města křižáci v roce 1431 utekli před husity, aniž by pořádně bojovali?",
+        "odpoved": "Domažlice"
       },
       "E": {
-        "otazka": "Internetové tržiště s barevnými písmeny.",
-        "odpoved": "eBay",
-        "logo": "ebay.com"
+        "otazka": "Podle čeho měl Jan Hus kázat a žít, podle čeho se řídí křesťanská víra?",
+        "odpoved": "Evangelium"
       },
       "F": {
-        "otazka": "Sociální síť s bílým písmenem f v modrém kruhu.",
-        "odpoved": "Facebook",
-        "logo": "facebook.com"
+        "otazka": "Které fakulty pražské univerzity byl Jan Hus děkanem?",
+        "odpoved": "Filozofická fakulta"
       },
       "G": {
-        "otazka": "Vyhledávač s barevnými písmeny.",
-        "odpoved": "Google",
-        "logo": "google.com"
+        "otazka": "Jakou stříbrnou mincí se platilo v husitských Čechách?",
+        "odpoved": "Groš"
       },
       "H": {
-        "otazka": "Pivo s červenou hvězdou a zeleným nápisem.",
-        "odpoved": "Heineken",
-        "logo": "heineken.com"
+        "otazka": "Jak se říkalo stoupencům Jana Husa?",
+        "odpoved": "Husité"
       },
       "CH": {
-        "otazka": "Módní značka se dvěma propletenými písmeny C zády k sobě.",
-        "odpoved": "Chanel",
-        "logo": "chanel.com"
+        "otazka": "Co přijímali věřící při husitském přijímání pod obojí?",
+        "odpoved": "Chléb a víno"
       },
       "I": {
-        "otazka": "Obchod s nábytkem se žlutým nápisem na modrém pozadí.",
-        "odpoved": "IKEA",
-        "logo": "ikea.com"
+        "otazka": "Jak se říká církevnímu trestu, který zakazoval bohoslužby ve městě?",
+        "odpoved": "Interdikt"
       },
       "J": {
-        "otazka": "Zdravotnická firma s červeným psacím nápisem.",
-        "odpoved": "Johnson & Johnson",
-        "logo": "jnj.com"
+        "otazka": "Jak se jmenoval kazatel upálený v Kostnici v roce 1415?",
+        "odpoved": "Jan Hus"
       },
       "K": {
-        "otazka": "Restaurace s plukovníkem s bradkou a motýlkem.",
-        "odpoved": "KFC",
-        "logo": "kfc.com"
+        "otazka": "Jaký symbol měli husité na praporech jako znamení přijímání pod obojí?",
+        "odpoved": "Kalich"
       },
       "L": {
-        "otazka": "Stavebnice s bílým nápisem v červeném čtverci.",
-        "odpoved": "LEGO",
-        "logo": "lego.com"
+        "otazka": "U kterého města byli radikální husité poraženi v roce 1434?",
+        "odpoved": "Lipany"
       },
       "M": {
-        "otazka": "Platební karta se dvěma překrývajícími se kruhy.",
-        "odpoved": "Mastercard",
-        "logo": "mastercard.com"
+        "otazka": "Jak se říká veřejnému prohlášení, v němž husité vysvětlovali svůj program?",
+        "odpoved": "Manifest"
       },
       "N": {
-        "otazka": "Sportovní značka se zakřiveným háčkem.",
-        "odpoved": "Nike",
-        "logo": "nike.com"
+        "otazka": "Co Jan Hus především požadoval po církvi?",
+        "odpoved": "Nápravu církve"
       },
       "O": {
-        "otazka": "Softwarová firma s červeným nápisem.",
-        "odpoved": "Oracle",
-        "logo": "oracle.com"
+        "otazka": "Jak se říkalo východočeským husitům podle hory Oreb?",
+        "odpoved": "Orebité"
       },
       "P": {
-        "otazka": "Nápoj s kruhem, nahoře červeným a dole modrým.",
-        "odpoved": "Pepsi",
-        "logo": "pepsi.com"
+        "otazka": "Jak se jmenoval husitský vojevůdce zvaný Holý, který vedl vojsko po Žižkově smrti?",
+        "odpoved": "Prokop Holý"
+      },
+      "R": {
+        "otazka": "Jak se nazývá hnutí za nápravu církve, jehož předchůdcem byl Jan Hus?",
+        "odpoved": "Reformace"
+      },
+      "S": {
+        "otazka": "U kterého jihočeského místa Jan Žižka v roce 1420 porazil královské vojsko u rybníka?",
+        "odpoved": "Sudoměř"
+      },
+      "T": {
+        "otazka": "Jak se jmenuje jihočeské město založené husity v roce 1420?",
+        "odpoved": "Tábor"
+      },
+      "U": {
+        "otazka": "Jak se cizím slovem říkalo husitům přijímajícím pod obojí?",
+        "odpoved": "Utraquisté"
+      },
+      "V": {
+        "otazka": "Jak se jmenovala husitská obrana z vozů spojených řetězy?",
+        "odpoved": "Vozová hradba"
+      },
+      "Z": {
+        "otazka": "Jak se jmenoval král a císař, proti kterému husité bojovali?",
+        "odpoved": "Zikmund Lucemburský"
+      },
+      "Ž": {
+        "otazka": "Jak se jmenoval husitský vojevůdce z Trocnova, který nikdy neprohrál bitvu?",
+        "odpoved": "Žižka"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "Husitství 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se říká chudobě podle vzoru apoštolů, kterou Hus žádal po kněžích?",
+        "odpoved": "Apoštolská chudoba"
+      },
+      "B": {
+        "otazka": "Jak se jmenují dohody husitů s církevním sněmem, které jim dovolily kalich?",
+        "odpoved": "Bazilejská kompaktáta"
+      },
+      "C": {
+        "otazka": "Ve kterém městě se v roce 1421 sešel husitský sněm, který sesadil Zikmunda?",
+        "odpoved": "Čáslav"
+      },
+      "D": {
+        "otazka": "Jakou palnou zbraň husité používali vedle kuší a cepů?",
+        "odpoved": "Dělo"
+      },
+      "E": {
+        "otazka": "Jak se říká vyloučení z církve, které postihlo Jana Husa?",
+        "odpoved": "Exkomunikace"
+      },
+      "F": {
+        "otazka": "Kdo měl podle Jana Husa žít v chudobě a poctivě kázat?",
+        "odpoved": "Faráři"
+      },
+      "G": {
+        "otazka": "K kterému baltskému přístavnímu městu došli husité při spanilé jízdě v roce 1433?",
+        "odpoved": "Gdaňsk"
+      },
+      "H": {
+        "otazka": "Které východočeské město bylo centrem orebitů?",
+        "odpoved": "Hradec Králové"
+      },
+      "CH": {
+        "otazka": "Které východočeské město patřilo mezi husitská města?",
+        "odpoved": "Chrudim"
+      },
+      "I": {
+        "otazka": "Jak se cizím slovem říká odpustkům, proti nimž Jan Hus vystoupil?",
+        "odpoved": "Indulgencie"
+      },
+      "J": {
+        "otazka": "Jak se jmenoval husitský kněz zvolený pražským arcibiskupem, kterého papež neuznal?",
+        "odpoved": "Jan z Rokycany"
+      },
+      "K": {
+        "otazka": "Ve kterém městě u Bodamského jezera byl Jan Hus upálen?",
+        "odpoved": "Kostnice"
+      },
+      "L": {
+        "otazka": "Které severočeské město na Ohři bylo husitským městem?",
+        "odpoved": "Louny"
+      },
+      "M": {
+        "otazka": "Jak se jmenoval jeden ze zakladatelů Tábora, který zemřel v roce 1420?",
+        "odpoved": "Mikuláš z Husi"
+      },
+      "N": {
+        "otazka": "Ve které části Prahy došlo v roce 1419 k první pražské defenestraci?",
+        "odpoved": "Nové Město pražské"
+      },
+      "O": {
+        "otazka": "Proti čemu Jan Hus vystoupil v roce 1412, když se prodávalo odpuštění trestů za hříchy?",
+        "odpoved": "Odpustky"
+      },
+      "P": {
+        "otazka": "Čím si husité dodávali odvahu, například zpěvem Ktož jsú boží bojovníci?",
+        "odpoved": "Písní"
+      },
+      "R": {
+        "otazka": "Jak se jmenoval husitský pán, který jako poslední vzdoroval na hradě Sion?",
+        "odpoved": "Roháč z Dubé"
+      },
+      "S": {
+        "otazka": "Jak se jmenoval hrad Jana Roháče z Dubé dobytý v roce 1437?",
+        "odpoved": "Sion"
+      },
+      "T": {
+        "otazka": "Ve které jihočeské vsi se narodil Jan Žižka?",
+        "odpoved": "Trocnov"
+      },
+      "U": {
+        "otazka": "U kterého severočeského města husité v roce 1426 drtivě porazili křižáky?",
+        "odpoved": "Ústí nad Labem"
+      },
+      "V": {
+        "otazka": "Který český král zemřel v roce 1419 krátce po první pražské defenestraci?",
+        "odpoved": "Václav IV."
+      },
+      "Z": {
+        "otazka": "Jak se jmenoval litevský kníže, který se stal husitským správcem Čech?",
+        "odpoved": "Zikmund Korybutovič"
+      },
+      "Ž": {
+        "otazka": "Které severočeské město patřilo mezi husitská města a proslulo chmelem?",
+        "odpoved": "Žatec"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "Obecný dějepis 1",
+    "otazky": {
+      "A": {
+        "otazka": "Makedonský král, který dobyl Perskou říši a založil města nesoucí jeho jméno.",
+        "odpoved": "Alexandr Veliký"
+      },
+      "B": {
+        "otazka": "Východní pokračovatelka Římské říše s hlavním městem Konstantinopolí.",
+        "odpoved": "Byzantská říše"
+      },
+      "C": {
+        "otazka": "Římský vojevůdce a politik zavražděný o březnových idách roku 44 př. n. l.",
+        "odpoved": "Caesar"
+      },
+      "D": {
+        "otazka": "Řada panovníků pocházejících z téhož rodu.",
+        "odpoved": "Dynastie"
+      },
+      "E": {
+        "otazka": "Starověká civilizace u řeky Nilu známá pyramidami a faraony.",
+        "odpoved": "Egypt"
+      },
+      "F": {
+        "otazka": "Titul panovníka starověkého Egypta.",
+        "odpoved": "Faraon"
+      },
+      "G": {
+        "otazka": "Bojovník, který ve starém Římě zápasil v aréně před diváky.",
+        "odpoved": "Gladiátor"
+      },
+      "H": {
+        "otazka": "Opevněné sídlo panovníka nebo šlechtice ve středověku.",
+        "odpoved": "Hrad"
+      },
+      "CH": {
+        "otazka": "Babylonský král známý jedním z nejstarších zachovaných zákoníků.",
+        "odpoved": "Chammurapi"
+      },
+      "I": {
+        "otazka": "Původní obyvatelé Ameriky před příchodem Evropanů.",
+        "odpoved": "Indiáni"
+      },
+      "J": {
+        "otazka": "Město posvátné pro judaismus, křesťanství i islám.",
+        "odpoved": "Jeruzalém"
+      },
+      "K": {
+        "otazka": "Poslední egyptská královna z rodu Ptolemaiovců.",
+        "odpoved": "Kleopatra"
+      },
+      "L": {
+        "otazka": "Italský renesanční umělec a vynálezce, autor Mony Lisy.",
+        "odpoved": "Leonardo da Vinci"
+      },
+      "M": {
+        "otazka": "Území mezi řekami Eufrat a Tigris, kolébka prvních měst.",
+        "odpoved": "Mezopotámie"
+      },
+      "N": {
+        "otazka": "Řeka, na jejímž břehu vznikla egyptská civilizace.",
+        "odpoved": "Nil"
+      },
+      "O": {
+        "otazka": "Sportovní slavnosti konané ve starém Řecku v Olympii.",
+        "odpoved": "Olympijské hry"
+      },
+      "P": {
+        "otazka": "Obrovská kamenná hrobka egyptských panovníků ve tvaru jehlanu.",
+        "odpoved": "Pyramida"
+      },
+      "R": {
+        "otazka": "Město, které se stalo centrem rozsáhlé starověké říše v Itálii.",
+        "odpoved": "Řím"
+      },
+      "S": {
+        "otazka": "Řecký městský stát proslulý přísnou vojenskou výchovou.",
+        "odpoved": "Sparta"
+      },
+      "T": {
+        "otazka": "Mladý egyptský faraon, jehož téměř neporušená hrobka byla objevena roku 1922.",
+        "odpoved": "Tutanchamon"
+      },
+      "U": {
+        "otazka": "Malby zvířat na stěnách pravěkých jeskyní jsou nejstarším dokladem lidského…",
+        "odpoved": "Umění"
+      },
+      "V": {
+        "otazka": "Severští mořeplavci a válečníci z raného středověku.",
+        "odpoved": "Vikingové"
+      },
+      "W": {
+        "otazka": "Normanský vévoda, který roku 1066 dobyl Anglii.",
+        "odpoved": "Wilhelm Dobyvatel"
+      },
+      "Z": {
+        "otazka": "Stupňovitá chrámová věž ve staré Mezopotámii.",
+        "odpoved": "Zikkurat"
+      },
+      "Ž": {
+        "otazka": "Kov, jehož zpracování dalo jméno době následující po době bronzové.",
+        "odpoved": "Železo"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "Obecný dějepis 2",
+    "otazky": {
+      "A": {
+        "otazka": "Řecký městský stát, kde se rozvinula raná demokracie a filozofie.",
+        "odpoved": "Athény"
+      },
+      "B": {
+        "otazka": "Slitina mědi a cínu, z níž se vyráběly nástroje a zbraně doby bronzové.",
+        "odpoved": "Bronz"
+      },
+      "C": {
+        "otazka": "Země ve východní Asii, kde byl vynalezen papír i střelný prach.",
+        "odpoved": "Čína"
+      },
+      "D": {
+        "otazka": "Řecké posvátné místo s věštírnou boha Apollóna.",
+        "odpoved": "Delfy"
+      },
+      "E": {
+        "otazka": "Starověký národ v Itálii, který ovlivnil Římany stavbami i náboženstvím.",
+        "odpoved": "Etruskové"
+      },
+      "F": {
+        "otazka": "Starověký národ mořeplavců a obchodníků ze Středomoří, tvůrci hláskového písma.",
+        "odpoved": "Féničané"
+      },
+      "G": {
+        "otazka": "Keltští obyvatelé dnešní Francie, které dobyl Caesar.",
+        "odpoved": "Galové"
+      },
+      "H": {
+        "otazka": "Kartaginský vojevůdce, který převedl vojsko i slony přes Alpy.",
+        "odpoved": "Hannibal"
+      },
+      "CH": {
+        "otazka": "Egyptský faraon, pro něhož byla postavena největší pyramida v Gíze.",
+        "odpoved": "Cheops"
+      },
+      "I": {
+        "otazka": "Země v jižní Asii u řek Indus a Ganga, domov hinduismu a buddhismu.",
+        "odpoved": "Indie"
+      },
+      "J": {
+        "otazka": "Jedno z nejstarších měst světa u řeky Jordán.",
+        "odpoved": "Jericho"
+      },
+      "K": {
+        "otazka": "Mořeplavec, který roku 1492 doplul k Americe v domnění, že dosáhl Indie.",
+        "odpoved": "Kryštof Kolumbus"
+      },
+      "L": {
+        "otazka": "Starověký národ v Malé Asii, který jako první razil mince.",
+        "odpoved": "Lydové"
+      },
+      "M": {
+        "otazka": "Zabalzamované tělo zemřelého uchovávané zejména ve starém Egyptě.",
+        "odpoved": "Mumie"
+      },
+      "N": {
+        "otazka": "Severští válečníci, kteří roku 1066 dobývali Anglii a osídlili Normandii.",
+        "odpoved": "Normané"
+      },
+      "O": {
+        "otazka": "Objev, díky němuž pravěcí lidé vařili jídlo, zahřívali se a odháněli zvěř.",
+        "odpoved": "Oheň"
+      },
+      "P": {
+        "otazka": "Sumerové v Mezopotámii vynalezli klínové…",
+        "odpoved": "Písmo"
+      },
+      "R": {
+        "otazka": "Období znovuzrození umění a věd v Evropě v 15. a 16. století.",
+        "odpoved": "Renesance"
+      },
+      "S": {
+        "otazka": "Japonský válečník ve službách pána, vázaný přísným kodexem cti.",
+        "odpoved": "Samuraj"
+      },
+      "T": {
+        "otazka": "Starověké město, o jehož obléhání vypráví Homérova Ilias.",
+        "odpoved": "Trója"
+      },
+      "U": {
+        "otazka": "Starověké sumerské město v Mezopotámii se zikkuratem.",
+        "odpoved": "Ur"
+      },
+      "V": {
+        "otazka": "Ve středověkém lenním systému sliboval věrnost pánovi a dostával od něj půdu.",
+        "odpoved": "Vazal"
+      },
+      "Z": {
+        "otazka": "Pěstování plodin a chov zvířat, které lidem umožnily usadit se na jednom místě.",
+        "odpoved": "Zemědělství"
+      },
+      "Ž": {
+        "otazka": "Starověký národ, jehož dějiny a víru popisuje Starý zákon.",
+        "odpoved": "Židé"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "20. století 1",
+    "otazky": {
+      "A": {
+        "otazka": "Americká vesmírná mise, při níž roku 1969 lidé poprvé přistáli na Měsíci.",
+        "odpoved": "Apollo 11"
+      },
+      "B": {
+        "otazka": "Stavba, která od roku 1961 do roku 1989 dělila hlavní město Německa.",
+        "odpoved": "Berlínská zeď"
+      },
+      "C": {
+        "otazka": "Ukrajinské město u jaderné elektrárny, kde roku 1986 došlo k havárii.",
+        "odpoved": "Černobyl"
+      },
+      "D": {
+        "otazka": "Největší válečný konflikt v dějinách, trvající v letech 1939–1945.",
+        "odpoved": "Druhá světová válka"
+      },
+      "E": {
+        "otazka": "Americký zpěvák přezdívaný král rokenrolu.",
+        "odpoved": "Elvis Presley"
+      },
+      "F": {
+        "otazka": "Americký automobil vyráběný od roku 1908 ve velkých sériích na pásové lince.",
+        "odpoved": "Ford Model T"
+      },
+      "G": {
+        "otazka": "První člověk ve vesmíru, sovětský kosmonaut z roku 1961.",
+        "odpoved": "Gagarin"
+      },
+      "H": {
+        "otazka": "Japonské město, na něž byla 6. srpna 1945 svržena atomová bomba.",
+        "odpoved": "Hirošima"
+      },
+      "CH": {
+        "otazka": "Britský premiér, který vedl Spojené království během druhé světové války.",
+        "odpoved": "Churchill"
+      },
+      "I": {
+        "otazka": "Celosvětová počítačová síť, která se v 90. letech rozšířila mezi veřejnost.",
+        "odpoved": "Internet"
+      },
+      "J": {
+        "otazka": "Zbraň nesmírné ničivé síly poprvé použitá roku 1945.",
+        "odpoved": "Jaderná bomba"
+      },
+      "K": {
+        "otazka": "Americký prezident zavražděný roku 1963 v Dallasu.",
+        "odpoved": "Kennedy"
+      },
+      "L": {
+        "otazka": "Americký pilot, který roku 1927 jako první sám přeletěl Atlantik.",
+        "odpoved": "Lindbergh"
+      },
+      "M": {
+        "otazka": "Jihoafrický bojovník proti apartheidu a pozdější prezident.",
+        "odpoved": "Mandela"
+      },
+      "N": {
+        "otazka": "Vojenská aliance založená roku 1949, jejímž členem je i Česko.",
+        "odpoved": "NATO"
+      },
+      "O": {
+        "otazka": "Mezinárodní organizace založená roku 1945 pro udržování míru, zkratkou OSN.",
+        "odpoved": "Organizace spojených národů"
+      },
+      "P": {
+        "otazka": "Válka v letech 1914–1918, po níž vzniklo Československo.",
+        "odpoved": "První světová válka"
+      },
+      "R": {
+        "otazka": "Vynález, díky němuž lidé od 20. let poslouchali zprávy a hudbu doma bez drátů.",
+        "odpoved": "Rozhlas"
+      },
+      "S": {
+        "otazka": "První umělá družice Země vypuštěná Sovětským svazem roku 1957.",
+        "odpoved": "Sputnik"
+      },
+      "T": {
+        "otazka": "Luxusní loď, která se roku 1912 potopila po srážce s ledovcem.",
+        "odpoved": "Titanic"
+      },
+      "U": {
+        "otazka": "Dokument o právech všech lidí přijatý OSN roku 1948.",
+        "odpoved": "Univerzální deklarace lidských práv"
+      },
+      "V": {
+        "otazka": "Hluboká hospodářská krize, která začala krachem na burze roku 1929.",
+        "odpoved": "Velká hospodářská krize"
+      },
+      "W": {
+        "otazka": "Slavný hudební festival roku 1969 v americkém státě New York.",
+        "odpoved": "Woodstock"
+      },
+      "Z": {
+        "otazka": "Stát vzniklý roku 1949 z americké, britské a francouzské okupační zóny Německa.",
+        "odpoved": "Západní Německo"
+      },
+      "Ž": {
+        "otazka": "Pomyslná hranice mezi demokratickým Západem a komunistickým Východem za studené války.",
+        "odpoved": "Železná opona"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "20. století 2",
+    "otazky": {
+      "A": {
+        "otazka": "Politika oddělování obyvatel podle rasy v Jihoafrické republice.",
+        "odpoved": "Apartheid"
+      },
+      "B": {
+        "otazka": "Britská hudební skupina Johna Lennona a Paula McCartneyho.",
+        "odpoved": "Beatles"
+      },
+      "C": {
+        "otazka": "Stát vyhlášený Mao Ce-tungem roku 1949.",
+        "odpoved": "Čínská lidová republika"
+      },
+      "D": {
+        "otazka": "Proces, při němž kolonie získávaly nezávislost na evropských mocnostech.",
+        "odpoved": "Dekolonizace"
+      },
+      "E": {
+        "otazka": "Společenství evropských států, jehož členem je od roku 2004 i Česká republika.",
+        "odpoved": "Evropská unie"
+      },
+      "F": {
+        "otazka": "Totalitní směr založený na vůdci, nacionalismu a potlačování svobod.",
+        "odpoved": "Fašismus"
+      },
+      "G": {
+        "otazka": "Indický vůdce, který prosazoval nenásilný odpor proti britské nadvládě.",
+        "odpoved": "Gándhí"
+      },
+      "H": {
+        "otazka": "Diktátor nacistického Německa odpovědný za druhou světovou válku a holokaust.",
+        "odpoved": "Hitler"
+      },
+      "CH": {
+        "otazka": "Prohlášení československých disidentů z roku 1977 požadující dodržování lidských práv.",
+        "odpoved": "Charta 77"
+      },
+      "I": {
+        "otazka": "Země, která roku 1947 získala nezávislost na Británii.",
+        "odpoved": "Indie"
+      },
+      "J": {
+        "otazka": "Stát v Asii, který v prosinci 1941 zaútočil na Pearl Harbor.",
+        "odpoved": "Japonsko"
+      },
+      "K": {
+        "otazka": "Válka v letech 1950–1953 mezi severní a jižní částí asijského poloostrova.",
+        "odpoved": "Korejská válka"
+      },
+      "L": {
+        "otazka": "Vůdce bolševické revoluce v Rusku roku 1917.",
+        "odpoved": "Lenin"
+      },
+      "M": {
+        "otazka": "První československý prezident, zakladatel státu roku 1918.",
+        "odpoved": "Masaryk"
+      },
+      "N": {
+        "otazka": "Diktatura v Německu v letech 1933–1945 se nazývá…",
+        "odpoved": "Nacismus"
+      },
+      "O": {
+        "otazka": "Hnutí, které v listopadu 1989 vedlo pokojnou cestu Československa k demokracii.",
+        "odpoved": "Občanské fórum"
+      },
+      "P": {
+        "otazka": "Americký přístav na Havaji napadený Japonskem roku 1941.",
+        "odpoved": "Pearl Harbor"
+      },
+      "R": {
+        "otazka": "Událost roku 1991, po níž vznikla řada samostatných států včetně Ruska a Ukrajiny.",
+        "odpoved": "Rozpad Sovětského svazu"
+      },
+      "S": {
+        "otazka": "Diktátor Sovětského svazu, za něhož zahynuly miliony lidí v čistkách a hladomorech.",
+        "odpoved": "Stalin"
+      },
+      "T": {
+        "otazka": "Přístroj, který se v 50. letech rozšířil do domácností a přinášel pohyblivý obraz.",
+        "odpoved": "Televize"
+      },
+      "U": {
+        "otazka": "Měsíc a rok, kdy komunisté převzali moc v Československu.",
+        "odpoved": "Únor 1948"
+      },
+      "V": {
+        "otazka": "Dlouhá válka v jihovýchodní Asii, do níž se v 60. letech zapojily USA.",
+        "odpoved": "Válka ve Vietnamu"
+      },
+      "Z": {
+        "otazka": "Událost roku 1948, při níž vznikl židovský stát na Blízkém východě.",
+        "odpoved": "Založení Izraele"
+      },
+      "Ž": {
+        "otazka": "V Československu získaly volební právo roku 1920 stejně jako muži také…",
+        "odpoved": "Ženy"
+      }
+    }
+  },
+  {
+    "tema": "Dějepis",
+    "nazev": "Demokracie 1",
+    "otazky": {
+      "A": {
+        "otazka": "Starověké řecké město považované za kolébku demokracie.",
+        "odpoved": "Athény"
+      },
+      "B": {
+        "otazka": "Obyčejný zákon, který není ústavním zákonem.",
+        "odpoved": "Běžný zákon"
+      },
+      "C": {
+        "otazka": "Základní část ústavy označená číslem se nazývá…",
+        "odpoved": "Článek"
+      },
+      "D": {
+        "otazka": "Vláda lidu, v níž občané rozhodují prostřednictvím zvolených zástupců.",
+        "odpoved": "Demokracie"
+      },
+      "E": {
+        "otazka": "Zákonodárný orgán Evropské unie volený občany členských států.",
+        "odpoved": "Evropský parlament"
+      },
+      "F": {
+        "otazka": "Skupina poslanců se společným politickým zaměřením v parlamentu.",
+        "odpoved": "Frakce"
+      },
+      "G": {
+        "otazka": "Účelové překreslování volebních obvodů ve prospěch jedné strany.",
+        "odpoved": "Gerrymandering"
+      },
+      "H": {
+        "otazka": "Způsob rozhodování, při němž lidé vyjadřují souhlas nebo nesouhlas.",
+        "odpoved": "Hlasování"
+      },
+      "CH": {
+        "otazka": "Zakládající dokument Organizace spojených národů z roku 1945.",
+        "odpoved": "Charta OSN"
+      },
+      "I": {
+        "otazka": "Ochrana poslance před stíháním bez souhlasu sněmovny.",
+        "odpoved": "Imunita"
+      },
+      "J": {
+        "otazka": "Pravidla pro jednání sněmovny se nazývají…",
+        "odpoved": "Jednací řád"
+      },
+      "K": {
+        "otazka": "Spojení stran, které společně vytvoří vládu.",
+        "odpoved": "Koalice"
+      },
+      "L": {
+        "otazka": "Práva, která náleží každému člověku, například právo na život a svobodu.",
+        "odpoved": "Lidská práva"
+      },
+      "M": {
+        "otazka": "Oprávnění zvoleného zástupce zastupovat voliče po stanovenou dobu.",
+        "odpoved": "Mandát"
+      },
+      "N": {
+        "otazka": "Text nového zákona předložený parlamentu ke schválení.",
+        "odpoved": "Návrh zákona"
+      },
+      "O": {
+        "otazka": "Strany v parlamentu, které nejsou ve vládě a kontrolují ji.",
+        "odpoved": "Opozice"
+      },
+      "P": {
+        "otazka": "Zákonodárný sbor státu; v Česku se skládá z Poslanecké sněmovny a Senátu.",
+        "odpoved": "Parlament"
       },
       "Q": {
-        "otazka": "Web s otázkami a odpověďmi s červeným nápisem.",
-        "odpoved": "Quora",
-        "logo": "quora.com"
+        "otazka": "Nejmenší počet členů, který musí být přítomen, aby mohlo hlasování platit.",
+        "odpoved": "Quorum"
       },
       "R": {
-        "otazka": "Energetický nápoj se dvěma červenými býky proti sobě.",
-        "odpoved": "Red Bull",
-        "logo": "redbull.com"
+        "otazka": "Hlasování všech oprávněných občanů o důležité otázce.",
+        "odpoved": "Referendum"
       },
       "S": {
-        "otazka": "Benzínky se žlutočervenou mušlí.",
-        "odpoved": "Shell",
-        "logo": "shell.com"
+        "otazka": "Horní komora Parlamentu České republiky.",
+        "odpoved": "Senát"
       },
       "T": {
-        "otazka": "Aplikace s notkou s barevným posunem.",
-        "odpoved": "TikTok",
-        "logo": "tiktok.com"
+        "otazka": "Hlasování, při němž nikdo neví, jak kdo volil.",
+        "odpoved": "Tajné hlasování"
       },
       "U": {
-        "otazka": "Výrobce potravin a drogerie s modrým písmenem U z malých obrázků.",
-        "odpoved": "Unilever",
-        "logo": "unilever.com"
+        "otazka": "Základní zákon České republiky přijatý roku 1992.",
+        "odpoved": "Ústava"
       },
       "V": {
-        "otazka": "Platební karta s modrým nápisem.",
-        "odpoved": "Visa",
-        "logo": "visa.com"
-      },
-      "W": {
-        "otazka": "Internetová encyklopedie s nedokončenou koulí z dílků puzzle.",
-        "odpoved": "Wikipedia",
-        "logo": "wikipedia.org"
-      },
-      "X": {
-        "otazka": "Herní konzole se zelenou koulí s písmenem X.",
-        "odpoved": "Xbox",
-        "logo": "xbox.com"
-      },
-      "Y": {
-        "otazka": "Videoportál s červeným obdélníkem a bílým trojúhelníkem.",
-        "odpoved": "YouTube",
-        "logo": "youtube.com"
+        "otazka": "Pravidelný způsob, jakým občané vybírají své zástupce.",
+        "odpoved": "Volby"
       },
       "Z": {
-        "otazka": "Módní značka s černým nápisem s propletenými písmeny.",
-        "odpoved": "Zara",
-        "logo": "zara.com"
+        "otazka": "Pravidlo schválené parlamentem, které musí dodržovat všichni.",
+        "odpoved": "Zákon"
+      },
+      "Ž": {
+        "otazka": "Návrh Senátu proti prezidentovi, o němž rozhoduje Ústavní soud, je ústavní…",
+        "odpoved": "Žaloba"
       }
     }
   },
   {
-    "tema": "Loga",
-    "nazev": "Loga světových značek 2",
+    "tema": "Dějepis",
+    "nazev": "Demokracie 2",
     "otazky": {
       "A": {
-        "otazka": "Sportovní značka se třemi pruhy.",
-        "odpoved": "Adidas",
-        "logo": "adidas.com"
+        "otazka": "Více než polovina hlasů potřebná k rozhodnutí.",
+        "odpoved": "Absolutní většina"
       },
       "B": {
-        "otazka": "Výrobce nářadí s kruhovým znakem.",
-        "odpoved": "Bosch",
-        "logo": "bosch.com"
+        "otazka": "Město, kde sídlí hlavní orgány Evropské unie.",
+        "odpoved": "Brusel"
       },
       "C": {
-        "otazka": "Výrobce fotoaparátů s červeným nápisem.",
-        "odpoved": "Canon",
-        "logo": "canon.com"
+        "otazka": "Zákaz nebo omezování zveřejňování informací úřady.",
+        "odpoved": "Cenzura"
       },
       "D": {
-        "otazka": "Výrobce jogurtů s modrým nápisem a červenou hvězdou.",
-        "odpoved": "Danone",
-        "logo": "danone.com"
+        "otazka": "Rozdělení státní moci na zákonodárnou, výkonnou a soudní.",
+        "odpoved": "Dělba moci"
       },
       "E": {
-        "otazka": "Telekomunikační firma se třemi šikmými pruhy.",
-        "odpoved": "Ericsson",
-        "logo": "ericsson.com"
+        "otazka": "Výkonný orgán Evropské unie, který navrhuje evropské zákony.",
+        "odpoved": "Evropská komise"
       },
       "F": {
-        "otazka": "Doručovací služba s fialovo-oranžovým nápisem a šipkou mezi písmeny.",
-        "odpoved": "FedEx",
-        "logo": "fedex.com"
+        "otazka": "Stát složený z více samosprávných celků, například Německo nebo USA.",
+        "odpoved": "Federace"
       },
       "G": {
-        "otazka": "Značka žiletek s modrým nápisem.",
-        "odpoved": "Gillette",
-        "logo": "gillette.com"
+        "otazka": "Protestní zastavení práce v celé zemi; v Československu proběhla 27. listopadu 1989.",
+        "odpoved": "Generální stávka"
       },
       "H": {
-        "otazka": "Výrobce telefonů s červeným vějířem v logu.",
-        "odpoved": "Huawei",
-        "logo": "huawei.com"
+        "otazka": "Nejvyšší představitel kraje v České republice.",
+        "odpoved": "Hejtman"
       },
       "CH": {
-        "otazka": "Energetická firma s modro-červeným lomeným pruhem.",
-        "odpoved": "Chevron",
-        "logo": "chevron.com"
+        "otazka": "Prohlášení z roku 1977, v němž disidenti žádali dodržování lidských práv.",
+        "odpoved": "Charta 77"
       },
       "I": {
-        "otazka": "Aplikace s fotoaparátem v barevném rámečku.",
-        "odpoved": "Instagram",
-        "logo": "instagram.com"
+        "otazka": "Podnět občanů k řešení veřejné věci, například petice nebo návrh.",
+        "odpoved": "Iniciativa"
       },
       "J": {
-        "otazka": "Výrobce reproduktorů s oranžovým nápisem.",
-        "odpoved": "JBL",
-        "logo": "jbl.com"
+        "otazka": "Soustava soudů a právního řádu státu.",
+        "odpoved": "Justice"
       },
       "K": {
-        "otazka": "Značka fotoaparátů a filmů s červeným nápisem na žlutém pozadí.",
-        "odpoved": "Kodak",
-        "logo": "kodak.com"
+        "otazka": "Územní celek v Česku spravovaný hejtmanem a zastupitelstvem.",
+        "odpoved": "Kraj"
       },
       "L": {
-        "otazka": "Výrobce elektroniky s kruhem, ve kterém je obličej z písmen.",
-        "odpoved": "LG",
-        "logo": "lg.com"
+        "otazka": "Dokument zaručující základní práva a svobody občanů v Česku.",
+        "odpoved": "Listina základních práv a svobod"
       },
       "M": {
-        "otazka": "Softwarová firma se čtyřmi barevnými čtverci.",
-        "odpoved": "Microsoft",
-        "logo": "microsoft.com"
+        "otazka": "Správa obce jejími zvolenými zástupci.",
+        "odpoved": "Místní samospráva"
       },
       "N": {
-        "otazka": "Streamovací služba s červeným písmenem N na černém pozadí.",
-        "odpoved": "Netflix",
-        "logo": "netflix.com"
+        "otazka": "Zásada, že soudci rozhodují bez zásahů vlády a politiků.",
+        "odpoved": "Nezávislost soudů"
       },
       "O": {
-        "otazka": "Sušenky s modrým oválem a bílým nápisem.",
-        "odpoved": "Oreo",
-        "logo": "oreo.com"
+        "otazka": "Základní jednotka místní samosprávy v Česku.",
+        "odpoved": "Obec"
       },
       "P": {
-        "otazka": "Sportovní značka se skákající pumou.",
-        "odpoved": "Puma",
-        "logo": "puma.com"
-      },
-      "Q": {
-        "otazka": "Učební aplikace s modrým nápisem.",
-        "odpoved": "Quizlet",
-        "logo": "quizlet.com"
+        "otazka": "Předseda vlády České republiky.",
+        "odpoved": "Premiér"
       },
       "R": {
-        "otazka": "Značka hodinek se zlatou korunkou.",
-        "odpoved": "Rolex",
-        "logo": "rolex.com"
+        "otazka": "Plán příjmů a výdajů státu na jeden rok schvalovaný sněmovnou.",
+        "odpoved": "Rozpočet"
       },
       "S": {
-        "otazka": "Hudební služba se zeleným kruhem a třemi černými oblouky.",
-        "odpoved": "Spotify",
-        "logo": "spotify.com"
+        "otazka": "Nejvyšší představitel obce volený zastupitelstvem.",
+        "odpoved": "Starosta"
       },
       "T": {
-        "otazka": "Americký obchodní řetězec s červeným terčem.",
-        "odpoved": "Target",
-        "logo": "target.com"
+        "otazka": "Otevřenost úřadů, aby občané viděli, jak rozhodují a utrácejí peníze.",
+        "odpoved": "Transparentnost"
       },
       "U": {
-        "otazka": "Služba pro objednání jízdy s černým nápisem.",
-        "odpoved": "Uber",
-        "logo": "uber.com"
+        "otazka": "Soud, který hlídá soulad zákonů s ústavou.",
+        "odpoved": "Ústavní soud"
       },
       "V": {
-        "otazka": "Značka bot s nápisem s prodlouženou čárou nahoře.",
-        "odpoved": "Vans",
-        "logo": "vans.com"
-      },
-      "W": {
-        "otazka": "Aplikace na zprávy se zelenou bublinou a telefonem.",
-        "odpoved": "WhatsApp",
-        "logo": "whatsapp.com"
-      },
-      "X": {
-        "otazka": "Výrobce tiskáren s červeným písmenem X.",
-        "odpoved": "Xerox",
-        "logo": "xerox.com"
-      },
-      "Y": {
-        "otazka": "Internetový portál s fialovým nápisem a vykřičníkem.",
-        "odpoved": "Yahoo",
-        "logo": "yahoo.com"
+        "otazka": "Právo občana zúčastnit se voleb a být volen.",
+        "odpoved": "Volební právo"
       },
       "Z": {
-        "otazka": "Aplikace na videohovory s modrou kamerou.",
-        "odpoved": "Zoom",
-        "logo": "zoom.com"
+        "otazka": "Volený orgán obce nebo kraje.",
+        "odpoved": "Zastupitelstvo"
+      },
+      "Ž": {
+        "otazka": "Písemné podněty, které občané podávají úřadům.",
+        "odpoved": "Žádosti"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Videohry obecné 1",
+    "otazky": {
+      "A": {
+        "otazka": "V jaké herní sérii se hráč vžívá do asasínů v různých historických obdobích?",
+        "odpoved": "Assassin's Creed"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje hlavní záporák, obří želví král, který unáší princeznu Peach?",
+        "odpoved": "Bowser"
+      },
+      "C": {
+        "otazka": "Jak se jmenuje zelený vybuchující nepřítel z Minecraftu?",
+        "odpoved": "Creeper"
+      },
+      "D": {
+        "otazka": "Který opičí hrdina od Nintenda sbírá banány?",
+        "odpoved": "Donkey Kong"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje finální drak z dimenze End v Minecraftu?",
+        "odpoved": "Ender Dragon"
+      },
+      "F": {
+        "otazka": "Která battle royale hra od Epicu je známá stavěním a tanečky?",
+        "odpoved": "Fortnite"
+      },
+      "G": {
+        "otazka": "Jak se jmenuje zaklínač z Rivie, hlavní hrdina série Zaklínač?",
+        "odpoved": "Geralt z Rivie"
+      },
+      "H": {
+        "otazka": "V jaké střílečkové sérii bojuje Master Chief proti mimozemskému Paktu?",
+        "odpoved": "Halo"
+      },
+      "CH": {
+        "otazka": "Jak se jmenuje velký žlutý pták, na kterém se jezdí ve Final Fantasy?",
+        "odpoved": "Chocobo"
+      },
+      "I": {
+        "otazka": "Jak se v Among Us říká zrádci mezi posádkou?",
+        "odpoved": "Impostor"
+      },
+      "J": {
+        "otazka": "Který růžový pokémon uspává ostatní svým zpěvem?",
+        "odpoved": "Jigglypuff"
+      },
+      "K": {
+        "otazka": "Jak se jmenuje spartský válečník ze série God of War?",
+        "odpoved": "Kratos"
+      },
+      "L": {
+        "otazka": "Jak se jmenuje archeoložka ze série Tomb Raider?",
+        "odpoved": "Lara Croft"
+      },
+      "M": {
+        "otazka": "Který instalatér v červeném je maskotem Nintenda?",
+        "odpoved": "Mario"
+      },
+      "N": {
+        "otazka": "Která hybridní konzole Nintenda z roku 2017 se dá hrát u televize i v ruce?",
+        "odpoved": "Nintendo Switch"
+      },
+      "O": {
+        "otazka": "Která týmová střílečka od Blizzardu má hrdiny jako Tracer a Reinhardt?",
+        "odpoved": "Overwatch"
+      },
+      "P": {
+        "otazka": "Který žlutý elektrický pokémon je maskotem celé série?",
+        "odpoved": "Pikachu"
+      },
+      "R": {
+        "otazka": "Který červený materiál v Minecraftu slouží ke stavbě obvodů a mechanismů?",
+        "odpoved": "Redstone"
+      },
+      "S": {
+        "otazka": "Který modrý ježek od Segy běhá nadzvukovou rychlostí?",
+        "odpoved": "Sonic"
+      },
+      "T": {
+        "otazka": "Ve které legendární hře skládáte padající kostky do řad?",
+        "odpoved": "Tetris"
+      },
+      "U": {
+        "otazka": "Jak se jmenuje herní engine od Epic Games, na kterém běží třeba Fortnite?",
+        "odpoved": "Unreal Engine"
+      },
+      "V": {
+        "otazka": "Jak se jmenuje usměvavý maskot série Fallout?",
+        "odpoved": "Vault Boy"
+      },
+      "W": {
+        "otazka": "Která konzole Nintenda z roku 2006 proslula pohybovými ovladači?",
+        "odpoved": "Wii"
+      },
+      "X": {
+        "otazka": "Jak se jmenuje herní konzole od Microsoftu?",
+        "odpoved": "Xbox"
+      },
+      "Y": {
+        "otazka": "Který zelený dinosaurus pomáhá Mariovi a polyká nepřátele?",
+        "odpoved": "Yoshi"
+      },
+      "Z": {
+        "otazka": "Jak se jmenuje princezna z království Hyrule?",
+        "odpoved": "Zelda"
+      },
+      "Ž": {
+        "otazka": "Jak se česky říká čtveřici mutantních hrdinů Leonarda, Michelangela, Donatella a Raphaela?",
+        "odpoved": "Želvy ninja"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Videohry obecné 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje lovkyně z postapokalyptické série Horizon?",
+        "odpoved": "Aloy"
+      },
+      "B": {
+        "otazka": "Jak se říká žánru, kde na zmenšující se mapě přežije jen jeden hráč či tým?",
+        "odpoved": "Battle royale"
+      },
+      "C": {
+        "otazka": "Který vačnatec v džínách točí se jako tornádo a sbírá jablka wumpa?",
+        "odpoved": "Crash Bandicoot"
+      },
+      "D": {
+        "otazka": "Která akční RPG série od Blizzardu se točí kolem pekelných sil?",
+        "odpoved": "Diablo"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje dívka, kterou v The Last of Us doprovází Joel?",
+        "odpoved": "Ellie"
+      },
+      "F": {
+        "otazka": "V jaké postapokalyptické sérii se vylézá z krytů Vault?",
+        "odpoved": "Fallout"
+      },
+      "G": {
+        "otazka": "Která kapesní konzole Nintenda z roku 1989 proslavila Tetris a Pokémony?",
+        "odpoved": "Game Boy"
+      },
+      "H": {
+        "otazka": "V jaké střílečce od Valve hraje vědec Gordon Freeman?",
+        "odpoved": "Half-Life"
+      },
+      "CH": {
+        "otazka": "Jak se říká tajnému kódu, kterým si hráč ve hře pomáhá?",
+        "odpoved": "Cheat"
+      },
+      "I": {
+        "otazka": "Jak se říká nezávisle vyvíjené hře od malého týmu?",
+        "odpoved": "Indie hra"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje pašerák, který v The Last of Us chrání Ellie?",
+        "odpoved": "Joel"
+      },
+      "K": {
+        "otazka": "Která růžová koule od Nintenda vdechuje nepřátele a kopíruje jejich schopnosti?",
+        "odpoved": "Kirby"
+      },
+      "L": {
+        "otazka": "Jak se jmenuje hrdina v zeleném ze série The Legend of Zelda?",
+        "odpoved": "Link"
+      },
+      "M": {
+        "otazka": "Která kostičková sandboxová hra od Mojangu je nejprodávanější hrou světa?",
+        "odpoved": "Minecraft"
+      },
+      "N": {
+        "otazka": "Jak se jmenuje ohnivá dimenze v Minecraftu plná lávy?",
+        "odpoved": "Nether"
+      },
+      "O": {
+        "otazka": "Jaký podtitul má hra Super Mario pro Switch z roku 2017, kde Mario cestuje po královstvích?",
+        "odpoved": "Odyssey (Super Mario Odyssey)"
+      },
+      "P": {
+        "otazka": "Jak se jmenuje herní konzole od Sony?",
+        "odpoved": "PlayStation"
+      },
+      "Q": {
+        "otazka": "Která rychlá střílečka od id Software z roku 1996 proslavila hraní přes internet?",
+        "odpoved": "Quake"
+      },
+      "R": {
+        "otazka": "Který hrdina od Ubisoftu nemá ruce ani nohy spojené s tělem?",
+        "odpoved": "Rayman"
+      },
+      "S": {
+        "otazka": "Jak se jmenuje lovkyně odměn v brnění ze série Metroid?",
+        "odpoved": "Samus Aran"
+      },
+      "T": {
+        "otazka": "Jak se říká lišce se dvěma ocasy, kamarádovi Sonica?",
+        "odpoved": "Tails"
+      },
+      "U": {
+        "otazka": "Který francouzský vydavatel stojí za sériemi Assassin's Creed a Far Cry?",
+        "odpoved": "Ubisoft"
+      },
+      "V": {
+        "otazka": "Které studio vytvořilo Half-Life, Portal a platformu Steam?",
+        "odpoved": "Valve"
+      },
+      "W": {
+        "otazka": "Jak se anglicky jmenuje herní série Zaklínač?",
+        "odpoved": "Witcher (The Witcher)"
+      },
+      "Y": {
+        "otazka": "Která japonská série od Segy se odehrává v podsvětí a dnes nese název Like a Dragon?",
+        "odpoved": "Yakuza"
+      },
+      "Z": {
+        "otazka": "Jak se jmenuje hmyzí rasa ze StarCraftu, která zaplavuje nepřátele počtem?",
+        "odpoved": "Zergové"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Videohry klasiky",
+    "otazky": {
+      "A": {
+        "otazka": "Která arkádová hra od Atari z roku 1979 vás nechává střílet vesmírné kameny?",
+        "odpoved": "Asteroids"
+      },
+      "B": {
+        "otazka": "Který hrdina pokládá bomby a ničí jimi zdi i protivníky?",
+        "odpoved": "Bomberman"
+      },
+      "C": {
+        "otazka": "Která akční hra od Konami proslula dvojicí vojáků a kódem na 30 životů?",
+        "odpoved": "Contra"
+      },
+      "D": {
+        "otazka": "Která střílečka od id Software z roku 1993 rozpoutala mánii FPS her?",
+        "odpoved": "Doom"
+      },
+      "E": {
+        "otazka": "Která žížala v obleku bojuje ve stejnojmenné plošinovce z roku 1994?",
+        "odpoved": "Earthworm Jim"
+      },
+      "F": {
+        "otazka": "Ve které arkádě převádíte žábu přes silnici a řeku?",
+        "odpoved": "Frogger"
+      },
+      "G": {
+        "otazka": "Která střílečka pro Nintendo 64 z roku 1997 se odehrává ve světě Jamese Bonda?",
+        "odpoved": "GoldenEye 007"
+      },
+      "H": {
+        "otazka": "Která fantasy střílečka z roku 1994 běží na enginu Doomu a má kouzelné zbraně?",
+        "odpoved": "Heretic"
+      },
+      "CH": {
+        "otazka": "Které japonské RPG z roku 1995 se točí kolem cestování časem?",
+        "odpoved": "Chrono Trigger"
+      },
+      "I": {
+        "otazka": "Která hra z roku 2001 vypráví o chlapci s rohy, který pomáhá dívce Yordě?",
+        "odpoved": "Ico"
+      },
+      "J": {
+        "otazka": "Který zelený králík od Epicu běhá s velkou zbraní v plošinovkách 90. let?",
+        "odpoved": "Jazz Jackrabbit"
+      },
+      "K": {
+        "otazka": "Která adventurní série od Sierry začala v roce 1984 králem Grahamem?",
+        "odpoved": "King's Quest"
+      },
+      "L": {
+        "otazka": "Ve které hře zachraňujete malé tvory tím, že jim přidělujete povolání?",
+        "odpoved": "Lemmings"
+      },
+      "M": {
+        "otazka": "Která bojovka proslula brutálními zakončeními zvanými Fatality?",
+        "odpoved": "Mortal Kombat"
+      },
+      "N": {
+        "otazka": "Jaká zkratka označuje konzoli Nintendo Entertainment System?",
+        "odpoved": "NES"
+      },
+      "O": {
+        "otazka": "Která závodní arkádová hra od Segy z roku 1986 se jezdí v červeném kabrioletu?",
+        "odpoved": "OutRun"
+      },
+      "P": {
+        "otazka": "Který žlutý kulatý hrdina pojídá tečky a utíká duchům?",
+        "odpoved": "Pac-Man"
+      },
+      "Q": {
+        "otazka": "Která postavička skáče po kostkách a mění jejich barvu?",
+        "odpoved": "Q*bert"
+      },
+      "R": {
+        "otazka": "Která hororová série od Capcomu z roku 1996 začala ve vile plné zombíků?",
+        "odpoved": "Resident Evil"
+      },
+      "S": {
+        "otazka": "Která bojovka z roku 1991 proslavila Ryua, Kena a Hadouken?",
+        "odpoved": "Street Fighter II"
+      },
+      "T": {
+        "otazka": "Která dobrodružná hra z roku 1996 představila Laru Croft?",
+        "odpoved": "Tomb Raider"
+      },
+      "U": {
+        "otazka": "Která RPG série od Lorda Britishe se odehrává v zemi Britannia?",
+        "odpoved": "Ultima"
+      },
+      "V": {
+        "otazka": "Která průkopnická 3D bojovka od Segy vyšla v roce 1993?",
+        "odpoved": "Virtua Fighter"
+      },
+      "W": {
+        "otazka": "Která střílečka z roku 1992 vás posílá na hrad plný nacistů?",
+        "odpoved": "Wolfenstein 3D"
+      },
+      "X": {
+        "otazka": "Která tahová strategie z roku 1994 vás nechává bránit Zemi před mimozemšťany?",
+        "odpoved": "X-COM"
+      },
+      "Z": {
+        "otazka": "Která textová adventura z roku 1980 proslavila větu o gruech ve tmě?",
+        "odpoved": "Zork"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Videohry nové a známé",
+    "otazky": {
+      "A": {
+        "otazka": "Která plošinovka pro PlayStation 5 z roku 2024 má malého robůtka Astro?",
+        "odpoved": "Astro Bot"
+      },
+      "B": {
+        "otazka": "Která akční hra z roku 2024 vypráví příběh opičího krále podle čínské legendy?",
+        "odpoved": "Black Myth: Wukong"
+      },
+      "C": {
+        "otazka": "Která hra od CD Projektu se odehrává ve futuristickém Night City?",
+        "odpoved": "Cyberpunk 2077"
+      },
+      "D": {
+        "otazka": "Který čtvrtý díl temné RPG série od Blizzardu vyšel v roce 2023?",
+        "odpoved": "Diablo IV"
+      },
+      "E": {
+        "otazka": "Která hra od FromSoftware z roku 2022 se odehrává v Mezikraji?",
+        "odpoved": "Elden Ring"
+      },
+      "F": {
+        "otazka": "Které závody v otevřeném Mexiku vyšly v roce 2021 jako pátý díl série Horizon?",
+        "odpoved": "Forza Horizon 5"
+      },
+      "G": {
+        "otazka": "Která samurajská hra se odehrává na ostrově Cušima při mongolské invazi?",
+        "odpoved": "Ghost of Tsushima"
+      },
+      "H": {
+        "otazka": "Která hra vás nechá studovat v Bradavicích v 19. století?",
+        "odpoved": "Hogwarts Legacy"
+      },
+      "CH": {
+        "otazka": "Která středověká hra staví proti sobě velké týmy rytířů v bitvách o hrady?",
+        "odpoved": "Chivalry 2"
+      },
+      "I": {
+        "otazka": "Která dobrodružná hra z roku 2024 vás vžije do archeologa s bičem a kloboukem?",
+        "odpoved": "Indiana Jones and the Great Circle"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje pokračování příběhu Cala Kestise ze světa Star Wars z roku 2023?",
+        "odpoved": "Jedi Survivor (Star Wars Jedi: Survivor)"
+      },
+      "K": {
+        "otazka": "Které české RPG z roku 2025 pokračuje příběhem Jindřicha ze Skalice?",
+        "odpoved": "Kingdom Come: Deliverance II"
+      },
+      "L": {
+        "otazka": "Která soulslike hra z roku 2023 převypravuje příběh Pinocchia?",
+        "odpoved": "Lies of P"
+      },
+      "M": {
+        "otazka": "Která hra z roku 2023 spojuje Petera Parkera a Milese Moralese v New Yorku?",
+        "odpoved": "Marvel's Spider-Man 2"
+      },
+      "N": {
+        "otazka": "Která konzole Nintenda vyšla v roce 2025 jako nástupce Switche?",
+        "odpoved": "Nintendo Switch 2"
+      },
+      "O": {
+        "otazka": "Která vesmírná hra vás nechá opakovaně prožívat 22minutovou časovou smyčku?",
+        "odpoved": "Outer Wilds"
+      },
+      "P": {
+        "otazka": "Která hra z roku 2024 kombinuje chytání roztomilých tvorů se stavěním základny?",
+        "odpoved": "Palworld"
+      },
+      "R": {
+        "otazka": "Který western od Rockstaru vypráví příběh Arthura Morgana?",
+        "odpoved": "Red Dead Redemption 2"
+      },
+      "S": {
+        "otazka": "Která vesmírná RPG od Bethesdy z roku 2023 vás posílá mezi hvězdy?",
+        "odpoved": "Starfield"
+      },
+      "T": {
+        "otazka": "Jak se jmenuje pokračování Breath of the Wild z roku 2023 s ostrovy na obloze?",
+        "odpoved": "Tears of the Kingdom"
+      },
+      "U": {
+        "otazka": "Která sbírka z roku 2024 obsahuje 50 her jako z fiktivní retro konzole?",
+        "odpoved": "UFO 50"
+      },
+      "V": {
+        "otazka": "Která taktická střílečka od Riotu z roku 2020 staví týmy agentů proti sobě?",
+        "odpoved": "Valorant"
+      },
+      "W": {
+        "otazka": "Která hra z roku 2024 vás vžije do vesmírného mariňáka Tita?",
+        "odpoved": "Warhammer 40,000: Space Marine 2"
+      },
+      "X": {
+        "otazka": "Která výkonnější konzole Microsoftu vyšla v roce 2020?",
+        "odpoved": "Xbox Series X"
+      },
+      "Y": {
+        "otazka": "Které RPG z roku 2020 přesunulo sérii Yakuza na tahové souboje s Ičibanem?",
+        "odpoved": "Yakuza: Like a Dragon"
+      },
+      "Z": {
+        "otazka": "Která akční hra od HoYoverse z roku 2024 se odehrává v Novém Eridu?",
+        "odpoved": "Zenless Zone Zero"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Hádání her podle obrázku 1",
+    "otazky": {
+      "A": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: posádka na vesmírné lodi hledá zrádce",
+        "odpoved": "Among Us",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg"
+      },
+      "B": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: velké RPG podle Dungeons & Dragons",
+        "odpoved": "Baldur's Gate 3",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
+      },
+      "C": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: plošinovka o výstupu na horu",
+        "odpoved": "Celeste",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/header.jpg"
+      },
+      "D": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: roguelike akce s bezhlavým hrdinou",
+        "odpoved": "Dead Cells",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg"
+      },
+      "E": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: temný otevřený svět od FromSoftware",
+        "odpoved": "Elden Ring",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+      },
+      "F": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: barevné překážkové dráhy pro desítky hráčů",
+        "odpoved": "Fall Guys",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/header.jpg"
+      },
+      "G": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: otevřené město Los Santos",
+        "odpoved": "Grand Theft Auto V",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
+      },
+      "H": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: hmyzí království Hallownest",
+        "odpoved": "Hollow Knight",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg"
+      },
+      "I": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: kooperativní hra pro dva o manželích v panenkách",
+        "odpoved": "It Takes Two",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1426210/header.jpg"
+      },
+      "K": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: české středověké RPG o Jindřichovi",
+        "odpoved": "Kingdom Come: Deliverance",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/379430/header.jpg"
+      },
+      "L": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: sbírání šrotu na opuštěných měsících",
+        "odpoved": "Lethal Company",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/header.jpg"
+      },
+      "M": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: létání po celé planetě Zemi",
+        "odpoved": "Microsoft Flight Simulator",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1250410/header.jpg"
+      },
+      "N": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: průzkum nekonečného vesmíru",
+        "odpoved": "No Man's Sky",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/header.jpg"
+      },
+      "O": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: dojemná plošinovka o lesním duchu",
+        "odpoved": "Ori and the Blind Forest",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/387290/header.jpg"
+      },
+      "P": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: hádanky s portálovou pistolí",
+        "odpoved": "Portal",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/400/header.jpg"
+      },
+      "Q": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: rychlá temná střílečka z roku 1996",
+        "odpoved": "Quake",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2310/header.jpg"
+      },
+      "R": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: fotbal s auty s raketovým pohonem",
+        "odpoved": "Rocket League",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/header.jpg"
+      },
+      "S": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: farmaření a život v malém městě",
+        "odpoved": "Stardew Valley",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
+      },
+      "T": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: 2D kopání, stavění a boje s bossy",
+        "odpoved": "Terraria",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg"
+      },
+      "U": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: RPG, kde nemusíte nikoho zabít",
+        "odpoved": "Undertale",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg"
+      },
+      "V": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: vikingské přežití a stavění",
+        "odpoved": "Valheim",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/892970/header.jpg"
+      },
+      "W": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: vesmírní ninjové v biomechanických brněních",
+        "odpoved": "Warframe",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/230410/header.jpg"
+      },
+      "X": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: tahová obrana Země před mimozemšťany",
+        "odpoved": "XCOM 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/268500/header.jpg"
+      },
+      "Y": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: japonské podsvětí osmdesátých let",
+        "odpoved": "Yakuza 0",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/638970/header.jpg"
+      }
+    }
+  },
+  {
+    "tema": "Videohry",
+    "nazev": "Hádání her podle obrázku 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: battle royale s legendami od Respawnu",
+        "odpoved": "Apex Legends",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg"
+      },
+      "B": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: opičí král z čínské legendy",
+        "odpoved": "Black Myth: Wukong",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg"
+      },
+      "C": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: taktická střílečka teroristé proti zásahové jednotce",
+        "odpoved": "Counter-Strike 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
+      },
+      "D": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: MOBA bitvy pěti proti pěti",
+        "odpoved": "Dota 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg"
+      },
+      "E": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: řízení kamionu po Evropě",
+        "odpoved": "Euro Truck Simulator 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg"
+      },
+      "F": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba obří automatizované továrny",
+        "odpoved": "Factorio",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg"
+      },
+      "G": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: pískoviště na fyzikální hrátky",
+        "odpoved": "Garry's Mod",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/header.jpg"
+      },
+      "H": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: útěk z podsvětí jako princ Zagreus",
+        "odpoved": "Hades",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg"
+      },
+      "I": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: bojovka s hrdiny DC Comics",
+        "odpoved": "Injustice 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/627270/header.jpg"
+      },
+      "J": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: ničení a létání s padákem a hákem",
+        "odpoved": "Just Cause 3",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/225540/header.jpg"
+      },
+      "K": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba raket pro malé zelené Kerbaly",
+        "odpoved": "Kerbal Space Program",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/220200/header.jpg"
+      },
+      "L": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: kooperativní boj proti hordám zombíků",
+        "odpoved": "Left 4 Dead 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg"
+      },
+      "M": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: česká gangsterka z města Lost Heaven",
+        "odpoved": "Mafia: Definitive Edition",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030840/header.jpg"
+      },
+      "N": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: noční pouliční závody a policie",
+        "odpoved": "Need for Speed Heat",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg"
+      },
+      "O": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: týmová střílečka s hrdiny od Blizzardu",
+        "odpoved": "Overwatch 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"
+      },
+      "P": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: chytání tvorů a stavění základny",
+        "odpoved": "Palworld",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg"
+      },
+      "R": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: westernový příběh Arthura Morgana",
+        "odpoved": "Red Dead Redemption 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
+      },
+      "S": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba továrny na cizí planetě z pohledu první osoby",
+        "odpoved": "Satisfactory",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/header.jpg"
+      },
+      "T": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: týmová střílečka s devíti třídami",
+        "odpoved": "Team Fortress 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg"
+      },
+      "U": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: dobrodružství Nathana Drakea",
+        "odpoved": "Uncharted: Legacy of Thieves Collection",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1659420/header.jpg"
+      },
+      "V": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: přežívání vln monster s automatickými zbraněmi",
+        "odpoved": "Vampire Survivors",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1794680/header.jpg"
+      },
+      "W": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: bitvy tanků, letadel a lodí",
+        "odpoved": "War Thunder",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/236390/header.jpg"
+      },
+      "X": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: tahová obrana Země, první díl obnovené série",
+        "odpoved": "XCOM: Enemy Unknown",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/200510/header.jpg"
+      },
+      "Y": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: remake prvního dílu o Kirjuovi",
+        "odpoved": "Yakuza Kiwami",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/834530/header.jpg"
+      },
+      "CH": {
+        "otazka": "Jaká známá hra je na obrázku? Nápověda: středověké bitvy rytířů",
+        "odpoved": "Chivalry 2",
+        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1824220/header.jpg"
       }
     }
   }
 ];
 
-// Ano/ne otázky pro šedá pole (vybírají se náhodně)
 const ANO_NE = [
   [
     "Je Slunce hvězda?",
