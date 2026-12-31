@@ -399,6 +399,7 @@
         box-shadow: 0 8px 20px rgba(0,0,0,.4);
       }
       .qflag[hidden] { display: none; }
+      .qlogo { image-rendering: pixelated; filter: blur(2px) saturate(1.2); background: #fff; padding: 18px; max-width: min(220px, 60%); }
       .nova-hra-btn {
         font: inherit; font-weight: 800; color: var(--ink);
         background: rgba(255,255,255,.12);
@@ -493,15 +494,15 @@
           QUESTIONS = {};
           Object.keys(otazky || {}).forEach(function (pismeno) {
             var q = otazky[pismeno];
-            QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null];
+            QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null, q.logo || null];
           });
         }
         function nactiSadu(i) {
           aktualniSada = i;
           var sada = (typeof SADY !== "undefined" && SADY[i]) ? SADY[i] : { otazky: {} };
           naplnOtazky(sada.otazky);
-          if (sada.anoNe && sada.anoNe.length) YES_NO = sada.anoNe;
           yesNoIndex = 0;
+          yesNoPouzite = [];
           aktualniSadaNazev.textContent = sada.nazev || "";
         }
         function nactiMix() {
@@ -518,6 +519,7 @@
           });
           naplnOtazky(otazky);
           yesNoIndex = 0;
+          yesNoPouzite = [];
           aktualniSadaNazev.textContent = "🎲 Mix ze všech sad";
         }
         function startHry() {
@@ -559,8 +561,8 @@
           startScreen.hidden = false;
         });
 
-        // náhradní otázky ano/ne pro šedá políčka, berou se postupně bez opakování
-        var YES_NO = [
+        // náhradní otázky ano/ne pro šedá políčka, vybírají se náhodně bez opakování
+        var YES_NO_BASE = [
           ["Je Rusko největší stát světa?", "Ano"],
           ["Má včela pět očí?", "Ano"],
           ["Je Mount Everest v Himalájích?", "Ano"],
@@ -577,6 +579,16 @@
           ["Má netopýr peří?", "Ne"],
           ["Je blesk teplejší než povrch Slunce?", "Ano"]
         ];
+        var YES_NO = YES_NO_BASE.concat(typeof ANO_NE !== "undefined" ? ANO_NE : []);
+        var yesNoPouzite = [];
+        function nahodnaAnoNe() {
+          if (yesNoPouzite.length >= YES_NO.length) yesNoPouzite = [];
+          var i;
+          do { i = Math.floor(Math.random() * YES_NO.length); } while (yesNoPouzite.indexOf(i) !== -1);
+          yesNoPouzite.push(i);
+          return YES_NO[i];
+        }
+        var aktualniAnoNe = null;
         nactiSadu(0);
 
         var cells = []; // {row, col, el}
@@ -745,13 +757,14 @@
           qReveal.hidden = false;
           qGreyBtn.textContent = "Šedé";
 
-          if (state[i] === 3 && yesNoIndex < YES_NO.length) {
+          if (state[i] === 3) {
             openKind = "yesno";
-            qLabel.textContent = "Náhradní otázka ano / ne (" + (yesNoIndex + 1) + " z " + YES_NO.length + ") o písmeno " + letter;
-            qText.textContent = YES_NO[yesNoIndex][0];
-            qAnswerText.textContent = YES_NO[yesNoIndex][1];
+            aktualniAnoNe = nahodnaAnoNe();
+            qLabel.textContent = "Náhradní otázka ano / ne o písmeno " + letter;
+            qText.textContent = aktualniAnoNe[0];
+            qAnswerText.textContent = aktualniAnoNe[1];
             qGreyBtn.textContent = "Zůstává šedé";
-          } else if (state[i] === 3) {
+          } else if (false) {
             openKind = "exhausted";
             qLabel.textContent = "Písmeno " + letter;
             qText.textContent = "Ano/ne otázky už došly. Políčko můžete obarvit ručně.";
@@ -760,13 +773,27 @@
             qGreyBtn.textContent = "Zůstává šedé";
           } else {
             openKind = "letter";
-            qLabel.textContent = "Otázka na písmeno " + letter;
-            var q = QUESTIONS[letter] || ["Pro tohle písmeno v sadě není otázka. Políčko můžete obarvit ručně.", ""];
-            qText.textContent = q[0];
-            qAnswerText.textContent = q[1];
-            if (q[2]) {
-              qFlag.src = "https://flagcdn.com/w320/" + q[2] + ".png";
-              qFlag.hidden = false;
+            var q = QUESTIONS[letter];
+            if (!q) {
+              qLabel.textContent = "BONUS pole zdarma 🎁";
+              qText.textContent = "BONUS pole zdarma! Pro písmeno " + letter + " v téhle sadě není otázka, políčko si můžete obarvit bez odpovídání.";
+              qAnswerText.textContent = "BONUS pole zdarma";
+            } else {
+              qLabel.textContent = "Otázka na písmeno " + letter;
+              qText.textContent = q[0];
+              qAnswerText.textContent = q[1];
+              qFlag.classList.remove("qlogo");
+              if (q[2]) {
+                qFlag.src = "https://flagcdn.com/w320/" + q[2] + ".png";
+                qFlag.alt = "Vlajka";
+                qFlag.hidden = false;
+              } else if (q[3]) {
+                qFlag.src = "https://logo.clearbit.com/" + q[3] + "?size=128";
+                qFlag.alt = "Logo značky";
+                qFlag.classList.add("qlogo");
+                qFlag.hidden = false;
+                qFlag.onerror = function () { qFlag.hidden = true; };
+              }
             }
           }
 
@@ -842,6 +869,7 @@
         function resetGame() {
           state = LETTERS.map(function () { return 0; });
           yesNoIndex = 0;
+          yesNoPouzite = [];
           render();
         }
 

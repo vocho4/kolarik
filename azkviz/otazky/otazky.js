@@ -1200,7 +1200,7 @@ const SADY = [
       },
       "H": {
         "otazka": "Česká zpěvačka písně Lásko má, já stůňu.",
-        "odpoved": "Hana Zagorová"
+        "odpoved": "Helena Vondráčková"
       },
       "CH": {
         "otazka": "Herec ze Strážců Galaxie, hlas Maria ve filmu.",
@@ -6158,5 +6158,4248 @@ const SADY = [
         "odpoved": "Žabník"
       }
     }
+  },
+  {
+    "nazev": "Fyzika 1",
+    "otazky": {
+      "A": {
+        "odpoved": "Ampér",
+        "otazka": "Jaká je jednotka elektrického proudu?"
+      },
+      "B": {
+        "odpoved": "Blesk",
+        "otazka": "Jak se nazývá silný elektrický výboj mezi mrakem a zemí?"
+      },
+      "C": {
+        "odpoved": "Celsius",
+        "otazka": "Jak se jmenuje teplotní stupnice, na které voda mrzne při nule?"
+      },
+      "D": {
+        "odpoved": "Dynamo",
+        "otazka": "Jaký stroj mění pohyb na elektrickou energii?"
+      },
+      "E": {
+        "odpoved": "Energie",
+        "otazka": "Jak se nazývá schopnost konat práci?"
+      },
+      "F": {
+        "odpoved": "Foton",
+        "otazka": "Jak se nazývá částice světla?"
+      },
+      "G": {
+        "odpoved": "Gravitace",
+        "otazka": "Jaká síla přitahuje tělesa k Zemi?"
+      },
+      "H": {
+        "odpoved": "Hustota",
+        "otazka": "Jaká veličina je hmotnost dělená objemem?"
+      },
+      "CH": {
+        "odpoved": "Chronometr",
+        "otazka": "Jaký přístroj přesně měří čas?"
+      },
+      "I": {
+        "odpoved": "Izolant",
+        "otazka": "Jak se nazývá materiál, který nevede elektrický proud?"
+      },
+      "J": {
+        "odpoved": "Joule",
+        "otazka": "Jaká je jednotka energie?"
+      },
+      "K": {
+        "odpoved": "Kelvin",
+        "otazka": "Jaká je jednotka termodynamické teploty?"
+      },
+      "L": {
+        "odpoved": "Litr",
+        "otazka": "Jaká jednotka objemu odpovídá tisícině metru krychlového?"
+      },
+      "M": {
+        "odpoved": "Magnet",
+        "otazka": "Jaké těleso přitahuje železo?"
+      },
+      "N": {
+        "odpoved": "Newton",
+        "otazka": "Jaká je jednotka síly?"
+      },
+      "O": {
+        "odpoved": "Optika",
+        "otazka": "Jak se nazývá část fyziky, která zkoumá světlo?"
+      },
+      "P": {
+        "odpoved": "Pascal",
+        "otazka": "Jaká je jednotka tlaku?"
+      },
+      "R": {
+        "odpoved": "Rychlost",
+        "otazka": "Jaká veličina udává dráhu uraženou za jednotku času?"
+      },
+      "S": {
+        "odpoved": "Slunce",
+        "otazka": "Jak se jmenuje hvězda nejblíže Zemi?"
+      },
+      "T": {
+        "odpoved": "Teplota",
+        "otazka": "Jaká veličina udává, jak je těleso teplé nebo studené?"
+      },
+      "U": {
+        "odpoved": "Ultrazvuk",
+        "otazka": "Jak se nazývá zvuk s příliš vysokou frekvencí pro lidské ucho?"
+      },
+      "V": {
+        "odpoved": "Volt",
+        "otazka": "Jaká je jednotka elektrického napětí?"
+      },
+      "W": {
+        "odpoved": "Watt",
+        "otazka": "Jaká je jednotka výkonu?"
+      },
+      "X": {
+        "odpoved": "X-paprsky",
+        "otazka": "Jakým písmenem se v angličtině označují rentgenové paprsky?"
+      },
+      "Z": {
+        "odpoved": "Země",
+        "otazka": "Na které planetě žijeme?"
+      },
+      "Ž": {
+        "odpoved": "Žárovka",
+        "otazka": "Jaký zdroj světla svítí rozžhaveným vláknem?"
+      }
+    },
+    "tema": "Fyzika"
+  },
+  {
+    "nazev": "Fyzika 2",
+    "otazky": {
+      "A": {
+        "odpoved": "Atom",
+        "otazka": "Jak se nazývá nejmenší částice prvku, která má jeho vlastnosti?"
+      },
+      "B": {
+        "odpoved": "Barometr",
+        "otazka": "Jaký přístroj měří tlak vzduchu?"
+      },
+      "C": {
+        "odpoved": "Centimetr",
+        "otazka": "Jak se nazývá setina metru?"
+      },
+      "D": {
+        "odpoved": "Decibel",
+        "otazka": "V jakých jednotkách se udává hladina zvuku?"
+      },
+      "E": {
+        "odpoved": "Elektron",
+        "otazka": "Jak se nazývá záporně nabitá částice v atomu?"
+      },
+      "F": {
+        "odpoved": "Frekvence",
+        "otazka": "Jaká veličina udává počet kmitů za sekundu?"
+      },
+      "G": {
+        "odpoved": "Gram",
+        "otazka": "Jak se nazývá tisícina kilogramu?"
+      },
+      "H": {
+        "odpoved": "Hvězda",
+        "otazka": "Jak se nazývá svítící těleso ve vesmíru, například Slunce?"
+      },
+      "CH": {
+        "odpoved": "Chvění",
+        "otazka": "Jak se nazývá kmitavý pohyb tělesa sem a tam?"
+      },
+      "I": {
+        "odpoved": "Iont",
+        "otazka": "Jak se nazývá atom s elektrickým nábojem?"
+      },
+      "J": {
+        "odpoved": "Jádro",
+        "otazka": "Jak se nazývá střed atomu s protony a neutrony?"
+      },
+      "K": {
+        "odpoved": "Kilogram",
+        "otazka": "Jaká je základní jednotka hmotnosti?"
+      },
+      "L": {
+        "odpoved": "Laser",
+        "otazka": "Jaké zařízení vysílá úzký svazek světla?"
+      },
+      "M": {
+        "odpoved": "Metr",
+        "otazka": "Jaká je základní jednotka délky?"
+      },
+      "N": {
+        "odpoved": "Napětí",
+        "otazka": "Jaká elektrická veličina se měří ve voltech?"
+      },
+      "O": {
+        "odpoved": "Ohm",
+        "otazka": "Jaká je jednotka elektrického odporu?"
+      },
+      "P": {
+        "odpoved": "Proton",
+        "otazka": "Jak se nazývá kladně nabitá částice v jádře atomu?"
+      },
+      "R": {
+        "odpoved": "Raketa",
+        "otazka": "Jaký dopravní prostředek pohání výtok plynů do vesmíru?"
+      },
+      "S": {
+        "odpoved": "Sekunda",
+        "otazka": "Jaká je základní jednotka času?"
+      },
+      "T": {
+        "odpoved": "Tlak",
+        "otazka": "Jaká veličina udává sílu působící na jednotku plochy?"
+      },
+      "U": {
+        "odpoved": "Uran",
+        "otazka": "Která planeta je sedmá od Slunce?"
+      },
+      "V": {
+        "odpoved": "Vakuum",
+        "otazka": "Jak se nazývá prostor téměř bez látky?"
+      },
+      "W": {
+        "odpoved": "Wolfram",
+        "otazka": "Jaký kov se používá jako vlákno v žárovce?"
+      },
+      "Z": {
+        "odpoved": "Zrcadlo",
+        "otazka": "Jaký předmět odráží světlo a vidíme se v něm?"
+      },
+      "Ž": {
+        "odpoved": "Železo",
+        "otazka": "Jaký kov přitahuje magnet a rezaví?"
+      }
+    },
+    "tema": "Fyzika"
+  },
+  {
+    "nazev": "Fyzika 3",
+    "otazky": {
+      "A": {
+        "odpoved": "Anténa",
+        "otazka": "Co přijímá rádiové vlny pro rádio nebo televizi?"
+      },
+      "B": {
+        "odpoved": "Baterie",
+        "otazka": "Jaký zdroj dodává elektrickou energii z chemické reakce?"
+      },
+      "C": {
+        "odpoved": "Coulomb",
+        "otazka": "Jaká je jednotka elektrického náboje?"
+      },
+      "D": {
+        "odpoved": "Dioda",
+        "otazka": "Jaká součástka propouští proud hlavně jedním směrem?"
+      },
+      "E": {
+        "odpoved": "Elektřina",
+        "otazka": "Jak se souhrnně nazývají jevy spojené s elektrickým nábojem?"
+      },
+      "F": {
+        "odpoved": "Fáze",
+        "otazka": "Jak se nazývá tvar osvětlené části Měsíce, například úplněk?"
+      },
+      "G": {
+        "odpoved": "Galaxie",
+        "otazka": "Jak se nazývá velká soustava hvězd, například Mléčná dráha?"
+      },
+      "H": {
+        "odpoved": "Hmotnost",
+        "otazka": "Jaká veličina udává množství látky v tělese?"
+      },
+      "CH": {
+        "odpoved": "Chlad",
+        "otazka": "Jak se nazývá stav s nízkou teplotou?"
+      },
+      "I": {
+        "odpoved": "Infračervené záření",
+        "otazka": "Jaké neviditelné záření vnímáme jako teplo?"
+      },
+      "J": {
+        "odpoved": "Jupiter",
+        "otazka": "Která planeta je největší v naší soustavě?"
+      },
+      "K": {
+        "odpoved": "Kompas",
+        "otazka": "Jaký přístroj ukazuje směr k severu?"
+      },
+      "L": {
+        "odpoved": "Lupa",
+        "otazka": "Jaké zvětšovací sklo držíme v ruce?"
+      },
+      "M": {
+        "odpoved": "Mars",
+        "otazka": "Které planetě se říká rudá?"
+      },
+      "N": {
+        "odpoved": "Neutron",
+        "otazka": "Jak se nazývá částice v jádře bez elektrického náboje?"
+      },
+      "O": {
+        "odpoved": "Oběžná dráha",
+        "otazka": "Jak se nazývá cesta planety kolem Slunce?"
+      },
+      "P": {
+        "odpoved": "Planeta",
+        "otazka": "Jak se nazývá těleso obíhající kolem hvězdy, například Země?"
+      },
+      "R": {
+        "odpoved": "Radar",
+        "otazka": "Jaké zařízení zjišťuje polohu předmětů pomocí rádiových vln?"
+      },
+      "S": {
+        "odpoved": "Síla",
+        "otazka": "Jaké působení může změnit pohyb tělesa a měří se v newtonech?"
+      },
+      "T": {
+        "odpoved": "Teleskop",
+        "otazka": "Jaký přístroj slouží k pozorování hvězd?"
+      },
+      "U": {
+        "odpoved": "Uhlík",
+        "otazka": "Jaký prvek tvoří diamant i grafit?"
+      },
+      "V": {
+        "odpoved": "Venuše",
+        "otazka": "Která planeta je druhá od Slunce a je velmi horká?"
+      },
+      "W": {
+        "odpoved": "Wi-Fi",
+        "otazka": "Jak se nazývá bezdrátové připojení k internetu rádiovými vlnami?"
+      },
+      "Z": {
+        "odpoved": "Zatmění",
+        "otazka": "Jaký jev nastane, když Měsíc zakryje Slunce?"
+      },
+      "Ž": {
+        "odpoved": "Žhavé vlákno",
+        "otazka": "Co v žárovce svítí po rozžhavení elektrickým proudem?"
+      }
+    },
+    "tema": "Fyzika"
+  },
+  {
+    "nazev": "Fyzika 4",
+    "otazky": {
+      "A": {
+        "odpoved": "Archimédés",
+        "otazka": "Po kterém vědci se jmenuje zákon o vztlakové síle?"
+      },
+      "B": {
+        "odpoved": "Brýle",
+        "otazka": "Co pomáhá očím vidět a láme světlo čočkami?"
+      },
+      "C": {
+        "odpoved": "Curieová",
+        "otazka": "Jaké je příjmení vědkyně Marie, která zkoumala radioaktivitu?"
+      },
+      "D": {
+        "odpoved": "Dalekohled",
+        "otazka": "Jaký přístroj přibližuje vzdálené předměty?"
+      },
+      "E": {
+        "odpoved": "Einstein",
+        "otazka": "Jaké je příjmení fyzika Alberta, autora teorie relativity?"
+      },
+      "F": {
+        "odpoved": "Fotočlánek",
+        "otazka": "Jaká součástka mění světlo na elektrickou energii?"
+      },
+      "G": {
+        "odpoved": "Galilei",
+        "otazka": "Jaké je příjmení vědce, který dalekohledem pozoroval měsíce Jupiteru?"
+      },
+      "H": {
+        "odpoved": "Helium",
+        "otazka": "Jaký lehký plyn plní balónky, které stoupají vzhůru?"
+      },
+      "CH": {
+        "odpoved": "Chladnička",
+        "otazka": "Jaký domácí přístroj udržuje potraviny v chladu?"
+      },
+      "I": {
+        "odpoved": "Izolace",
+        "otazka": "Jak se nazývá ochranná vrstva proti úniku tepla?"
+      },
+      "J": {
+        "odpoved": "Jednotka",
+        "otazka": "Jak se nazývá smluvené měřítko veličiny, například metr?"
+      },
+      "K": {
+        "odpoved": "Kapalina",
+        "otazka": "Jaké skupenství má voda při pokojové teplotě?"
+      },
+      "L": {
+        "odpoved": "Led",
+        "otazka": "Jak se nazývá pevné skupenství vody?"
+      },
+      "M": {
+        "odpoved": "Měsíc",
+        "otazka": "Jak se jmenuje přirozená družice Země?"
+      },
+      "N": {
+        "odpoved": "Náboj",
+        "otazka": "Jaká vlastnost částic může být kladná nebo záporná?"
+      },
+      "O": {
+        "odpoved": "Odpor",
+        "otazka": "Co brání průchodu elektrického proudu vodičem?"
+      },
+      "P": {
+        "odpoved": "Páka",
+        "otazka": "Jaký jednoduchý stroj je tyč otáčející se kolem osy?"
+      },
+      "R": {
+        "odpoved": "Rentgen",
+        "otazka": "Jaké záření prochází tělem a používá se při snímkování kostí?"
+      },
+      "S": {
+        "odpoved": "Saturn",
+        "otazka": "Která planeta má výrazné prstence?"
+      },
+      "T": {
+        "odpoved": "Tření",
+        "otazka": "Jaká síla brzdí pohyb tělesa po povrchu?"
+      },
+      "U": {
+        "odpoved": "Uzemnění",
+        "otazka": "Jak se nazývá ochranné spojení elektrického zařízení se zemí?"
+      },
+      "V": {
+        "odpoved": "Vlna",
+        "otazka": "Jak se nazývá šíření kmitání, například na vodě?"
+      },
+      "Z": {
+        "odpoved": "Zvuk",
+        "otazka": "Co se šíří vzduchem a vnímáme sluchem?"
+      },
+      "Ž": {
+        "odpoved": "Železné jádro",
+        "otazka": "Jak se nazývá kovový střed Země?"
+      }
+    },
+    "tema": "Fyzika"
+  },
+  {
+    "nazev": "Detektivky 1",
+    "otazky": {
+      "A": {
+        "odpoved": "Agatha Christie",
+        "otazka": "Která britská spisovatelka vytvořila Hercula Poirota a slečnu Marplovou?"
+      },
+      "B": {
+        "odpoved": "Benedict Cumberbatch",
+        "otazka": "Který herec hrál Sherlocka Holmese v britském seriálu Sherlock?"
+      },
+      "C": {
+        "odpoved": "Columbo",
+        "otazka": "Jak se jmenuje poručík v baloňáku, kterého hrál Peter Falk?"
+      },
+      "D": {
+        "odpoved": "David Suchet",
+        "otazka": "Který herec dlouhá léta hrál Hercula Poirota v britském seriálu?"
+      },
+      "E": {
+        "odpoved": "Elementary",
+        "otazka": "Jak se jmenuje americký seriál o moderním Sherlockovi Holmesovi v New Yorku?"
+      },
+      "F": {
+        "odpoved": "Fargo",
+        "otazka": "Ve kterém filmu a seriálu vyšetřuje policistka Marge Gundersonová zločiny v Minnesotě?"
+      },
+      "G": {
+        "odpoved": "Gillian Anderson",
+        "otazka": "Která herečka hrála agentku Danu Scullyovou v seriálu Akta X?"
+      },
+      "H": {
+        "odpoved": "Hercule Poirot",
+        "otazka": "Jak se jmenuje belgický detektiv s knírkem od Agathy Christie?"
+      },
+      "CH": {
+        "odpoved": "Charlie Chan",
+        "otazka": "Jak se jmenuje čínsko-americký detektiv ze starých hollywoodských filmů?"
+      },
+      "I": {
+        "odpoved": "Inspektor Morse",
+        "otazka": "Který oxfordský detektiv miluje operu a křížovky?"
+      },
+      "J": {
+        "odpoved": "Jessica Fletcherová",
+        "otazka": "Jak se jmenuje spisovatelka detektivek ze seriálu To je vražda, napsala?"
+      },
+      "K": {
+        "odpoved": "Kojak",
+        "otazka": "Jak se jmenuje newyorský poručík s lízátkem, kterého hrál Telly Savalas?"
+      },
+      "L": {
+        "odpoved": "Luther",
+        "otazka": "Jaké příjmení má londýnský detektiv John, kterého hrál Idris Elba?"
+      },
+      "M": {
+        "odpoved": "Marplová",
+        "otazka": "Jaké příjmení má slečna Jane, amatérská detektivka Agathy Christie?"
+      },
+      "N": {
+        "odpoved": "Nero Wolfe",
+        "otazka": "Jak se jmenuje statný newyorský detektiv, který miluje orchideje a dobré jídlo?"
+      },
+      "O": {
+        "odpoved": "Otec Brown",
+        "otazka": "Jak se česky jmenuje katolický kněz detektiv od Gilberta Keitha Chestertona?"
+      },
+      "P": {
+        "odpoved": "Peter Falk",
+        "otazka": "Který herec hrál poručíka Columba?"
+      },
+      "R": {
+        "odpoved": "Rex",
+        "otazka": "Jak se jmenuje policejní pes ze seriálu Komisař Rex?"
+      },
+      "S": {
+        "odpoved": "Sherlock Holmes",
+        "otazka": "Jak se jmenuje slavný detektiv z Baker Street v Londýně?"
+      },
+      "T": {
+        "odpoved": "True Detective",
+        "otazka": "Jaký je anglický název seriálu Temný případ?"
+      },
+      "V": {
+        "odpoved": "Vera",
+        "otazka": "Jak se jmenuje britský seriál o detektivce Veře Stanhopeové?"
+      },
+      "W": {
+        "odpoved": "Watson",
+        "otazka": "Jaké příjmení má doktor John, věrný společník Sherlocka Holmese?"
+      },
+      "X": {
+        "odpoved": "X-Files",
+        "otazka": "Jaký je anglický název seriálu Akta X bez členu The?"
+      },
+      "Z": {
+        "odpoved": "Zootropolis",
+        "otazka": "Ve kterém animovaném filmu vyšetřuje králičice Judy Hopkavá zmizení zvířat?"
+      }
+    },
+    "tema": "Filmy"
+  },
+  {
+    "nazev": "Detektivky 2",
+    "otazky": {
+      "A": {
+        "odpoved": "Adrian Monk",
+        "otazka": "Jak se jmenuje detektiv s mnoha fobiemi ze seriálu Můj přítel Monk?"
+      },
+      "B": {
+        "odpoved": "Bones",
+        "otazka": "Jaký je anglický název seriálu Sběratelé kostí?"
+      },
+      "C": {
+        "odpoved": "Castle",
+        "otazka": "Jak se jmenuje seriál o spisovateli Richardovi, který pomáhá policii v New Yorku?"
+      },
+      "D": {
+        "odpoved": "Derrick",
+        "otazka": "Jak se jmenuje německý inspektor Stephan z Mnichova z dlouhého seriálu?"
+      },
+      "E": {
+        "odpoved": "Endeavour",
+        "otazka": "Jak se jmenuje seriál o mladém inspektorovi Morseovi?"
+      },
+      "F": {
+        "odpoved": "Frances McDormand",
+        "otazka": "Která herečka hrála policistku Marge Gundersonovou ve filmu Fargo?"
+      },
+      "G": {
+        "odpoved": "George Gently",
+        "otazka": "Jak se jmenuje britský inspektor George z šedesátých let dvacátého století?"
+      },
+      "H": {
+        "odpoved": "Hříšní lidé města pražského",
+        "otazka": "Jak se jmenuje český seriál o radovi Vacátkovi a pražské mordpartě?"
+      },
+      "CH": {
+        "odpoved": "Chesterton",
+        "otazka": "Jaké příjmení měl Gilbert Keith, autor příběhů o Otci Brownovi?"
+      },
+      "I": {
+        "odpoved": "Idris Elba",
+        "otazka": "Který herec hrál londýnského detektiva Johna Luthera?"
+      },
+      "J": {
+        "odpoved": "Jeremy Brett",
+        "otazka": "Který britský herec hrál Sherlocka Holmese v seriálu z osmdesátých let?"
+      },
+      "K": {
+        "odpoved": "Kriminálka Las Vegas",
+        "otazka": "Jak se česky jmenuje seriál CSI odehrávající se v nevadském městě hazardu?"
+      },
+      "L": {
+        "odpoved": "L.A. Confidential",
+        "otazka": "Jaký je anglický název filmu L.A. Přísně tajné?"
+      },
+      "M": {
+        "odpoved": "Martin Freeman",
+        "otazka": "Který herec hrál doktora Watsona v britském seriálu Sherlock?"
+      },
+      "N": {
+        "odpoved": "NCIS",
+        "otazka": "Jaká zkratka označuje americký seriál Námořní vyšetřovací služba?"
+      },
+      "O": {
+        "odpoved": "Olivia Bensonová",
+        "otazka": "Jak se jmenuje detektivka ze seriálu Zákon a pořádek, kterou hraje Mariska Hargitay?"
+      },
+      "P": {
+        "odpoved": "Případy detektiva Murdocha",
+        "otazka": "Jak se jmenuje kanadský seriál o torontském detektivovi z viktoriánské doby?"
+      },
+      "R": {
+        "odpoved": "Rapl",
+        "otazka": "Jak se jmenuje český seriál, který navazuje na Cirkus Bukowsky postavou majora Kuneše?"
+      },
+      "S": {
+        "odpoved": "Specialisté",
+        "otazka": "Jak se jmenuje český kriminální seriál o týmu majora Strouhala?"
+      },
+      "T": {
+        "odpoved": "Temný případ",
+        "otazka": "Jak se česky jmenuje americký seriál True Detective?"
+      },
+      "V": {
+        "odpoved": "V.I.P. vraždy",
+        "otazka": "Jak se jmenuje český seriál o spisovatelce Klaudii Wolfové a kapitánovi Beranovi?"
+      },
+      "W": {
+        "odpoved": "Wallander",
+        "otazka": "Jaké příjmení má švédský komisař Kurt z Ystadu?"
+      },
+      "Z": {
+        "odpoved": "Zákon a pořádek",
+        "otazka": "Jak se česky jmenuje dlouhý americký seriál Law and Order?"
+      },
+      "Ž": {
+        "odpoved": "Žena v okně",
+        "otazka": "Jak se jmenuje film o ženě, která z okna sleduje sousedy a vidí možnou vraždu?"
+      }
+    },
+    "tema": "Filmy"
+  },
+  {
+    "nazev": "Detektivky 3",
+    "otazky": {
+      "A": {
+        "odpoved": "Alfred Hitchcock",
+        "otazka": "Který režisér natočil filmy Okno do dvora a Vertigo?"
+      },
+      "B": {
+        "odpoved": "Broadchurch",
+        "otazka": "Jak se jmenuje britský seriál o vraždě chlapce v přímořském městečku?"
+      },
+      "C": {
+        "odpoved": "Cagneyová a Laceyová",
+        "otazka": "Jak se jmenuje americký seriál o dvou newyorských policistkách Christine a Mary Beth?"
+      },
+      "D": {
+        "odpoved": "Dexter",
+        "otazka": "Jak se jmenuje forenzní analytik z Miami, který tajně vraždí zločince?"
+      },
+      "E": {
+        "odpoved": "Eliot Ness",
+        "otazka": "Jak se jmenoval agent, který v seriálu Nepodplatitelní bojoval proti Al Caponovi?"
+      },
+      "F": {
+        "odpoved": "Fincher",
+        "otazka": "Jaké příjmení má David, režisér filmů Sedm a Zodiac?"
+      },
+      "G": {
+        "odpoved": "Grantchester",
+        "otazka": "Jak se jmenuje britský seriál o vikáři Sidneym Chambersovi, který řeší zločiny?"
+      },
+      "H": {
+        "odpoved": "Hannibal",
+        "otazka": "Jak se jmenuje seriál o kanibalovi Lecterovi a profilerovi Willu Grahamovi?"
+      },
+      "CH": {
+        "odpoved": "Chinatown",
+        "otazka": "Jaký je anglický název filmu Čínská čtvrť s Jackem Nicholsonem?"
+      },
+      "I": {
+        "odpoved": "Inspektor Šikula",
+        "otazka": "Jak se česky jmenuje animovaný inspektor s prodlužovacími končetinami?"
+      },
+      "J": {
+        "odpoved": "Jodie Foster",
+        "otazka": "Která herečka hrála Clarice Starlingovou ve filmu Mlčení jehňátek?"
+      },
+      "K": {
+        "odpoved": "Kapitán Exner",
+        "otazka": "Jak se jmenuje český detektiv Václava Erbena z filmů a seriálu?"
+      },
+      "L": {
+        "odpoved": "Labyrint",
+        "otazka": "Jak se jmenuje český kriminální seriál o týmu majora Remeše?"
+      },
+      "M": {
+        "odpoved": "Midsomer",
+        "otazka": "V kterém fiktivním anglickém hrabství se odehrávají Vraždy v Midsomeru?"
+      },
+      "N": {
+        "odpoved": "Nancy Drewová",
+        "otazka": "Jak se jmenuje mladá americká detektivka z knih a seriálů?"
+      },
+      "O": {
+        "odpoved": "Okno do dvora",
+        "otazka": "Ve kterém filmu Alfreda Hitchcocka sleduje fotograf sousedy přes dvůr?"
+      },
+      "P": {
+        "odpoved": "Perry Mason",
+        "otazka": "Jak se jmenuje advokát detektiv z amerického seriálu?"
+      },
+      "R": {
+        "odpoved": "Robert Downey mladší",
+        "otazka": "Který herec hrál Sherlocka Holmese ve filmech Guye Ritchieho?"
+      },
+      "S": {
+        "odpoved": "Sedm",
+        "otazka": "Ve kterém filmu vrah zabíjí podle sedmi smrtelných hříchů?"
+      },
+      "T": {
+        "odpoved": "Twin Peaks",
+        "otazka": "Jak se jmenuje seriál o vraždě Laury Palmerové a agentovi Cooperovi?"
+      },
+      "U": {
+        "odpoved": "Uprchlík",
+        "otazka": "Ve kterém filmu pronásleduje šerif Gerard uprchlého doktora Kimbla?"
+      },
+      "V": {
+        "odpoved": "Vertigo",
+        "otazka": "Ve kterém filmu Hitchcocka má detektiv Scottie strach z výšek?"
+      },
+      "W": {
+        "odpoved": "William Petersen",
+        "otazka": "Který herec hrál Gila Grissoma v seriálu Kriminálka Las Vegas?"
+      },
+      "Z": {
+        "odpoved": "Zodiac",
+        "otazka": "Jak se jmenuje film o pátrání po vrahovi, který posílal dopisy novinám?"
+      },
+      "Ž": {
+        "odpoved": "Žena ve vlaku",
+        "otazka": "Jak se jmenuje film o Rachel, která z vlaku sleduje dům u trati?"
+      }
+    },
+    "tema": "Filmy"
+  },
+  {
+    "nazev": "Detektivky 4",
+    "otazky": {
+      "A": {
+        "odpoved": "Anthony Hopkins",
+        "otazka": "Který herec hrál Hannibala Lectera ve filmu Mlčení jehňátek?"
+      },
+      "B": {
+        "odpoved": "Basil Rathbone",
+        "otazka": "Který herec hrál Sherlocka Holmese ve starých hollywoodských filmech?"
+      },
+      "C": {
+        "odpoved": "Clarice Starlingová",
+        "otazka": "Jak se jmenuje agentka FBI z filmu Mlčení jehňátek?"
+      },
+      "D": {
+        "odpoved": "Devadesátky",
+        "otazka": "Jak se jmenuje český seriál o orlických vraždách a zločinu devadesátých let?"
+      },
+      "E": {
+        "odpoved": "Emily Deschanel",
+        "otazka": "Která herečka hrála antropoložku Temperance Brennanovou v seriálu Sběratelé kostí?"
+      },
+      "F": {
+        "odpoved": "Frost",
+        "otazka": "Jaké příjmení má britský inspektor Jack z Dentonu?"
+      },
+      "G": {
+        "odpoved": "Gene Hunt",
+        "otazka": "Jak se jmenuje drsný detektiv ze seriálu Life on Mars?"
+      },
+      "H": {
+        "odpoved": "Happy Valley",
+        "otazka": "Jak se jmenuje britský seriál o policistce Catherine Cawoodové?"
+      },
+      "CH": {
+        "odpoved": "Chandler",
+        "otazka": "Jaké příjmení měl Raymond, autor detektiva Philipa Marlowa?"
+      },
+      "I": {
+        "odpoved": "Ian McKellen",
+        "otazka": "Který herec hrál starého Sherlocka Holmese ve filmu Pan Holmes?"
+      },
+      "J": {
+        "odpoved": "Jonathan Creek",
+        "otazka": "Jak se jmenuje britský detektiv, který vymýšlí kouzelnické triky?"
+      },
+      "K": {
+        "odpoved": "Kuneš",
+        "otazka": "Jaké příjmení má major ze seriálu Rapl, kterého hraje Hynek Čermák?"
+      },
+      "L": {
+        "odpoved": "Lupin",
+        "otazka": "Jak se jmenuje seriál o zloději Assaneovi Diopovi, který obdivuje Arsèna Lupina?"
+      },
+      "M": {
+        "odpoved": "Maigret",
+        "otazka": "Jak se jmenuje pařížský komisař Jules z knih Georgese Simenona?"
+      },
+      "N": {
+        "odpoved": "Na nože",
+        "otazka": "Jak se česky jmenuje film Knives Out o detektivovi Benoitu Blancovi?"
+      },
+      "O": {
+        "odpoved": "Olivia Colman",
+        "otazka": "Která herečka hrála detektivku Ellie Millerovou v seriálu Broadchurch?"
+      },
+      "P": {
+        "odpoved": "Případy 1. oddělení",
+        "otazka": "Jak se jmenuje český seriál podle skutečných případů pražské mordparty?"
+      },
+      "Q": {
+        "odpoved": "Quincy",
+        "otazka": "Jak se jmenuje americký seriál o soudním lékaři, který řeší vraždy?"
+      },
+      "R": {
+        "odpoved": "Rebus",
+        "otazka": "Jaké příjmení má edinburský inspektor John z knih Iana Rankina?"
+      },
+      "S": {
+        "odpoved": "Saga Norénová",
+        "otazka": "Jak se jmenuje švédská detektivka ze seriálu Most?"
+      },
+      "T": {
+        "odpoved": "Taggart",
+        "otazka": "Jak se jmenuje skotský kriminální seriál z Glasgow?"
+      },
+      "U": {
+        "odpoved": "Unforgotten",
+        "otazka": "Jak se jmenuje britský seriál o detektivce Cassie Stuartové a starých případech?"
+      },
+      "V": {
+        "odpoved": "Vacátko",
+        "otazka": "Jaké příjmení má policejní rada Josef z Hříšných lidí města pražského?"
+      },
+      "W": {
+        "odpoved": "Will Graham",
+        "otazka": "Jak se jmenuje profiler FBI ze seriálu Hannibal?"
+      },
+      "Y": {
+        "odpoved": "Young Wallander",
+        "otazka": "Jak se jmenuje seriál o mladém Kurtovi Wallanderovi?"
+      },
+      "Z": {
+        "odpoved": "Zmizelá",
+        "otazka": "Jak se česky jmenuje film Gone Girl o zmizení Amy Dunneové?"
+      }
+    },
+    "tema": "Filmy"
+  },
+  {
+    "nazev": "Simpsonovi 1",
+    "otazky": {
+      "A": {
+        "odpoved": "Abraham Simpson",
+        "otazka": "Jak se jmenuje Homerův otec a dědeček dětí?"
+      },
+      "B": {
+        "odpoved": "Bart Simpson",
+        "otazka": "Jak se jmenuje nejstarší dítě Homera a Marge?"
+      },
+      "C": {
+        "odpoved": "Carl Carlson",
+        "otazka": "Jak se jmenuje Homerův kolega z elektrárny s příjmením Carlson?"
+      },
+      "D": {
+        "odpoved": "Duff",
+        "otazka": "Jak se jmenuje pivo, které Homer pije v hospodě?"
+      },
+      "E": {
+        "odpoved": "Edna Krabappelová",
+        "otazka": "Jak se jmenovala Bartova učitelka?"
+      },
+      "F": {
+        "odpoved": "Flanders",
+        "otazka": "Jaké příjmení má soused Ned?"
+      },
+      "G": {
+        "odpoved": "Groening",
+        "otazka": "Jaké příjmení má tvůrce seriálu Matt?"
+      },
+      "H": {
+        "odpoved": "Homer Simpson",
+        "otazka": "Jak se jmenuje otec rodiny Simpsonových?"
+      },
+      "CH": {
+        "odpoved": "Chalmers",
+        "otazka": "Jaké příjmení má školní inspektor Gary?"
+      },
+      "I": {
+        "odpoved": "Itchy",
+        "otazka": "Jak se jmenuje myšák z kresleného seriálu, který sledují Bart a Lisa?"
+      },
+      "J": {
+        "odpoved": "Jaderná elektrárna",
+        "otazka": "Jaký podnik ve Springfieldu zaměstnává Homera?"
+      },
+      "K": {
+        "odpoved": "Krusty",
+        "otazka": "Jak se jmenuje klaun z televizního pořadu pro děti?"
+      },
+      "L": {
+        "odpoved": "Lisa Simpsonová",
+        "otazka": "Jak se jmenuje prostřední dítě Simpsonových, které hraje na saxofon?"
+      },
+      "M": {
+        "odpoved": "Marge Simpsonová",
+        "otazka": "Jak se jmenuje matka rodiny s modrými vlasy?"
+      },
+      "N": {
+        "odpoved": "Ned Flanders",
+        "otazka": "Jak se jmenuje zbožný soused Simpsonových?"
+      },
+      "O": {
+        "odpoved": "Otto Mann",
+        "otazka": "Jak se jmenuje řidič školního autobusu?"
+      },
+      "P": {
+        "odpoved": "Patty Bouvierová",
+        "otazka": "Jak se jmenuje jedna ze sester Marge, dvojče Selmy?"
+      },
+      "Q": {
+        "odpoved": "Quimby",
+        "otazka": "Jaké příjmení má starosta Joe?"
+      },
+      "R": {
+        "odpoved": "Ralph Wiggum",
+        "otazka": "Jak se jmenuje syn náčelníka policie Wigguma?"
+      },
+      "S": {
+        "odpoved": "Springfield",
+        "otazka": "Jak se jmenuje město, kde žijí Simpsonovi?"
+      },
+      "T": {
+        "odpoved": "Todd Flanders",
+        "otazka": "Jak se jmenuje mladší syn Neda Flanderse?"
+      },
+      "U": {
+        "odpoved": "Uter Zörker",
+        "otazka": "Jak se jmenuje německý výměnný žák ze springfieldské základní školy?"
+      },
+      "V": {
+        "odpoved": "Vlastimil Zavřel",
+        "otazka": "Kdo v českém dabingu mluví Homera?"
+      },
+      "W": {
+        "odpoved": "Waylon Smithers",
+        "otazka": "Jak se jmenuje asistent pana Burnse?"
+      },
+      "Y": {
+        "odpoved": "Yale",
+        "otazka": "Na jaké univerzitě studoval pan Burns?"
+      },
+      "Z": {
+        "odpoved": "Ziff",
+        "otazka": "Jaké příjmení má bývalý spolužák Marge Artie?"
+      },
+      "Ž": {
+        "odpoved": "Žlutá",
+        "otazka": "Jakou barvu má kůže Simpsonových?"
+      }
+    },
+    "tema": "Simpsonovi"
+  },
+  {
+    "nazev": "Simpsonovi 2",
+    "otazky": {
+      "A": {
+        "odpoved": "Apu",
+        "otazka": "Kdo prodává v obchodě Kwik-E-Mart?"
+      },
+      "B": {
+        "odpoved": "Barney Gumble",
+        "otazka": "Jak se jmenuje Homerův kamarád z hospody u Vočka?"
+      },
+      "C": {
+        "odpoved": "Clancy Wiggum",
+        "otazka": "Jak se jmenuje náčelník springfieldské policie?"
+      },
+      "D": {
+        "odpoved": "Donuty",
+        "otazka": "Jaké sladké pečivo s polevou má Homer nejraději?"
+      },
+      "E": {
+        "odpoved": "Evergreen Terrace",
+        "otazka": "Jak se jmenuje ulice, kde bydlí Simpsonovi?"
+      },
+      "F": {
+        "odpoved": "Frank Grimes",
+        "otazka": "Jak se jmenoval Homerův kolega, který ho nemohl vystát?"
+      },
+      "G": {
+        "odpoved": "Gil Gunderson",
+        "otazka": "Jak se jmenuje věčně nešťastný prodejce Gil příjmením?"
+      },
+      "H": {
+        "odpoved": "Hans Moleman",
+        "otazka": "Jak se jmenuje drobný starý muž s velkými brýlemi, kterému se pořád něco stane?"
+      },
+      "CH": {
+        "odpoved": "Chili",
+        "otazka": "Jaké pálivé jídlo Homer snědl a měl po něm vidiny?"
+      },
+      "I": {
+        "odpoved": "Itálie",
+        "otazka": "Do jaké země jela rodina v díle, kde potkala Leváčka Boba jako starostu?"
+      },
+      "J": {
+        "odpoved": "Jimbo Jones",
+        "otazka": "Jak se jmenuje školní rváč s čepicí a příjmením Jones?"
+      },
+      "K": {
+        "odpoved": "Kwik-E-Mart",
+        "otazka": "Jak se jmenuje obchod, kde prodává Apu?"
+      },
+      "L": {
+        "odpoved": "Lenny Leonard",
+        "otazka": "Jak se jmenuje Homerův kolega z elektrárny s příjmením Leonard?"
+      },
+      "M": {
+        "odpoved": "Maggie Simpsonová",
+        "otazka": "Jak se jmenuje nejmladší dítě Simpsonových s dudlíkem?"
+      },
+      "N": {
+        "odpoved": "Nelson Muntz",
+        "otazka": "Jak se jmenuje školní rváč, který se směje Ha ha?"
+      },
+      "O": {
+        "odpoved": "Osm",
+        "otazka": "Kolik let je Lise Simpsonové?"
+      },
+      "P": {
+        "odpoved": "Poochie",
+        "otazka": "Jak se jmenoval kreslený pes přidaný do seriálu Itchy a Scratchy?"
+      },
+      "R": {
+        "odpoved": "Rod Flanders",
+        "otazka": "Jak se jmenuje starší syn Neda Flanderse?"
+      },
+      "S": {
+        "odpoved": "Skinner",
+        "otazka": "Jaké příjmení má ředitel školy Seymour?"
+      },
+      "T": {
+        "odpoved": "Terri",
+        "otazka": "Jak se jmenuje sestra Sherri z dvojčat ve škole?"
+      },
+      "U": {
+        "odpoved": "Učitelka",
+        "otazka": "Čím byla Edna Krabappelová ve škole?"
+      },
+      "V": {
+        "odpoved": "Vočko",
+        "otazka": "Jak se česky jmenuje hospodský Moe?"
+      },
+      "W": {
+        "odpoved": "Wiggum",
+        "otazka": "Jaké příjmení má náčelník policie Clancy?"
+      },
+      "Y": {
+        "odpoved": "Yeardley Smith",
+        "otazka": "Kdo v anglickém originále mluví Lisu?"
+      },
+      "Z": {
+        "odpoved": "Zörker",
+        "otazka": "Jaké příjmení má německý výměnný žák Uter?"
+      },
+      "Ž": {
+        "odpoved": "Žena",
+        "otazka": "Čím je Marge pro Homera?"
+      }
+    },
+    "tema": "Simpsonovi"
+  },
+  {
+    "nazev": "Simpsonovi 3",
+    "otazky": {
+      "A": {
+        "odpoved": "Agnes Skinnerová",
+        "otazka": "Jak se jmenuje matka ředitele Skinnera?"
+      },
+      "B": {
+        "odpoved": "Burns",
+        "otazka": "Jaké příjmení má majitel jaderné elektrárny Charles Montgomery?"
+      },
+      "C": {
+        "odpoved": "Cecil Terwilliger",
+        "otazka": "Jak se jmenuje bratr Leváčka Boba?"
+      },
+      "D": {
+        "odpoved": "Dejdar",
+        "otazka": "Jaké příjmení má český dabér Barta Martin?"
+      },
+      "E": {
+        "odpoved": "El Barto",
+        "otazka": "Jakou přezdívkou podepisuje Bart své graffiti?"
+      },
+      "F": {
+        "odpoved": "Frink",
+        "otazka": "Jaké příjmení má profesor vynálezce John?"
+      },
+      "G": {
+        "odpoved": "Gary Chalmers",
+        "otazka": "Jak se jmenuje školní inspektor s příjmením Chalmers?"
+      },
+      "H": {
+        "odpoved": "Herb Powell",
+        "otazka": "Jak se jmenuje Homerův nevlastní bratr?"
+      },
+      "CH": {
+        "odpoved": "Chief Wiggum",
+        "otazka": "Jak se anglicky říká náčelníkovi Wiggumovi?"
+      },
+      "I": {
+        "odpoved": "Irsko",
+        "otazka": "Do jaké země jel děda Simpson s rodinou v díle o jeho staré hospodě?"
+      },
+      "J": {
+        "odpoved": "Janey Powell",
+        "otazka": "Jak se jmenuje kamarádka Lisy s příjmením Powell?"
+      },
+      "K": {
+        "odpoved": "Kent Brockman",
+        "otazka": "Jak se jmenuje hlasatel springfieldských zpráv?"
+      },
+      "L": {
+        "odpoved": "Lionel Hutz",
+        "otazka": "Jak se jmenuje pochybný právník Lionel příjmením?"
+      },
+      "M": {
+        "odpoved": "Milhouse Van Houten",
+        "otazka": "Jak se jmenuje nejlepší kamarád Barta?"
+      },
+      "N": {
+        "odpoved": "Nick",
+        "otazka": "Jaké křestní jméno má pochybný doktor Riviera?"
+      },
+      "O": {
+        "odpoved": "Ollie Williams",
+        "otazka": "Jak se jmenuje reportér počasí z Kentových zpráv?"
+      },
+      "P": {
+        "odpoved": "Princess",
+        "otazka": "Jak se jmenoval poni, kterého Homer koupil Lise?"
+      },
+      "R": {
+        "odpoved": "Rainier Wolfcastle",
+        "otazka": "Jak se jmenuje akční herec, který hraje ve filmech o McBainovi?"
+      },
+      "S": {
+        "odpoved": "Selma Bouvierová",
+        "otazka": "Jak se jmenuje sestra Marge, která pracuje na dopravním úřadě?"
+      },
+      "T": {
+        "odpoved": "Troy McClure",
+        "otazka": "Jak se jmenuje herec z naučných filmů Troy příjmením?"
+      },
+      "U": {
+        "odpoved": "Uhlíková tyč",
+        "otazka": "Jaký neživý předmět se stal hrdinou místo Homera po vesmírné misi?"
+      },
+      "V": {
+        "odpoved": "Van Houten",
+        "otazka": "Jaké příjmení má Milhouse?"
+      },
+      "W": {
+        "odpoved": "Wendell Borton",
+        "otazka": "Jak se jmenuje spolužák Barta, kterému bývá špatně v autobuse?"
+      },
+      "Z": {
+        "odpoved": "Zelené šaty",
+        "otazka": "Jaké oblečení obvykle nosí Marge?"
+      },
+      "Ž": {
+        "odpoved": "Život v pekle",
+        "otazka": "Jak se česky jmenuje komiks Matta Groeninga, který předcházel Simpsonovým?"
+      }
+    },
+    "tema": "Simpsonovi"
+  },
+  {
+    "nazev": "Simpsonovi 4",
+    "otazky": {
+      "A": {
+        "odpoved": "Artie Ziff",
+        "otazka": "Jak se jmenuje bývalý spolužák, který se kdysi ucházel o Marge?"
+      },
+      "B": {
+        "odpoved": "Bob",
+        "otazka": "Jak se křestním jménem jmenuje Leváček, zločinec s velkými vlasy?"
+      },
+      "C": {
+        "odpoved": "Cletus Spuckler",
+        "otazka": "Jak se jmenuje venkovan Cletus příjmením?"
+      },
+      "D": {
+        "odpoved": "Doktor Hibbert",
+        "otazka": "Kdo je rodinným lékařem Simpsonových?"
+      },
+      "E": {
+        "odpoved": "Eddie",
+        "otazka": "Jak se jmenuje policista, který jezdí s náčelníkem Wiggumem a Louem?"
+      },
+      "F": {
+        "odpoved": "Fox",
+        "otazka": "Jaká americká televize vysílá Simpsonovy v USA?"
+      },
+      "G": {
+        "odpoved": "Gumble",
+        "otazka": "Jaké příjmení má Barney z hospody?"
+      },
+      "H": {
+        "odpoved": "Helen Lovejoyová",
+        "otazka": "Jak se jmenuje žena reverenda Lovejoye?"
+      },
+      "CH": {
+        "odpoved": "Charles Montgomery Burns",
+        "otazka": "Jak se celým jménem jmenuje pan Burns?"
+      },
+      "I": {
+        "odpoved": "Isabel Gutierrezová",
+        "otazka": "Jak se jmenuje nová žákyně, se kterou se Lisa spřátelila?"
+      },
+      "J": {
+        "odpoved": "Jasper Beardley",
+        "otazka": "Jak se jmenuje starý muž z domova důchodců s dlouhým vousem?"
+      },
+      "K": {
+        "odpoved": "Kearney",
+        "otazka": "Jak se jmenuje školní rváč z party Jimba, který má oholenou hlavu?"
+      },
+      "L": {
+        "odpoved": "Luann Van Houtenová",
+        "otazka": "Jak se jmenuje matka Milhouse?"
+      },
+      "M": {
+        "odpoved": "Moe Szyslak",
+        "otazka": "Jak se jmenuje hospodský, kterému se česky říká Vočko?"
+      },
+      "N": {
+        "odpoved": "Nahasapeemapetilon",
+        "otazka": "Jaké dlouhé příjmení má Apu?"
+      },
+      "O": {
+        "odpoved": "Ogdenville",
+        "otazka": "Jak se jmenuje město nedaleko Springfieldu, známé norskými přistěhovalci?"
+      },
+      "P": {
+        "odpoved": "Profesor Frink",
+        "otazka": "Kdo je springfieldský vynálezce s velkými brýlemi a příjmením Frink?"
+      },
+      "R": {
+        "odpoved": "Ruth Powersová",
+        "otazka": "Jak se jmenuje sousedka Simpsonových Ruth příjmením?"
+      },
+      "S": {
+        "odpoved": "Saxofon",
+        "otazka": "Na jaký hudební nástroj hraje Lisa?"
+      },
+      "T": {
+        "odpoved": "Tlustý Tony",
+        "otazka": "Jak se jmenuje springfieldský mafián Tony s přezdívkou podle postavy?"
+      },
+      "U": {
+        "odpoved": "Ulice",
+        "otazka": "Čím je Evergreen Terrace, kde stojí dům Simpsonových?"
+      },
+      "V": {
+        "odpoved": "Vánoce",
+        "otazka": "K jakým svátkům se vázala první vysílaná epizoda Simpsonových?"
+      },
+      "W": {
+        "odpoved": "Wolfcastle",
+        "otazka": "Jaké příjmení má akční herec Rainier?"
+      },
+      "Z": {
+        "odpoved": "Základní škola",
+        "otazka": "Jakou školu navštěvují Bart a Lisa ve Springfieldu?"
+      }
+    },
+    "tema": "Simpsonovi"
+  },
+  {
+    "nazev": "Simpsonovi 5",
+    "otazky": {
+      "A": {
+        "odpoved": "Allison Taylorová",
+        "otazka": "Jak se jmenuje chytrá spolužačka Lisy Allison příjmením?"
+      },
+      "B": {
+        "odpoved": "Bouvierová",
+        "otazka": "Jaké bylo příjmení Marge za svobodna?"
+      },
+      "C": {
+        "odpoved": "Capital City",
+        "otazka": "Jak se jmenuje hlavní město státu, ve kterém leží Springfield?"
+      },
+      "D": {
+        "odpoved": "Dolph",
+        "otazka": "Jak se jmenuje rváč z party Jimba s vlasy přes oko?"
+      },
+      "E": {
+        "odpoved": "Elizabeth Hooverová",
+        "otazka": "Jak se jmenuje učitelka Lisy?"
+      },
+      "F": {
+        "odpoved": "Fat Tony",
+        "otazka": "Jak se anglicky jmenuje mafián Tlustý Tony?"
+      },
+      "G": {
+        "odpoved": "Gerald",
+        "otazka": "Jak se jmenuje miminko s jedním obočím, rival Maggie?"
+      },
+      "H": {
+        "odpoved": "Helena Štáchová",
+        "otazka": "Kdo v českém dabingu mluvil Lisu?"
+      },
+      "CH": {
+        "odpoved": "Chester Lampwick",
+        "otazka": "Jak se jmenuje tvůrce Itchyho, kterému Roger Meyers nápad ukradl?"
+      },
+      "I": {
+        "odpoved": "Inteligentní",
+        "otazka": "Jaká je Lisa ve škole, když má samé dobré známky a ráda čte?"
+      },
+      "J": {
+        "odpoved": "Joe Quimby",
+        "otazka": "Jak se jmenuje starosta Springfieldu?"
+      },
+      "K": {
+        "odpoved": "Kang",
+        "otazka": "Jak se jmenuje jeden z mimozemšťanů s chapadly, druhý je Kodos?"
+      },
+      "L": {
+        "odpoved": "Lábus",
+        "otazka": "Jaké příjmení má český dabér Marge Jiří?"
+      },
+      "M": {
+        "odpoved": "Martin Prince",
+        "otazka": "Jak se jmenuje chytrý spolužák Barta Martin příjmením?"
+      },
+      "N": {
+        "odpoved": "Nancy Cartwrightová",
+        "otazka": "Kdo v anglickém originále mluví Barta?"
+      },
+      "O": {
+        "odpoved": "Otec",
+        "otazka": "Čím je Homer pro Barta, Lisu a Maggie?"
+      },
+      "P": {
+        "odpoved": "Pivo",
+        "otazka": "Jaký nápoj značky Duff pije Homer v hospodě?"
+      },
+      "R": {
+        "odpoved": "Roger Meyers",
+        "otazka": "Jak se jmenuje ředitel studia, které vyrábí Itchyho a Scratchyho?"
+      },
+      "S": {
+        "odpoved": "Snowball",
+        "otazka": "Jak se jmenuje kočka Simpsonových?"
+      },
+      "T": {
+        "odpoved": "Timothy Lovejoy",
+        "otazka": "Jak se křestním jménem jmenuje reverend Lovejoy?"
+      },
+      "U": {
+        "odpoved": "UFO",
+        "otazka": "V čem létají mimozemšťané Kang a Kodos?"
+      },
+      "V": {
+        "odpoved": "Veterán",
+        "otazka": "Čím je děda Abraham z druhé světové války?"
+      },
+      "W": {
+        "odpoved": "Willie",
+        "otazka": "Jaké křestní jméno má školník ze základní školy?"
+      },
+      "Z": {
+        "odpoved": "Zavřel",
+        "otazka": "Jaké příjmení má český dabér Homera Vlastimil?"
+      }
+    },
+    "tema": "Simpsonovi"
+  },
+  {
+    "tema": "Teorie velkého třesku",
+    "nazev": "Teorie velkého třesku 1",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje neurobioložka, která se stane Sheldonovou manželkou?",
+        "odpoved": "Amy Farrah Fowler"
+      },
+      "B": {
+        "otazka": "Jaké slovo Sheldon zvolá, když někoho nachytá?",
+        "odpoved": "Bazinga"
+      },
+      "C": {
+        "otazka": "Na kterém institutu v Pasadeně pracují Sheldon a Leonard?",
+        "odpoved": "Caltech"
+      },
+      "D": {
+        "otazka": "Jaký fyzikální jev představoval Sheldonův pruhovaný halloweenský kostým?",
+        "odpoved": "Dopplerův efekt"
+      },
+      "E": {
+        "otazka": "Který podnikatel se v seriálu objevil při dobročinném výdeji jídla s Howardem?",
+        "odpoved": "Elon Musk"
+      },
+      "F": {
+        "otazka": "Který rychlý superhrdina je na Sheldonově tričku s bleskem?",
+        "odpoved": "Flash"
+      },
+      "G": {
+        "otazka": "Jak se jmenuje Sheldonův starší bratr?",
+        "odpoved": "Georgie Cooper"
+      },
+      "H": {
+        "otazka": "Jak se jmenuje inženýr, který letěl na vesmírnou stanici?",
+        "odpoved": "Howard Wolowitz"
+      },
+      "CH": {
+        "otazka": "Jak se jmenuje jeden z tvůrců seriálu?",
+        "odpoved": "Chuck Lorre"
+      },
+      "I": {
+        "otazka": "Z které země pochází Raj?",
+        "odpoved": "Indie"
+      },
+      "J": {
+        "otazka": "Který herec hraje Sheldona?",
+        "odpoved": "Jim Parsons"
+      },
+      "K": {
+        "otazka": "Která herečka hraje Penny?",
+        "odpoved": "Kaley Cuoco"
+      },
+      "L": {
+        "otazka": "Jak se jmenuje Sheldonův spolubydlící a experimentální fyzik?",
+        "odpoved": "Leonard Hofstadter"
+      },
+      "M": {
+        "otazka": "Která herečka hraje Bernadette?",
+        "odpoved": "Melissa Rauch"
+      },
+      "N": {
+        "otazka": "Z kterého amerického státu pochází Penny?",
+        "odpoved": "Nebraska"
+      },
+      "O": {
+        "otazka": "Jaký obchod vede Stuart?",
+        "odpoved": "Obchod s komiksy"
+      },
+      "P": {
+        "otazka": "Jak se jmenuje servírka a začínající herečka, která bydlí naproti klukům?",
+        "odpoved": "Penny"
+      },
+      "R": {
+        "otazka": "Jak se celým jménem jmenuje astrofyzik Raj?",
+        "odpoved": "Rajesh Koothrappali"
+      },
+      "S": {
+        "otazka": "Jak se jmenuje teoretický fyzik, který miluje své místo na pohovce?",
+        "odpoved": "Sheldon Cooper"
+      },
+      "T": {
+        "otazka": "Které teorii se Sheldon věnuje jako teoretický fyzik?",
+        "odpoved": "Teorie strun"
+      },
+      "U": {
+        "otazka": "Jaký podepsaný dárek od Penny Sheldona dojal až k objetí?",
+        "odpoved": "Ubrousek od Leonarda Nimoye"
+      },
+      "V": {
+        "otazka": "Jaké dopravní prostředky Sheldon nadšeně obdivuje a sbírá jejich modely?",
+        "odpoved": "Vlaky"
+      },
+      "W": {
+        "otazka": "Který herec ze Star Treku byl dlouho Sheldonovým nepřítelem?",
+        "odpoved": "Wil Wheaton"
+      },
+      "X": {
+        "otazka": "Který tým mutantích superhrdinů z komiksů kluci sledují?",
+        "odpoved": "X-Men"
+      },
+      "Y": {
+        "otazka": "Jak se anglicky jmenuje seriál o Sheldonově dětství?",
+        "odpoved": "Young Sheldon"
+      },
+      "Z": {
+        "otazka": "Jak se jmenuje Pennyin přítel, který se Sheldonovi líbil jako kamarád?",
+        "odpoved": "Zack Johnson"
+      },
+      "Ž": {
+        "otazka": "Který kov přitahuje magnet?",
+        "odpoved": "Železo"
+      }
+    }
+  },
+  {
+    "tema": "Teorie velkého třesku",
+    "nazev": "Teorie velkého třesku 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje Sheldonova asistentka, které se líbil Leonard?",
+        "odpoved": "Alex Jensen"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje mikrobioložka a Howardova manželka?",
+        "odpoved": "Bernadette Rostenkowski"
+      },
+      "C": {
+        "otazka": "Která herečka propůjčila hlas Howardově matce?",
+        "odpoved": "Carol Ann Susi"
+      },
+      "D": {
+        "otazka": "Jak se celým jménem jmenuje Howardova matka?",
+        "odpoved": "Debbie Wolowitz"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje fyzička, která navštívila Caltech a okouzlila kluky?",
+        "odpoved": "Elizabeth Plimpton"
+      },
+      "F": {
+        "otazka": "Jaké je Amyino příjmení?",
+        "odpoved": "Fowler"
+      },
+      "G": {
+        "otazka": "Jaké je příjmení herce Johnnyho, představitele Leonarda?",
+        "odpoved": "Galecki"
+      },
+      "H": {
+        "otazka": "Jak se jmenuje dcera Howarda a Bernadette?",
+        "odpoved": "Halley Wolowitz"
+      },
+      "CH": {
+        "otazka": "Který vědní obor zkoumá látky a jejich reakce?",
+        "odpoved": "Chemie"
+      },
+      "I": {
+        "otazka": "Který herec hraje mladého Sheldona v seriálu o jeho dětství?",
+        "odpoved": "Iain Armitage"
+      },
+      "J": {
+        "otazka": "Který herec hraje Barryho Kripkeho?",
+        "odpoved": "John Ross Bowie"
+      },
+      "K": {
+        "otazka": "Jaké je příjmení Barryho, Sheldonova kolegy s vadou řeči?",
+        "odpoved": "Kripke"
+      },
+      "L": {
+        "otazka": "Která fyzička z Caltechu chodila s Leonardem?",
+        "odpoved": "Leslie Winkle"
+      },
+      "M": {
+        "otazka": "Která herečka hraje Amy?",
+        "odpoved": "Mayim Bialik"
+      },
+      "N": {
+        "otazka": "Jaké ocenění získají Sheldon a Amy za fyziku na konci seriálu?",
+        "odpoved": "Nobelova cena"
+      },
+      "O": {
+        "otazka": "Z kterého města v Nebrasce pochází Penny?",
+        "odpoved": "Omaha"
+      },
+      "P": {
+        "otazka": "Jak se jmenuje Rajova sestra, která chodila s Leonardem?",
+        "odpoved": "Priya Koothrappali"
+      },
+      "R": {
+        "otazka": "Jaké bylo Bernadettino příjmení za svobodna?",
+        "odpoved": "Rostenkowski"
+      },
+      "S": {
+        "otazka": "Jak se jmenuje majitel obchodu s komiksy?",
+        "odpoved": "Stuart Bloom"
+      },
+      "T": {
+        "otazka": "Z kterého amerického státu pochází Sheldon?",
+        "odpoved": "Texas"
+      },
+      "U": {
+        "otazka": "Na které britské univerzitě získal Raj doktorát?",
+        "odpoved": "Univerzita v Cambridge"
+      },
+      "V": {
+        "otazka": "Kam Howard letěl jako astronaut?",
+        "odpoved": "Vesmírná stanice"
+      },
+      "W": {
+        "otazka": "Za kterou superhrdinku se Penny převlékla do týmu Ligy spravedlnosti?",
+        "odpoved": "Wonder Woman"
+      },
+      "X": {
+        "otazka": "Kterou herní konzoli kluci používají při hraní hry Halo?",
+        "odpoved": "Xbox"
+      },
+      "Y": {
+        "otazka": "Který malý zelený mistr Jedi ze Star Wars je klukům blízký?",
+        "odpoved": "Yoda"
+      },
+      "Z": {
+        "otazka": "Jak se česky řekne Green Lantern, superhrdina se zeleným prstenem?",
+        "odpoved": "Zelená lucerna"
+      },
+      "Ž": {
+        "otazka": "Co svítí po zapnutí elektrického obvodu v lampě?",
+        "odpoved": "Žárovka"
+      }
+    }
+  },
+  {
+    "tema": "Teorie velkého třesku",
+    "nazev": "Teorie velkého třesku 3",
+    "otazky": {
+      "A": {
+        "otazka": "Který slavný fyzik s teorií relativity je vzorem kluků?",
+        "odpoved": "Albert Einstein"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje Sheldonův kolega a rival z Caltechu?",
+        "odpoved": "Barry Kripke"
+      },
+      "C": {
+        "otazka": "Která herečka hraje Leonardovu matku Beverly?",
+        "odpoved": "Christine Baranski"
+      },
+      "D": {
+        "otazka": "Kterou fantasy hru na hrdiny kluci hrají s kostkami?",
+        "odpoved": "Dungeons and Dragons"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje vedoucí fyzikálního oddělení na Caltechu v prvních řadách?",
+        "odpoved": "Eric Gablehauser"
+      },
+      "F": {
+        "otazka": "Jaké je příjmení fyzika Richarda, který hrál na bonga?",
+        "odpoved": "Feynman"
+      },
+      "G": {
+        "otazka": "Jak se jmenoval Sheldonův otec?",
+        "odpoved": "George Cooper"
+      },
+      "H": {
+        "otazka": "Která částice, jejíž objev kluky nadchl, souvisí s hmotností ostatních částic?",
+        "odpoved": "Higgsův boson"
+      },
+      "CH": {
+        "otazka": "Který herec se krátce objevil v restauraci, kde Penny pracovala?",
+        "odpoved": "Charlie Sheen"
+      },
+      "I": {
+        "otazka": "Kterému oboru se věnuje Howard, který nemá doktorát jako ostatní?",
+        "odpoved": "Inženýrství"
+      },
+      "J": {
+        "otazka": "Který herec s hlubokým hlasem se v seriálu spřátelil se Sheldonem?",
+        "odpoved": "James Earl Jones"
+      },
+      "K": {
+        "otazka": "Který herec hraje Raje?",
+        "odpoved": "Kunal Nayyar"
+      },
+      "L": {
+        "otazka": "Která herečka hraje Sheldonovu matku Mary?",
+        "odpoved": "Laurie Metcalf"
+      },
+      "M": {
+        "otazka": "Jak se jmenuje Sheldonova zbožná matka z Texasu?",
+        "odpoved": "Mary Cooper"
+      },
+      "N": {
+        "otazka": "Který astrofyzik a popularizátor vědy se v seriálu objevil?",
+        "odpoved": "Neil deGrasse Tyson"
+      },
+      "O": {
+        "otazka": "Po jaké dráze kolem Země obíhá vesmírná stanice, kde byl Howard?",
+        "odpoved": "Orbita"
+      },
+      "P": {
+        "otazka": "V kterém kalifornském městě kluci bydlí a pracují?",
+        "odpoved": "Pasadena"
+      },
+      "R": {
+        "otazka": "Jak se jmenuje studentka, která obdivovala Sheldona a později ho políbila?",
+        "odpoved": "Ramona Nowitzki"
+      },
+      "S": {
+        "otazka": "Který herec hraje Howarda?",
+        "odpoved": "Simon Helberg"
+      },
+      "T": {
+        "otazka": "Jak se jmenuje modrá budka a stroj času Doktora Who?",
+        "odpoved": "TARDIS"
+      },
+      "U": {
+        "otazka": "Který radioaktivní prvek má chemickou značku U?",
+        "odpoved": "Uran"
+      },
+      "V": {
+        "otazka": "Jak se označuje Spock, napůl člověk z planety Vulkán?",
+        "odpoved": "Vulkánec"
+      },
+      "W": {
+        "otazka": "Které studio seriál vyrábělo?",
+        "odpoved": "Warner Bros"
+      },
+      "X": {
+        "otazka": "Jak se anglicky řekne rentgenové záření?",
+        "odpoved": "X-ray"
+      },
+      "Z": {
+        "otazka": "V jaké soutěži Howardův robot bojoval proti robotu Barryho Kripkeho?",
+        "odpoved": "Zápas robotů"
+      },
+      "Ž": {
+        "otazka": "Kým je Bernadette pro Howarda po svatbě?",
+        "odpoved": "Žena Howarda"
+      }
+    }
+  },
+  {
+    "tema": "Teorie velkého třesku",
+    "nazev": "Teorie velkého třesku 4",
+    "otazky": {
+      "A": {
+        "otazka": "Kterému oboru se věnuje Raj při zkoumání vesmíru?",
+        "odpoved": "Astrofyzika"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje Leonardova matka, psychiatrička?",
+        "odpoved": "Beverly Hofstadter"
+      },
+      "C": {
+        "otazka": "Jaké je Sheldonovo příjmení?",
+        "odpoved": "Cooper"
+      },
+      "D": {
+        "otazka": "Jak se jmenuje muž, se kterým Amy chodila po rozchodu se Sheldonem?",
+        "odpoved": "Dave Gibbs"
+      },
+      "E": {
+        "otazka": "Která veličina popisuje neuspořádanost soustavy ve fyzice?",
+        "odpoved": "Entropie"
+      },
+      "F": {
+        "otazka": "Který vědní obor spojuje Sheldona, Leonarda, Raje a Leslie?",
+        "odpoved": "Fyzika"
+      },
+      "G": {
+        "otazka": "Jaká síla přitahuje tělesa k sobě a drží Měsíc u Země?",
+        "odpoved": "Gravitace"
+      },
+      "H": {
+        "otazka": "Jaké je příjmení fyzika Stephena, Sheldonova velkého vzoru?",
+        "odpoved": "Hawking"
+      },
+      "CH": {
+        "otazka": "Který herec z filmu Návrat do budoucnosti hostoval v seriálu?",
+        "odpoved": "Christopher Lloyd"
+      },
+      "I": {
+        "otazka": "Který fyzik popsal gravitační zákon a pohybové zákony?",
+        "odpoved": "Isaac Newton"
+      },
+      "J": {
+        "otazka": "Která herečka hraje Sheldonovu babičku Meemaw?",
+        "odpoved": "June Squibb"
+      },
+      "K": {
+        "otazka": "Který herec hraje Stuarta?",
+        "odpoved": "Kevin Sussman"
+      },
+      "L": {
+        "otazka": "Která herečka hraje Emily, Rajovu přítelkyni?",
+        "odpoved": "Laura Spencer"
+      },
+      "M": {
+        "otazka": "Jak Sheldon říká své babičce Connie?",
+        "odpoved": "Meemaw"
+      },
+      "N": {
+        "otazka": "Kterého herce ze seriálu Firefly Raj s Leonardem potkali v restauraci?",
+        "odpoved": "Nathan Fillion"
+      },
+      "O": {
+        "otazka": "Která část fyziky zkoumá světlo a souvisí s Leonardovými lasery?",
+        "odpoved": "Optika"
+      },
+      "P": {
+        "otazka": "Jakou televizní postavu hrál Arthur Jeffries, Sheldonův dětský hrdina?",
+        "odpoved": "Profesor Proton"
+      },
+      "R": {
+        "otazka": "Který Howardův vynález se mu zasekl a musel s ním do nemocnice?",
+        "odpoved": "Robotická ruka"
+      },
+      "S": {
+        "otazka": "Která herečka hraje Leslie Winkle?",
+        "odpoved": "Sara Gilbert"
+      },
+      "T": {
+        "otazka": "Který severský bůh s kladivem je hrdinou komiksů, které kluci čtou?",
+        "odpoved": "Thor"
+      },
+      "U": {
+        "otazka": "Které vyšetření zvukem podstupuje těhotná Bernadette?",
+        "odpoved": "Ultrazvuk"
+      },
+      "V": {
+        "otazka": "Jak se česky řekne Big Bang, událost na začátku vesmíru z názvu seriálu?",
+        "odpoved": "Velký třesk"
+      },
+      "W": {
+        "otazka": "Který herec hrál kapitána Kirka a objevil se i v seriálu?",
+        "odpoved": "William Shatner"
+      },
+      "Z": {
+        "otazka": "Jaká cesta na severní pól málem zničila přátelství kluků kvůli Sheldonovi?",
+        "odpoved": "Zimní expedice"
+      },
+      "Ž": {
+        "otazka": "Co Leonarda bolí po mléce kvůli nesnášenlivosti laktózy?",
+        "odpoved": "Žaludek"
+      }
+    }
+  },
+  {
+    "tema": "Teorie velkého třesku",
+    "nazev": "Teorie velkého třesku 5",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje žena z Indie, se kterou se Raj málem oženil?",
+        "odpoved": "Anu"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje jeden z tvůrců seriálu vedle Chucka Lorreho?",
+        "odpoved": "Bill Prady"
+      },
+      "C": {
+        "otazka": "Jak se celým jménem jmenuje Sheldonova babička?",
+        "odpoved": "Connie Tucker"
+      },
+      "D": {
+        "otazka": "Jak se jmenuje Stuartova přítelkyně z obchodu s komiksy?",
+        "odpoved": "Denise"
+      },
+      "E": {
+        "otazka": "Která záporně nabitá částice obíhá kolem jádra atomu?",
+        "odpoved": "Elektron"
+      },
+      "F": {
+        "otazka": "Která mimozemská rasa ze Star Treku miluje zisk a má velké uši?",
+        "odpoved": "Ferengi"
+      },
+      "G": {
+        "otazka": "Která postava z Pána prstenů touží po prstenu, jaký kluci našli?",
+        "odpoved": "Gollum"
+      },
+      "H": {
+        "otazka": "Který fantasy seriál s draky kluci sledují?",
+        "odpoved": "Hra o trůny"
+      },
+      "CH": {
+        "otazka": "Při které nemoci Sheldon vyžaduje písničku o měkkém koťátku?",
+        "odpoved": "Chřipka"
+      },
+      "I": {
+        "otazka": "Jak se nazývá atom s elektrickým nábojem?",
+        "odpoved": "Ion"
+      },
+      "J": {
+        "otazka": "Který herec hraje Alfreda, Leonardova otce?",
+        "odpoved": "Judd Hirsch"
+      },
+      "K": {
+        "otazka": "Která herečka hraje Lucy, Rajovu plachou přítelkyni?",
+        "odpoved": "Kate Micucci"
+      },
+      "L": {
+        "otazka": "Jak se jmenuje plachá dívka, která chodila s Rajem a bála se lidí?",
+        "odpoved": "Lucy"
+      },
+      "M": {
+        "otazka": "Jak se jmenuje Sheldonova sestra, jeho dvojče?",
+        "odpoved": "Missy Cooper"
+      },
+      "N": {
+        "otazka": "Který spisovatel fantasy se objevil v obchodě s komiksy?",
+        "odpoved": "Neil Gaiman"
+      },
+      "O": {
+        "otazka": "Která zvířata Amy zkoumala při výzkumu závislosti?",
+        "odpoved": "Opice"
+      },
+      "P": {
+        "otazka": "Kterou týmovou hru s barevnými kuličkami kluci hrají proti geologům?",
+        "odpoved": "Paintball"
+      },
+      "R": {
+        "otazka": "Kterou raketou Howard letěl na vesmírnou stanici?",
+        "odpoved": "Raketa Sojuz"
+      },
+      "S": {
+        "otazka": "Který myšlenkový pokus s kočkou v krabici Sheldon vysvětluje Penny?",
+        "odpoved": "Schrödingerova kočka"
+      },
+      "T": {
+        "otazka": "Kolikrát Sheldon klepe na dveře a říká jméno, než vstoupí?",
+        "odpoved": "Tři klepání"
+      },
+      "U": {
+        "otazka": "Jak se nazývá obor, kde počítače napodobují lidské myšlení?",
+        "odpoved": "Umělá inteligence"
+      },
+      "V": {
+        "otazka": "Které svátky Sheldon dlouho neměl rád, ale Penny mu dala podepsaný ubrousek?",
+        "odpoved": "Vánoce"
+      },
+      "W": {
+        "otazka": "Jak se jmenuje Pennyin otec?",
+        "odpoved": "Wyatt"
+      },
+      "Z": {
+        "otazka": "Jakou medaili dostávají laureáti Nobelovy ceny?",
+        "odpoved": "Zlatá medaile"
+      },
+      "Ž": {
+        "otazka": "Kým je Amy pro Sheldona po svatbě?",
+        "odpoved": "Žena Sheldona"
+      }
+    }
+  },
+  {
+    "tema": "Přátelé",
+    "nazev": "Přátelé 1",
+    "otazky": {
+      "A": {
+        "otazka": "Jaké je příjmení herečky Jennifer, která hrála Rachel?",
+        "odpoved": "Aniston"
+      },
+      "B": {
+        "otazka": "Jaké je příjmení Chandlera?",
+        "odpoved": "Bing"
+      },
+      "C": {
+        "otazka": "Jak se jmenuje kavárna, kde se přátelé scházejí?",
+        "odpoved": "Central Perk"
+      },
+      "CH": {
+        "otazka": "Jaké je křestní jméno postavy s příjmením Bing?",
+        "odpoved": "Chandler"
+      },
+      "D": {
+        "otazka": "Jaké je křestní jméno herce Schwimmera, který hrál Rosse?",
+        "odpoved": "David"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje dcera Rosse a Rachel?",
+        "odpoved": "Emma"
+      },
+      "F": {
+        "otazka": "Jak se jmenuje bratr Phoebe, kterému porodila trojčata?",
+        "odpoved": "Frank"
+      },
+      "G": {
+        "otazka": "Jaké je příjmení Moniky a Rosse?",
+        "odpoved": "Geller"
+      },
+      "H": {
+        "otazka": "Jak se jmenuje Joeyho plyšový tučňák?",
+        "odpoved": "Hugsy"
+      },
+      "I": {
+        "otazka": "Z které země pocházejí předci Joeyho?",
+        "odpoved": "Itálie"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje herec z party přátel s příjmením Tribbiani?",
+        "odpoved": "Joey"
+      },
+      "K": {
+        "otazka": "Jaké je příjmení herečky Lisy, která hrála Phoebe?",
+        "odpoved": "Kudrow"
+      },
+      "L": {
+        "otazka": "Jaké je křestní jméno herečky Kudrowové?",
+        "odpoved": "Lisa"
+      },
+      "M": {
+        "otazka": "Jak se jmenuje sestra Rosse a žena Chandlera?",
+        "odpoved": "Monica"
+      },
+      "N": {
+        "otazka": "Ve kterém městě přátelé žijí?",
+        "odpoved": "New York"
+      },
+      "O": {
+        "otazka": "Jaké zvíře byl Rossův Marcel?",
+        "odpoved": "Opice"
+      },
+      "P": {
+        "otazka": "Jak se jmenuje zpěvačka a masérka z party přátel?",
+        "odpoved": "Phoebe"
+      },
+      "R": {
+        "otazka": "Jak se jmenuje žena, která v prvním díle utekla ze svatby?",
+        "odpoved": "Rachel"
+      },
+      "S": {
+        "otazka": "Jak se anglicky jmenuje známá píseň Phoebe o zapáchající kočce?",
+        "odpoved": "Smelly Cat"
+      },
+      "T": {
+        "otazka": "Jaké je příjmení Joeyho?",
+        "odpoved": "Tribbiani"
+      },
+      "U": {
+        "otazka": "Jaký japonský pojem Ross používá pro stav úplné ostražitosti?",
+        "odpoved": "Unagi"
+      },
+      "V": {
+        "otazka": "Ve kterém městě se Ross a Rachel opilí vzali?",
+        "odpoved": "Vegas"
+      },
+      "Z": {
+        "otazka": "Jaké povolání má Barry, bývalý snoubenec Rachel, který lidem rovná zuby?",
+        "odpoved": "Zubař"
+      },
+      "Ž": {
+        "otazka": "Co žlutého visí na dveřích bytu Moniky kolem kukátka?",
+        "odpoved": "Žlutý rámec"
+      }
+    }
+  },
+  {
+    "tema": "Přátelé",
+    "nazev": "Přátelé 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje žena Franka, bratra Phoebe?",
+        "odpoved": "Alice"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje syn Rosse a Carol?",
+        "odpoved": "Ben"
+      },
+      "C": {
+        "otazka": "Jak se jmenuje první žena Rosse?",
+        "odpoved": "Carol"
+      },
+      "CH": {
+        "otazka": "Jak se jmenuje paleontoložka, která chodila s Joeym i Rossem?",
+        "odpoved": "Charlie"
+      },
+      "D": {
+        "otazka": "Co adoptovali Monica a Chandler na konci seriálu?",
+        "odpoved": "Dvojčata"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje adoptovaná dcera Moniky a Chandlera?",
+        "odpoved": "Erica"
+      },
+      "F": {
+        "otazka": "Jakou barvu mají dveře bytu Moniky?",
+        "odpoved": "Fialovou"
+      },
+      "G": {
+        "otazka": "Jak se jmenuje vedoucí kavárny Central Perk, který miluje Rachel?",
+        "odpoved": "Gunther"
+      },
+      "H": {
+        "otazka": "Jaké je povolání Joeyho?",
+        "odpoved": "Herec"
+      },
+      "I": {
+        "otazka": "Jaké je křestní jméno slavné herečky Rosselliniové, kterou Ross potkal v kavárně?",
+        "odpoved": "Isabella"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje bývalá přítelkyně Chandlera s výrazným smíchem?",
+        "odpoved": "Janice"
+      },
+      "K": {
+        "otazka": "Jaké zvíře chovali Joey a Chandler spolu s kachnou?",
+        "odpoved": "Kuře"
+      },
+      "L": {
+        "otazka": "Jaké je příjmení herce Matta, který hrál Joeyho?",
+        "odpoved": "LeBlanc"
+      },
+      "M": {
+        "otazka": "Jak se jmenovala Rossova opice?",
+        "odpoved": "Marcel"
+      },
+      "N": {
+        "otazka": "Jak se jmenuje matka Chandlera?",
+        "odpoved": "Nora"
+      },
+      "O": {
+        "otazka": "Jak zní anglická hláška Janice?",
+        "odpoved": "Oh my God"
+      },
+      "P": {
+        "otazka": "Jaké je povolání Rosse?",
+        "odpoved": "Paleontolog"
+      },
+      "R": {
+        "otazka": "Jak se jmenuje starší přítel Moniky, který byl oční lékař?",
+        "odpoved": "Richard"
+      },
+      "S": {
+        "otazka": "Jak se jmenuje partnerka Carol?",
+        "odpoved": "Susan"
+      },
+      "T": {
+        "otazka": "Jak se jmenuje mladý asistent Rachel, se kterým chodila?",
+        "odpoved": "Tag"
+      },
+      "U": {
+        "otazka": "Jakou domácí činnost Monica miluje a dělá ji pořád?",
+        "odpoved": "Uklízení"
+      },
+      "V": {
+        "otazka": "Co dělá Chandler, když je nervózní?",
+        "odpoved": "Vtipkuje"
+      },
+      "Z": {
+        "otazka": "Co dělá Phoebe v kavárně s kytarou?",
+        "odpoved": "Zpívá"
+      },
+      "Ž": {
+        "otazka": "Čím byl Barry pro Rachel před jejich plánovanou svatbou?",
+        "odpoved": "Ženich"
+      }
+    }
+  },
+  {
+    "tema": "Přátelé",
+    "nazev": "Přátelé 3",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje jedna ze sester Rachel, kterou hrála Christina Applegate?",
+        "odpoved": "Amy"
+      },
+      "B": {
+        "otazka": "Jaké je příjmení Phoebe?",
+        "odpoved": "Buffay"
+      },
+      "C": {
+        "otazka": "Jaké je křestní jméno herečky Coxové, která hrála Monicu?",
+        "odpoved": "Courteney"
+      },
+      "CH": {
+        "otazka": "Jak se jmenuje otec Chandlera?",
+        "odpoved": "Charles"
+      },
+      "D": {
+        "otazka": "Jak se jmenuje seriál, ve kterém Joey hrál doktora Drakea Ramoraye?",
+        "odpoved": "Days of Our Lives"
+      },
+      "E": {
+        "otazka": "Jak se jmenoval podivný spolubydlící Chandlera po odchodu Joeyho?",
+        "odpoved": "Eddie"
+      },
+      "F": {
+        "otazka": "Jaké je křestní jméno herce Prinzeho, který hrál chůvu Sandyho?",
+        "odpoved": "Freddie"
+      },
+      "G": {
+        "otazka": "Jaké je rodné příjmení Rachel?",
+        "odpoved": "Green"
+      },
+      "H": {
+        "otazka": "Jaký sport hrají newyorští Rangers, kterým Chandler a Joey fandí?",
+        "odpoved": "Hokej"
+      },
+      "I": {
+        "otazka": "Jakého původu je Joey z otcovy strany?",
+        "odpoved": "Ital"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje otec Moniky a Rosse?",
+        "odpoved": "Jack"
+      },
+      "K": {
+        "otazka": "Jak se jmenuje dívka, která chodila nejdřív s Joeym a pak s Chandlerem?",
+        "odpoved": "Kathy"
+      },
+      "L": {
+        "otazka": "Ve kterém městě se Ross ženil s Emily?",
+        "odpoved": "Londýn"
+      },
+      "M": {
+        "otazka": "Jaké je křestní jméno herce Perryho, který hrál Chandlera?",
+        "odpoved": "Matthew"
+      },
+      "N": {
+        "otazka": "Kde se narodila Emma, dcera Rosse a Rachel?",
+        "odpoved": "Nemocnice"
+      },
+      "O": {
+        "otazka": "Jaké povolání má Richard, bývalý přítel Moniky?",
+        "odpoved": "Oční lékař"
+      },
+      "P": {
+        "otazka": "Jaké je příjmení herce Matthewa, který hrál Chandlera?",
+        "odpoved": "Perry"
+      },
+      "R": {
+        "otazka": "Jak se jmenuje bratr Moniky a paleontolog z party přátel?",
+        "odpoved": "Ross"
+      },
+      "S": {
+        "otazka": "Jaké je příjmení herce Davida, který hrál Rosse?",
+        "odpoved": "Schwimmer"
+      },
+      "T": {
+        "otazka": "Do kterého města Chandler pracovně jezdil a málem se tam přestěhoval?",
+        "odpoved": "Tulsa"
+      },
+      "U": {
+        "otazka": "Jak se anglicky přezdívá sousedovi z bytu naproti, který chodí nahý?",
+        "odpoved": "Ugly Naked Guy"
+      },
+      "V": {
+        "otazka": "Na který svátek si Ross oblékl kostým pásovce?",
+        "odpoved": "Vánoce"
+      },
+      "Z": {
+        "otazka": "Co Chandler schovával před Monikou, když ji chtěl požádat o ruku?",
+        "odpoved": "Zásnubní prsten"
+      },
+      "Ž": {
+        "otazka": "Jakou barvu měl taxík, který Phoebe zdědila po babičce?",
+        "odpoved": "Žlutou"
+      }
+    }
+  },
+  {
+    "tema": "Přátelé",
+    "nazev": "Přátelé 4",
+    "otazky": {
+      "A": {
+        "otazka": "Jaké je křestní jméno herečky Farisové, která hrála Ericu, matku adoptovaných dvojčat?",
+        "odpoved": "Anna"
+      },
+      "B": {
+        "otazka": "Jak se jmenuje bývalý snoubenec Rachel?",
+        "odpoved": "Barry"
+      },
+      "C": {
+        "otazka": "Jaké je příjmení herečky Courteney, která hrála Monicu?",
+        "odpoved": "Cox"
+      },
+      "CH": {
+        "otazka": "Jaké je křestní jméno herečky Applegateové, která hrála Amy, sestru Rachel?",
+        "odpoved": "Christina"
+      },
+      "D": {
+        "otazka": "Jaké je křestní jméno doktora Ramoraye, kterého hrál Joey v seriálu?",
+        "odpoved": "Drake"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje druhá žena Rosse z Londýna?",
+        "odpoved": "Emily"
+      },
+      "F": {
+        "otazka": "Jak se anglicky jmenuje stolní fotbal, který měli Joey a Chandler v bytě?",
+        "odpoved": "Foosball"
+      },
+      "G": {
+        "otazka": "Jaké je křestní jméno herce Ribisiho, který hrál Franka, bratra Phoebe?",
+        "odpoved": "Giovanni"
+      },
+      "H": {
+        "otazka": "Čím je Phoebe vedle masérky, když vystupuje v kavárně?",
+        "odpoved": "Hudebnice"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje sestra Rachel, kterou hrála Reese Witherspoon?",
+        "odpoved": "Jill"
+      },
+      "K": {
+        "otazka": "Jaké zvíře chovali Joey a Chandler spolu s kuřetem?",
+        "odpoved": "Kachna"
+      },
+      "L": {
+        "otazka": "Ve kterém městě se Ross a Rachel opilí vzali?",
+        "odpoved": "Las Vegas"
+      },
+      "M": {
+        "otazka": "Jaké je povolání Phoebe vedle zpívání?",
+        "odpoved": "Masérka"
+      },
+      "N": {
+        "otazka": "Čím byla Rachel v prvním díle, když utekla ze svatby v bílých šatech?",
+        "odpoved": "Nevěsta"
+      },
+      "O": {
+        "otazka": "S čím pracuje Rachel v módním průmyslu?",
+        "odpoved": "Oblečení"
+      },
+      "P": {
+        "otazka": "Do kterého města měla Rachel na konci seriálu odletět za novou prací?",
+        "odpoved": "Paříž"
+      },
+      "R": {
+        "otazka": "Pro kterou módní firmu Rachel pracovala?",
+        "odpoved": "Ralph Lauren"
+      },
+      "S": {
+        "otazka": "Jak se jmenuje mužská chůva malé Emmy?",
+        "odpoved": "Sandy"
+      },
+      "T": {
+        "otazka": "Jaké vozidlo Phoebe zdědila po své babičce?",
+        "odpoved": "Taxík"
+      },
+      "U": {
+        "otazka": "Jak se jmenuje dvojče Phoebe, která pracuje jako servírka?",
+        "odpoved": "Ursula"
+      },
+      "V": {
+        "otazka": "Co Monica vaří pro přátele na Díkůvzdání?",
+        "odpoved": "Večeře"
+      },
+      "Z": {
+        "otazka": "Co zkoumá paleontolog Ross vedle dinosaurů?",
+        "odpoved": "Zkameněliny"
+      }
+    }
+  },
+  {
+    "tema": "Marvel",
+    "nazev": "Marvel superhrdinové 1",
+    "otazky": {
+      "A": {
+        "otazka": "Hrdina Scott Lang, který se umí zmenšit na velikost mravence.",
+        "odpoved": "Ant-Man"
+      },
+      "B": {
+        "otazka": "Bratr Shuri a král Wakandy v černém obleku z vibrania.",
+        "odpoved": "Black Panther"
+      },
+      "C": {
+        "otazka": "Hrdina Steve Rogers se štítem z vibrania a uniformou v barvách americké vlajky.",
+        "odpoved": "Captain America"
+      },
+      "D": {
+        "otazka": "Bývalý chirurg Stephen Strange, který se stal mistrem mystických umění.",
+        "odpoved": "Doctor Strange"
+      },
+      "E": {
+        "otazka": "Bojovnice se dvěma zbraněmi sai, spojená s Daredevilem.",
+        "odpoved": "Elektra"
+      },
+      "F": {
+        "otazka": "Hrdinské jméno Sama Wilsona s mechanickými křídly, než se stal Kapitánem Amerikou.",
+        "odpoved": "Falcon"
+      },
+      "G": {
+        "otazka": "Stromový Strážce Galaxie, který říká jen Já jsem a své jméno.",
+        "odpoved": "Groot"
+      },
+      "H": {
+        "otazka": "Lukostřelec Clint Barton z týmu Avengers.",
+        "odpoved": "Hawkeye"
+      },
+      "CH": {
+        "otazka": "Telepat na vozíku, který založil školu pro mladé mutanty.",
+        "odpoved": "Charles Xavier"
+      },
+      "I": {
+        "otazka": "Hrdina Tonyho Starka v létajícím kovovém brnění.",
+        "odpoved": "Iron Man"
+      },
+      "J": {
+        "otazka": "Soukromá detektivka se super silou z New Yorku.",
+        "odpoved": "Jessica Jones"
+      },
+      "K": {
+        "otazka": "Mladá hrdinka z Jersey City se světelnými silami, známá jako Ms. Marvel.",
+        "odpoved": "Kamala Khan"
+      },
+      "L": {
+        "otazka": "Hrdina z Harlemu s neprůstřelnou kůží.",
+        "odpoved": "Luke Cage"
+      },
+      "M": {
+        "otazka": "Strážkyně Galaxie, která dotykem cítí emoce druhých.",
+        "odpoved": "Mantis"
+      },
+      "N": {
+        "otazka": "Ředitel organizace SHIELD s páskou přes jedno oko.",
+        "odpoved": "Nick Fury"
+      },
+      "O": {
+        "otazka": "Generálka wakandské jednotky Dora Milaje s kopím.",
+        "odpoved": "Okoye"
+      },
+      "P": {
+        "otazka": "Civilní jméno pavoučího hrdiny z newyorského Queensu.",
+        "odpoved": "Peter Parker"
+      },
+      "Q": {
+        "otazka": "Rychlý bratr Wandy Maximoffové, který běhá rychleji než kulka.",
+        "odpoved": "Quicksilver"
+      },
+      "R": {
+        "otazka": "Mluvící mýval a pilot Strážců Galaxie.",
+        "odpoved": "Rocket"
+      },
+      "S": {
+        "otazka": "Pavoučí hrdina, kterého kousl radioaktivní pavouk.",
+        "odpoved": "Spider-Man"
+      },
+      "T": {
+        "otazka": "Bůh hromu s kladivem Mjolnir a bratrem Lokim.",
+        "odpoved": "Thor"
+      },
+      "U": {
+        "otazka": "Pozorovatel, který sleduje Zemi a nesmí zasahovat do dění.",
+        "odpoved": "Uatu"
+      },
+      "V": {
+        "otazka": "Android s Kamenem mysli na čele, vytvořený z programu JARVIS.",
+        "odpoved": "Vision"
+      },
+      "W": {
+        "otazka": "Hrdinka Hope van Dyne, která se umí zmenšit a létat jako vosa.",
+        "odpoved": "Wasp"
+      },
+      "X": {
+        "otazka": "Tým mutantů vedený profesorem Charlesem Xavierem.",
+        "odpoved": "X-Men"
+      },
+      "Y": {
+        "otazka": "Modrý vesmírný pirát, který pískáním ovládá létající šíp a vychoval Petera Quilla.",
+        "odpoved": "Yondu"
+      },
+      "Z": {
+        "otazka": "České označení Buckyho Barnese, anglicky Winter Soldier.",
+        "odpoved": "Zimní voják"
+      }
+    }
+  },
+  {
+    "tema": "Marvel",
+    "nazev": "Marvel superhrdinové 2",
+    "otazky": {
+      "A": {
+        "otazka": "Film z roku 2012, ve kterém se poprvé spojí Iron Man, Kapitán Amerika, Thor a Hulk.",
+        "odpoved": "Avengers"
+      },
+      "B": {
+        "otazka": "Film z roku 2021 o agentce Natashě Romanoffové a její adoptivní sestře.",
+        "odpoved": "Black Widow"
+      },
+      "C": {
+        "otazka": "Film z roku 2019 o pilotce Carol Danversové, která získá kosmické síly.",
+        "odpoved": "Captain Marvel"
+      },
+      "D": {
+        "otazka": "Film o žoldákovi Wadeu Wilsonovi, který se rychle hojí a hodně mluví.",
+        "odpoved": "Deadpool"
+      },
+      "E": {
+        "otazka": "Film z roku 2021 o nesmrtelných bytostech, které tisíce let chrání Zemi.",
+        "odpoved": "Eternals"
+      },
+      "F": {
+        "otazka": "Tým Reeda Richardse, Sue Stormové, Johnnyho Storma a Bena Grimma.",
+        "odpoved": "Fantastická čtyřka"
+      },
+      "G": {
+        "otazka": "Film z roku 2007 o kaskadérovi Johnnym Blazeovi s hořící lebkou.",
+        "odpoved": "Ghost Rider"
+      },
+      "H": {
+        "otazka": "Řidič a věrný přítel Tonyho Starka ve filmech Iron Man.",
+        "odpoved": "Happy Hogan"
+      },
+      "CH": {
+        "otazka": "Mimozemská armáda, která ve filmu Avengers útočí na New York.",
+        "odpoved": "Chitauri"
+      },
+      "I": {
+        "otazka": "Podtitul filmu Avengers z roku 2018, ve kterém Thanos sbírá kameny nekonečna.",
+        "odpoved": "Infinity War"
+      },
+      "J": {
+        "otazka": "Režisér trilogie Strážci Galaxie.",
+        "odpoved": "James Gunn"
+      },
+      "K": {
+        "otazka": "Kamenný přítel Thora z planety Sakaar ve filmu Thor: Ragnarök.",
+        "odpoved": "Korg"
+      },
+      "L": {
+        "otazka": "Film z roku 2017 o stárnoucím Wolverinovi.",
+        "odpoved": "Logan"
+      },
+      "M": {
+        "otazka": "Film o vědci, který se po pokusu o léčbu mění v upíra.",
+        "odpoved": "Morbius"
+      },
+      "N": {
+        "otazka": "Film z roku 2008 o Bruci Bannerovi, který se mění v zeleného obra.",
+        "odpoved": "Neuvěřitelný Hulk"
+      },
+      "O": {
+        "otazka": "Podtitul filmu Captain America, ve kterém se Avengers rozdělí na dva tábory.",
+        "odpoved": "Občanská válka"
+      },
+      "P": {
+        "otazka": "Manželka Tonyho Starka a ředitelka firmy Stark Industries.",
+        "odpoved": "Pepper Potts"
+      },
+      "Q": {
+        "otazka": "Podtitul filmu Ant-Man a Wasp z roku 2023 o cestě do kvantové říše.",
+        "odpoved": "Quantumania"
+      },
+      "R": {
+        "otazka": "Podtitul filmu Thor z roku 2017 o konci Asgardu.",
+        "odpoved": "Ragnarök"
+      },
+      "S": {
+        "otazka": "Film o Peteru Quillovi, Gamore, Draxovi, Rocketovi a Grootovi.",
+        "odpoved": "Strážci Galaxie"
+      },
+      "T": {
+        "otazka": "Podtitul druhého filmu o Thorovi z roku 2013.",
+        "odpoved": "Temný svět"
+      },
+      "U": {
+        "otazka": "Padouch, který ukradl vibranium z Wakandy.",
+        "odpoved": "Ulysses Klaue"
+      },
+      "V": {
+        "otazka": "Film o Eddiem Brockovi a mimozemském symbiontovi.",
+        "odpoved": "Venom"
+      },
+      "W": {
+        "otazka": "Podtitul druhého filmu Black Panther z roku 2022.",
+        "odpoved": "Wakanda nechť žije"
+      },
+      "X": {
+        "otazka": "Škola pro mladé mutanty ve filmech X-Men.",
+        "odpoved": "Xavierova škola"
+      },
+      "Y": {
+        "otazka": "Adoptivní sestra Natashy Romanoffové ve filmu Black Widow.",
+        "odpoved": "Yelena Belova"
+      },
+      "Z": {
+        "otazka": "Rukavice, do které Thanos vkládá kameny nekonečna.",
+        "odpoved": "Zlatá rukavice"
+      },
+      "Ž": {
+        "otazka": "Český překlad jména hrdiny Iron Man.",
+        "odpoved": "Železný muž"
+      }
+    }
+  },
+  {
+    "tema": "Marvel",
+    "nazev": "Marvel superhrdinové 3",
+    "otazky": {
+      "A": {
+        "otazka": "Herec, který hraje Sama Wilsona, Falcona a nového Kapitána Ameriku.",
+        "odpoved": "Anthony Mackie"
+      },
+      "B": {
+        "otazka": "Herečka, která hraje Carol Danversovou, tedy Captain Marvel.",
+        "odpoved": "Brie Larson"
+      },
+      "C": {
+        "otazka": "Herečka, která hraje bohyni smrti Helu ve filmu Thor: Ragnarök.",
+        "odpoved": "Cate Blanchett"
+      },
+      "D": {
+        "otazka": "Herec, který hraje Draxe Ničitele ze Strážců Galaxie.",
+        "odpoved": "Dave Bautista"
+      },
+      "E": {
+        "otazka": "Herečka, která hraje Wandu Maximoffovou.",
+        "odpoved": "Elizabeth Olsen"
+      },
+      "F": {
+        "otazka": "Herečka, která hraje Yelenu Belovovou.",
+        "odpoved": "Florence Pugh"
+      },
+      "G": {
+        "otazka": "Herečka, která hraje Pepper Pottsovou.",
+        "odpoved": "Gwyneth Paltrow"
+      },
+      "H": {
+        "otazka": "Herec, který hraje Wolverina s kovovými drápy.",
+        "odpoved": "Hugh Jackman"
+      },
+      "CH": {
+        "otazka": "Herec, který hraje boha hromu Thora.",
+        "odpoved": "Chris Hemsworth"
+      },
+      "I": {
+        "otazka": "Herec, který hraje Heimdalla, strážce duhového mostu Bifrost.",
+        "odpoved": "Idris Elba"
+      },
+      "J": {
+        "otazka": "Herec, který hraje lukostřelce Clinta Bartona.",
+        "odpoved": "Jeremy Renner"
+      },
+      "K": {
+        "otazka": "Herečka, která hraje modrou Nebulu.",
+        "odpoved": "Karen Gillan"
+      },
+      "L": {
+        "otazka": "Herečka, která hraje wakandskou princeznu Shuri.",
+        "odpoved": "Letitia Wright"
+      },
+      "M": {
+        "otazka": "Herec, který hraje Bruce Bannera, tedy Hulka.",
+        "odpoved": "Mark Ruffalo"
+      },
+      "N": {
+        "otazka": "Herečka, která hraje vědkyni Jane Fosterovou.",
+        "odpoved": "Natalie Portman"
+      },
+      "O": {
+        "otazka": "Herec, který hraje Marca Spectora, tedy Moon Knighta.",
+        "odpoved": "Oscar Isaac"
+      },
+      "P": {
+        "otazka": "Herec, který hraje Scotta Langa, tedy Ant-Mana.",
+        "odpoved": "Paul Rudd"
+      },
+      "R": {
+        "otazka": "Herec, který hraje Tonyho Starka, tedy Iron Mana.",
+        "odpoved": "Robert Downey"
+      },
+      "S": {
+        "otazka": "Herečka, která hraje Natashu Romanoffovou, tedy Black Widow.",
+        "odpoved": "Scarlett Johansson"
+      },
+      "T": {
+        "otazka": "Herec, který hraje Petera Parkera, tedy Spider-Mana.",
+        "odpoved": "Tom Holland"
+      },
+      "V": {
+        "otazka": "Herec, který v angličtině mluví hlasem Groota.",
+        "odpoved": "Vin Diesel"
+      },
+      "W": {
+        "otazka": "Herec, který hraje Normana Osborna, tedy Green Goblina.",
+        "odpoved": "Willem Dafoe"
+      },
+      "X": {
+        "otazka": "Herečka, která hraje Americu Chavezovou ve filmu Doctor Strange v mnohovesmíru šílenství.",
+        "odpoved": "Xochitl Gomez"
+      },
+      "Z": {
+        "otazka": "Herečka, která hraje MJ ve filmech o Spider-Manovi s Tomem Hollandem.",
+        "odpoved": "Zendaya"
+      }
+    }
+  },
+  {
+    "tema": "Marvel",
+    "nazev": "Marvel superhrdinové 4",
+    "otazky": {
+      "A": {
+        "otazka": "Záporák Emil Blonsky, který se mění v obří monstrum a bojuje s Hulkem.",
+        "odpoved": "Abomination"
+      },
+      "B": {
+        "otazka": "Zabiják s dokonalou muškou a nepřítel Daredevila.",
+        "odpoved": "Bullseye"
+      },
+      "C": {
+        "otazka": "Červený symbiont Cletuse Kasadyho a nepřítel Venoma.",
+        "odpoved": "Carnage"
+      },
+      "D": {
+        "otazka": "Záporák Otto Octavius se čtyřmi kovovými chapadly.",
+        "odpoved": "Doctor Octopus"
+      },
+      "E": {
+        "otazka": "Záporák Max Dillon, který ovládá elektřinu a bojuje se Spider-Manem.",
+        "odpoved": "Electro"
+      },
+      "F": {
+        "otazka": "Příjmení Wilsona, zločineckého bosse zvaného Kingpin.",
+        "odpoved": "Fisk"
+      },
+      "G": {
+        "otazka": "Záporák Norman Osborn na létajícím kluzáku, nepřítel Spider-Mana.",
+        "odpoved": "Green Goblin"
+      },
+      "H": {
+        "otazka": "Bohyně smrti a starší sestra Thora.",
+        "odpoved": "Hela"
+      },
+      "CH": {
+        "otazka": "Záporák Dmitri Smerďakov, mistr převleků a nepřítel Spider-Mana.",
+        "odpoved": "Chameleon"
+      },
+      "I": {
+        "otazka": "Záporák s elektrickými biči z filmu Iron Man 2.",
+        "odpoved": "Ivan Vanko"
+      },
+      "J": {
+        "otazka": "Nezastavitelný mutant Cain Marko v obří helmě.",
+        "odpoved": "Juggernaut"
+      },
+      "K": {
+        "otazka": "Záporák Erik Stevens, který vyzve krále Wakandy na souboj.",
+        "odpoved": "Killmonger"
+      },
+      "L": {
+        "otazka": "Bůh lsti a adoptivní bratr Thora.",
+        "odpoved": "Loki"
+      },
+      "M": {
+        "otazka": "Mutant Erik Lehnsherr, který ovládá kov a magnetismus.",
+        "odpoved": "Magneto"
+      },
+      "N": {
+        "otazka": "Modrá adoptivní dcera Thanose a sestra Gamory.",
+        "odpoved": "Nebula"
+      },
+      "O": {
+        "otazka": "Bývalý společník Tonyho Starka a záporák prvního filmu Iron Man.",
+        "odpoved": "Obadiah Stane"
+      },
+      "P": {
+        "otazka": "Členka Thanosova Černého řádu bojující s kopím.",
+        "odpoved": "Proxima Midnight"
+      },
+      "Q": {
+        "otazka": "Civilní jméno záporáka Mysterio, který vytváří dokonalé iluze.",
+        "odpoved": "Quentin Beck"
+      },
+      "R": {
+        "otazka": "České označení záporáka Johanna Schmidta, anglicky Red Skull.",
+        "odpoved": "Rudá lebka"
+      },
+      "S": {
+        "otazka": "Ohnivý démon, který ve filmu Thor: Ragnarök zničí Asgard.",
+        "odpoved": "Surtur"
+      },
+      "T": {
+        "otazka": "Titán, který sbírá kameny nekonečna do své rukavice.",
+        "odpoved": "Thanos"
+      },
+      "U": {
+        "otazka": "Robot vytvořený Tonym Starkem a Brucem Bannerem, který chce zničit lidstvo.",
+        "odpoved": "Ultron"
+      },
+      "V": {
+        "otazka": "Záporák Adrian Toomes s velkými mechanickými křídly, nepřítel Spider-Mana.",
+        "odpoved": "Vulture"
+      },
+      "W": {
+        "otazka": "Otec Shang-Chiho a majitel deseti mocných prstenů.",
+        "odpoved": "Wenwu"
+      },
+      "Y": {
+        "otazka": "Záporák Darren Cross v bojovém obleku z filmu Ant-Man.",
+        "odpoved": "Yellowjacket"
+      },
+      "Z": {
+        "otazka": "Příjmení barona Helmuta, který v Občanské válce rozdělil Avengers.",
+        "odpoved": "Zemo"
+      }
+    }
+  },
+  {
+    "tema": "Křesťanství",
+    "nazev": "Křesťanství 1",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se jmenuje první muž podle Bible?",
+        "odpoved": "Adam"
+      },
+      "B": {
+        "otazka": "V kterém městě se podle evangelií narodil Ježíš?",
+        "odpoved": "Betlém"
+      },
+      "C": {
+        "otazka": "Který římský vládce nařídil sčítání lidu v době Ježíšova narození?",
+        "odpoved": "Císař Augustus"
+      },
+      "CH": {
+        "otazka": "Co Ježíš podle evangelií rozmnožil spolu s rybami pro velký zástup lidí?",
+        "odpoved": "Chléb"
+      },
+      "D": {
+        "otazka": "Který mladý pastýř porazil obra Goliáše a později se stal králem?",
+        "odpoved": "David"
+      },
+      "E": {
+        "otazka": "Jak se jmenuje první žena podle Bible?",
+        "odpoved": "Eva"
+      },
+      "F": {
+        "otazka": "Jak se nazýval vládce starověkého Egypta, od kterého Mojžíš žádal propuštění Izraelitů?",
+        "odpoved": "Faraon"
+      },
+      "G": {
+        "otazka": "Jak se jmenoval obr, kterého porazil David?",
+        "odpoved": "Goliáš"
+      },
+      "H": {
+        "otazka": "Který král vládl v Judsku v době Ježíšova narození?",
+        "odpoved": "Herodes"
+      },
+      "I": {
+        "otazka": "Jak se jmenoval syn Abrahama a Sáry?",
+        "odpoved": "Izák"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje ústřední postava Nového zákona, kterou křesťané považují za Syna Božího?",
+        "odpoved": "Ježíš"
+      },
+      "K": {
+        "otazka": "Jak se jmenoval syn Adama a Evy, který zabil svého bratra Ábela?",
+        "odpoved": "Kain"
+      },
+      "L": {
+        "otazka": "Koho Ježíš podle Janova evangelia vzkřísil z mrtvých v Betanii?",
+        "odpoved": "Lazar"
+      },
+      "M": {
+        "otazka": "Kdo vyvedl Izraelity z egyptského otroctví?",
+        "odpoved": "Mojžíš"
+      },
+      "N": {
+        "otazka": "Kdo podle Bible postavil archu před potopou?",
+        "odpoved": "Noe"
+      },
+      "O": {
+        "otazka": "Na které hoře u Jeruzaléma se Ježíš modlil před svým zatčením?",
+        "odpoved": "Olivová hora"
+      },
+      "P": {
+        "otazka": "Který apoštol třikrát zapřel Ježíše, než kohout zakokrhal?",
+        "odpoved": "Petr"
+      },
+      "R": {
+        "otazka": "Která biblická žena zůstala věrná své tchyni Noemi a má v Bibli vlastní knihu?",
+        "odpoved": "Rút"
+      },
+      "S": {
+        "otazka": "Který biblický hrdina měl obrovskou sílu spojenou se svými vlasy?",
+        "odpoved": "Samson"
+      },
+      "T": {
+        "otazka": "Který apoštol nejprve nevěřil, že Ježíš vstal z mrtvých?",
+        "odpoved": "Tomáš"
+      },
+      "U": {
+        "otazka": "Jak se nazývají lidé, kteří následovali Ježíše a učili se od něj?",
+        "odpoved": "Učedníci"
+      },
+      "V": {
+        "otazka": "Jak se nazývá událost, při které Ježíš třetí den vstal z mrtvých?",
+        "odpoved": "Vzkříšení"
+      },
+      "Z": {
+        "otazka": "Který celník vylezl na strom, aby viděl Ježíše?",
+        "odpoved": "Zacheus"
+      },
+      "Ž": {
+        "otazka": "Jak se nazývají biblické písně a modlitby, z nichž mnohé jsou připisovány králi Davidovi?",
+        "odpoved": "Žalmy"
+      }
+    }
+  },
+  {
+    "tema": "Křesťanství",
+    "nazev": "Křesťanství 2",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se nazývá období před Vánoci, které začíná čtvrtou nedělí před Štědrým dnem?",
+        "odpoved": "Advent"
+      },
+      "B": {
+        "otazka": "Která světice má svátek 4. prosince a podle zvyku se v ten den řežou třešňové větvičky?",
+        "odpoved": "Barbora"
+      },
+      "C": {
+        "otazka": "Kteří dva věrozvěstové mají v Česku státní svátek 5. července?",
+        "odpoved": "Cyril a Metoděj"
+      },
+      "D": {
+        "otazka": "Jak se lidově nazývá 2. listopad, kdy lidé vzpomínají na zemřelé a chodí na hřbitovy?",
+        "odpoved": "Dušičky"
+      },
+      "E": {
+        "otazka": "Jak se odborně nazývá svátek Tří králů slavený 6. ledna?",
+        "odpoved": "Epifanie"
+      },
+      "F": {
+        "otazka": "Jak se nazývá noc z 30. dubna na 1. května, spojená s pálením ohňů a čarodějnicemi?",
+        "odpoved": "Filipojakubská noc"
+      },
+      "G": {
+        "otazka": "Který archanděl má svátek 29. září spolu s Michaelem a Rafaelem?",
+        "odpoved": "Gabriel"
+      },
+      "H": {
+        "otazka": "Jak se nazývá svátek 2. února, při kterém se v kostele světí svíčky?",
+        "odpoved": "Hromnice"
+      },
+      "I": {
+        "otazka": "Jaké jméno znamenající Bůh s námi je v Bibli spojeno s narozením Ježíše?",
+        "odpoved": "Immanuel"
+      },
+      "J": {
+        "otazka": "Který světec má svátek 24. června a křtil lidi v řece Jordánu?",
+        "odpoved": "Jan Křtitel"
+      },
+      "K": {
+        "otazka": "Jak se nazývá neděle před Velikonocemi, kdy si Ježíšův vjezd do Jeruzaléma připomínáme s ratolestmi?",
+        "odpoved": "Květná neděle"
+      },
+      "L": {
+        "otazka": "Která světice má svátek 13. prosince a podle pranostiky noci upije a dne nepřidá?",
+        "odpoved": "Lucie"
+      },
+      "M": {
+        "otazka": "Který světec má svátek 6. prosince a dětem nosí nadílku?",
+        "odpoved": "Mikuláš"
+      },
+      "N": {
+        "otazka": "Jak se nazývá svátek, kdy si křesťané připomínají Ježíšův odchod k Otci čtyřicet dní po Velikonocích?",
+        "odpoved": "Nanebevstoupení"
+      },
+      "O": {
+        "otazka": "Jaké tenké pečivo se podle vánočního zvyku jí s medem na Štědrý den?",
+        "odpoved": "Oplatky"
+      },
+      "P": {
+        "otazka": "Jak se nazývá den, kterým začíná čtyřicetidenní půst před Velikonocemi?",
+        "odpoved": "Popeleční středa"
+      },
+      "R": {
+        "otazka": "Jak se nazývají ranní adventní mše se zpěvy, které se konají ještě za tmy?",
+        "odpoved": "Roráty"
+      },
+      "S": {
+        "otazka": "Který papež a světec má svátek 31. prosince, v poslední den roku?",
+        "odpoved": "Silvestr"
+      },
+      "T": {
+        "otazka": "Kteří mudrci podle tradice přišli poklonit se malému Ježíšovi a mají svátek 6. ledna?",
+        "odpoved": "Tři králové"
+      },
+      "U": {
+        "otazka": "Jakou Ježíšovu smrt na kříži si křesťané připomínají na Velký pátek?",
+        "odpoved": "Ukřižování"
+      },
+      "V": {
+        "otazka": "Který největší křesťanský svátek připomíná Ježíšovo vzkříšení?",
+        "odpoved": "Velikonoce"
+      },
+      "Z": {
+        "otazka": "Jak se nazývá čtvrtek před Velikonocemi, kdy si připomínáme Poslední večeři?",
+        "odpoved": "Zelený čtvrtek"
+      },
+      "Ž": {
+        "otazka": "Co se v kostele dělá s adventním věncem na začátku adventu?",
+        "odpoved": "Žehnání věnce"
+      }
+    }
+  },
+  {
+    "tema": "Křesťanství",
+    "nazev": "Křesťanství 3",
+    "otazky": {
+      "A": {
+        "otazka": "Která přemyslovská princezna založila v Praze špitál a klášter a byla svatořečena v roce 1989?",
+        "odpoved": "Anežka Česká"
+      },
+      "B": {
+        "otazka": "Která světice je patronkou horníků a má svátek 4. prosince?",
+        "odpoved": "Barbora"
+      },
+      "C": {
+        "otazka": "Která světice je patronkou hudby a hudebníků?",
+        "odpoved": "Cecílie"
+      },
+      "D": {
+        "otazka": "Který světec založil řád dominikánů, kazatelů v bílém oděvu s černým pláštěm?",
+        "odpoved": "Dominik"
+      },
+      "E": {
+        "otazka": "Který světec je patronem myslivců a lovců?",
+        "odpoved": "Eustach"
+      },
+      "F": {
+        "otazka": "Který světec z Assisi miloval chudobu, přírodu a zvířata?",
+        "odpoved": "František z Assisi"
+      },
+      "G": {
+        "otazka": "Který archanděl zvěstoval Panně Marii, že porodí Ježíše?",
+        "odpoved": "Gabriel"
+      },
+      "H": {
+        "otazka": "Která světice, manželka slezského knížete, je patronkou Slezska?",
+        "odpoved": "Hedvika"
+      },
+      "I": {
+        "otazka": "Který světec založil řád jezuitů?",
+        "odpoved": "Ignác z Loyoly"
+      },
+      "J": {
+        "otazka": "Který český světec je zobrazen s pěti hvězdami kolem hlavy a sochu má na Karlově mostě?",
+        "odpoved": "Jan Nepomucký"
+      },
+      "K": {
+        "otazka": "Která světice bývá zobrazena s kolem, na kterém měla být umučena?",
+        "odpoved": "Kateřina Alexandrijská"
+      },
+      "L": {
+        "otazka": "Která světice byla babičkou knížete Václava a vychovávala ho?",
+        "odpoved": "Ludmila"
+      },
+      "M": {
+        "otazka": "Jak se jmenuje matka Ježíše, kterou křesťané ctí jako Pannu Marii?",
+        "odpoved": "Maria"
+      },
+      "N": {
+        "otazka": "Který světec založil řád premonstrátů a jeho ostatky jsou na Strahově?",
+        "odpoved": "Norbert"
+      },
+      "O": {
+        "otazka": "Který apoštol, bratr Petra, bývá zobrazen s křížem ve tvaru písmene X?",
+        "odpoved": "Ondřej"
+      },
+      "P": {
+        "otazka": "Který poustevník a světec založil Sázavský klášter?",
+        "odpoved": "Prokop"
+      },
+      "R": {
+        "otazka": "Který archanděl doprovázel mladého Tobiáše a je spojován s uzdravováním?",
+        "odpoved": "Rafael"
+      },
+      "S": {
+        "otazka": "Který papež a světec má svátek poslední den v roce, 31. prosince?",
+        "odpoved": "Silvestr"
+      },
+      "T": {
+        "otazka": "Která světice, známá jako Matka Tereza, pečovala v Indii o chudé a nemocné?",
+        "odpoved": "Tereza z Kalkaty"
+      },
+      "U": {
+        "otazka": "Který papež a světec je patronem vinařů?",
+        "odpoved": "Urban"
+      },
+      "V": {
+        "otazka": "Který český kníže a světec je patronem české země a svátek má 28. září?",
+        "odpoved": "Václav"
+      },
+      "W": {
+        "otazka": "Který světec a řezenský biskup pomáhal šířit křesťanství v Čechách v 10. století?",
+        "odpoved": "Wolfgang"
+      },
+      "Z": {
+        "otazka": "Která česká světice z Lemberka léčila nemocné a je patronkou rodin?",
+        "odpoved": "Zdislava"
+      },
+      "Ž": {
+        "otazka": "Která světice je podle tradice matkou tří dcer Víry, Naděje a Lásky?",
+        "odpoved": "Žofie"
+      }
+    }
+  },
+  {
+    "tema": "Křesťanství",
+    "nazev": "Křesťanství 4",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se nazývá jeden z dvanácti nejbližších učedníků Ježíše?",
+        "odpoved": "Apoštol"
+      },
+      "B": {
+        "otazka": "Jak se nazývá posvátná kniha křesťanů složená ze Starého a Nového zákona?",
+        "odpoved": "Bible"
+      },
+      "C": {
+        "otazka": "Jak se nazývá společenství křesťanů spojených stejnou vírou?",
+        "odpoved": "Církev"
+      },
+      "CH": {
+        "otazka": "Jak se nazývá velký a významný kostel?",
+        "odpoved": "Chrám"
+      },
+      "D": {
+        "otazka": "Kdo je třetí osobou Nejsvětější Trojice vedle Otce a Syna?",
+        "odpoved": "Duch svatý"
+      },
+      "E": {
+        "otazka": "Jak se nazývá radostná zvěst o Ježíši a také kniha, která o něm vypráví?",
+        "odpoved": "Evangelium"
+      },
+      "F": {
+        "otazka": "Jak se nazývá společenství věřících kolem jednoho kostela a jeho kněze?",
+        "odpoved": "Farnost"
+      },
+      "G": {
+        "otazka": "Jak se nazývá chvalozpěv začínající slovy Sláva na výsostech Bohu?",
+        "odpoved": "Gloria"
+      },
+      "H": {
+        "otazka": "Jak se nazývá jednání, které je proti Božím přikázáním?",
+        "odpoved": "Hřích"
+      },
+      "I": {
+        "otazka": "Jak se nazývá posvátný obraz Krista, Marie nebo světců, typický pro východní křesťany?",
+        "odpoved": "Ikona"
+      },
+      "J": {
+        "otazka": "Jak se nazývá duchovní, který pomáhá knězi při bohoslužbě a může křtít a oddávat?",
+        "odpoved": "Jáhen"
+      },
+      "K": {
+        "otazka": "Kdo slouží mši a uděluje svátosti jako zpověď a pomazání nemocných?",
+        "odpoved": "Kněz"
+      },
+      "L": {
+        "otazka": "Jak se nazývá řád a průběh křesťanské bohoslužby?",
+        "odpoved": "Liturgie"
+      },
+      "M": {
+        "otazka": "Jak se nazývá hlavní katolická bohoslužba, při které se slaví eucharistie?",
+        "odpoved": "Mše"
+      },
+      "N": {
+        "otazka": "Jak se nazývá druhá část Bible, která vypráví o Ježíši a prvních křesťanech?",
+        "odpoved": "Nový zákon"
+      },
+      "O": {
+        "otazka": "Jak se nazývá stůl v kostele, na kterém kněz slaví mši?",
+        "odpoved": "Oltář"
+      },
+      "P": {
+        "otazka": "Kdo je hlavou katolické církve a sídlí ve Vatikánu?",
+        "odpoved": "Papež"
+      },
+      "R": {
+        "otazka": "Jak se nazývá modlitba i šňůrka korálků, na které se počítají modlitby Zdrávas Maria?",
+        "odpoved": "Růženec"
+      },
+      "S": {
+        "otazka": "Jak se nazývá posvátný úkon jako křest, biřmování nebo manželství?",
+        "odpoved": "Svátost"
+      },
+      "T": {
+        "otazka": "Jak se nazývá učení, že Bůh je jeden ve třech osobách Otce, Syna a Ducha svatého?",
+        "odpoved": "Trojice"
+      },
+      "U": {
+        "otazka": "Jak se nazývá Ježíšova smrt na kříži?",
+        "odpoved": "Ukřižování"
+      },
+      "V": {
+        "otazka": "Jak se nazývá důvěra v Boha a přesvědčení o tom, co křesťané vyznávají?",
+        "odpoved": "Víra"
+      },
+      "Z": {
+        "otazka": "Jak se nazývá svátost, při které člověk vyznává knězi své hříchy?",
+        "odpoved": "Zpověď"
+      },
+      "Ž": {
+        "otazka": "Jak se nazývá náboženská píseň nebo modlitba z biblické knihy žalmů?",
+        "odpoved": "Žalm"
+      }
+    }
+  },
+  {
+    "tema": "Křesťanství",
+    "nazev": "Křesťanství 5",
+    "otazky": {
+      "A": {
+        "otazka": "Jak se nazývá pražský klášter Na Františku, který založila Anežka Česká?",
+        "odpoved": "Anežský klášter"
+      },
+      "B": {
+        "otazka": "V které pražské kapli kázal Jan Hus?",
+        "odpoved": "Betlémská kaple"
+      },
+      "C": {
+        "otazka": "Kterým dvěma věrozvěstům je zasvěcen pravoslavný chrám v Resslově ulici v Praze?",
+        "odpoved": "Cyril a Metoděj"
+      },
+      "CH": {
+        "otazka": "Jak se nazývá katedrála na Pražském hradě?",
+        "odpoved": "Chrám svatého Víta"
+      },
+      "D": {
+        "otazka": "Jak se nazývá katedrála v Olomouci zasvěcená patronovi české země?",
+        "odpoved": "Dóm svatého Václava"
+      },
+      "E": {
+        "otazka": "Jak se nazývá pražský klášter Na Slovanech založený Karlem IV.?",
+        "odpoved": "Emauzy"
+      },
+      "F": {
+        "otazka": "Jak se nazývá dům u kostela, ve kterém bydlí kněz?",
+        "odpoved": "Fara"
+      },
+      "G": {
+        "otazka": "V jakém stavebním slohu je postaven chrám svatého Víta v Praze?",
+        "odpoved": "Gotika"
+      },
+      "H": {
+        "otazka": "Jak se nazývá chrám Církve československé husitské na pražských Vinohradech?",
+        "odpoved": "Husův sbor"
+      },
+      "I": {
+        "otazka": "Kterému světci a zakladateli jezuitů je zasvěcen kostel na Karlově náměstí v Praze?",
+        "odpoved": "Ignác z Loyoly"
+      },
+      "J": {
+        "otazka": "Jak se říká sošce malého Ježíše v kostele Panny Marie Vítězné na Malé Straně?",
+        "odpoved": "Jezulátko"
+      },
+      "K": {
+        "otazka": "Jak se nazývá barokní kostel na Malostranském náměstí v Praze?",
+        "odpoved": "Kostel svatého Mikuláše"
+      },
+      "L": {
+        "otazka": "Jak se nazývá poutní místo na Hradčanech se zvonkohrou a kopií domku Panny Marie?",
+        "odpoved": "Loreta"
+      },
+      "M": {
+        "otazka": "Kterému apoštolovi je zasvěcen kostel v pražských Dejvicích, u kterého se koná Matějská pouť?",
+        "odpoved": "Matěj"
+      },
+      "N": {
+        "otazka": "Komu je zasvěcen kostel na náměstí Jiřího z Poděbrad v Praze, který navrhl architekt Josip Plečnik?",
+        "odpoved": "Nejsvětějšímu Srdci Páně"
+      },
+      "O": {
+        "otazka": "Jak se nazývá klášter, který vede opat, například v pražském Břevnově?",
+        "odpoved": "Opatství"
+      },
+      "P": {
+        "otazka": "Kterým dvěma apoštolům je zasvěcena bazilika na Vyšehradě?",
+        "odpoved": "Petr a Pavel"
+      },
+      "R": {
+        "otazka": "Jak se nazývá románská rotunda na Vyšehradě?",
+        "odpoved": "Rotunda svatého Martina"
+      },
+      "S": {
+        "otazka": "Jak se nazývá premonstrátský klášter s velkou knihovnou na pražském Strahově?",
+        "odpoved": "Strahovský klášter"
+      },
+      "T": {
+        "otazka": "Jak se nazývá chrám se dvěma věžemi na Staroměstském náměstí v Praze?",
+        "odpoved": "Týnský chrám"
+      },
+      "U": {
+        "otazka": "Jak se nazývá evangelický kostel u Staroměstského náměstí v Praze?",
+        "odpoved": "U Salvátora"
+      },
+      "V": {
+        "otazka": "Které poutní místo na Moravě je spojené s Cyrilem a Metodějem a poutí 5. července?",
+        "odpoved": "Velehrad"
+      },
+      "Z": {
+        "otazka": "Jak se nazývá poutní kostel svatého Jana Nepomuckého u Žďáru nad Sázavou, který navrhl Santini?",
+        "odpoved": "Zelená Hora"
+      },
+      "Ž": {
+        "otazka": "Jak se nazývá premonstrátský klášter u Humpolce na Vysočině?",
+        "odpoved": "Želivský klášter"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga aut 1",
+    "otazky": {
+      "A": {
+        "otazka": "Automobilka se čtyřmi propojenými kruhy v řadě.",
+        "odpoved": "Audi",
+        "logo": "audi.com"
+      },
+      "B": {
+        "otazka": "Automobilka s modro-bílým kruhem připomínajícím vrtuli.",
+        "odpoved": "BMW",
+        "logo": "bmw.com"
+      },
+      "C": {
+        "otazka": "Automobilka se dvěma šípy mířícími nahoru nad sebou.",
+        "odpoved": "Citroën",
+        "logo": "citroen.com"
+      },
+      "D": {
+        "otazka": "Automobilka se zeleným propojeným znakem ve tvaru písmen D a C.",
+        "odpoved": "Dacia",
+        "logo": "dacia.cz"
+      },
+      "F": {
+        "otazka": "Automobilka s bílým psacím nápisem v modrém oválu.",
+        "odpoved": "Ford",
+        "logo": "ford.com"
+      },
+      "G": {
+        "otazka": "Americká automobilka se třemi červenými písmeny v rámečku.",
+        "odpoved": "GMC",
+        "logo": "gmc.com"
+      },
+      "H": {
+        "otazka": "Automobilka s nakloněným písmenem H v oválu.",
+        "odpoved": "Hyundai",
+        "logo": "hyundai.com"
+      },
+      "CH": {
+        "otazka": "Automobilka se zlatým znakem ve tvaru mašle.",
+        "odpoved": "Chevrolet",
+        "logo": "chevrolet.com"
+      },
+      "I": {
+        "otazka": "Japonská automobilka s červeným nápisem, jejíž logo tvoří dva sloupy.",
+        "odpoved": "Isuzu",
+        "logo": "isuzu.com"
+      },
+      "J": {
+        "otazka": "Automobilka se skákajícím jaguárem v logu.",
+        "odpoved": "Jaguar",
+        "logo": "jaguar.com"
+      },
+      "K": {
+        "otazka": "Korejská automobilka s černým nápisem z propojených písmen.",
+        "odpoved": "Kia",
+        "logo": "kia.com"
+      },
+      "L": {
+        "otazka": "Automobilka se zlatým býkem ve štítu.",
+        "odpoved": "Lamborghini",
+        "logo": "lamborghini.com"
+      },
+      "M": {
+        "otazka": "Automobilka s tříramennou hvězdou v kruhu.",
+        "odpoved": "Mercedes-Benz",
+        "logo": "mercedes-benz.com"
+      },
+      "N": {
+        "otazka": "Japonská automobilka s nápisem přes kruh.",
+        "odpoved": "Nissan",
+        "logo": "nissan.cz"
+      },
+      "O": {
+        "otazka": "Automobilka s bleskem v kruhu.",
+        "odpoved": "Opel",
+        "logo": "opel.com"
+      },
+      "P": {
+        "otazka": "Automobilka se lvem ve štítu.",
+        "odpoved": "Peugeot",
+        "logo": "peugeot.com"
+      },
+      "R": {
+        "otazka": "Automobilka se znakem ve tvaru kosočtverce.",
+        "odpoved": "Renault",
+        "logo": "renault.cz"
+      },
+      "S": {
+        "otazka": "Automobilka s modrým oválem a šesti hvězdami.",
+        "odpoved": "Subaru",
+        "logo": "subaru.com"
+      },
+      "T": {
+        "otazka": "Japonská automobilka se znakem ze tří oválů.",
+        "odpoved": "Toyota",
+        "logo": "toyota.cz"
+      },
+      "V": {
+        "otazka": "Automobilka s písmenem V nad písmenem W v kruhu.",
+        "odpoved": "Volkswagen",
+        "logo": "volkswagen.cz"
+      },
+      "Z": {
+        "otazka": "Čínská značka elektromobilů s jednoduchým černým nápisem.",
+        "odpoved": "Zeekr",
+        "logo": "zeekr.eu"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga aut 2",
+    "otazky": {
+      "A": {
+        "otazka": "Italská automobilka s kruhovým znakem s křížem a hadem.",
+        "odpoved": "Alfa Romeo",
+        "logo": "alfaromeo.com"
+      },
+      "B": {
+        "otazka": "Automobilka s okřídleným písmenem B.",
+        "odpoved": "Bentley",
+        "logo": "bentleymotors.com"
+      },
+      "C": {
+        "otazka": "Španělská značka s měděným trojúhelníkovým znakem.",
+        "odpoved": "Cupra",
+        "logo": "cupraofficial.com"
+      },
+      "D": {
+        "otazka": "Americká automobilka se dvěma červenými šikmými pruhy.",
+        "odpoved": "Dodge",
+        "logo": "dodge.com"
+      },
+      "E": {
+        "otazka": "Čínská prémiová značka s geometrickým znakem připomínajícím diamant.",
+        "odpoved": "Exeed",
+        "logo": "exeedcars.com"
+      },
+      "F": {
+        "otazka": "Automobilka se vzpínajícím se černým koněm na žlutém poli.",
+        "odpoved": "Ferrari",
+        "logo": "ferrari.com"
+      },
+      "G": {
+        "otazka": "Korejská prémiová značka s okřídleným štítem.",
+        "odpoved": "Genesis",
+        "logo": "genesis.com"
+      },
+      "H": {
+        "otazka": "Japonská automobilka s písmenem H v rámečku.",
+        "odpoved": "Honda",
+        "logo": "honda.cz"
+      },
+      "CH": {
+        "otazka": "Americká automobilka s okřídleným znakem.",
+        "odpoved": "Chrysler",
+        "logo": "chrysler.com"
+      },
+      "I": {
+        "otazka": "Výrobce nákladních aut a dodávek s modrým nápisem.",
+        "odpoved": "Iveco",
+        "logo": "iveco.com"
+      },
+      "J": {
+        "otazka": "Automobilka terénních aut s jednoduchým nápisem v zelené barvě.",
+        "odpoved": "Jeep",
+        "logo": "jeep.com"
+      },
+      "K": {
+        "otazka": "Švédská automobilka supersportů se štítem v logu.",
+        "odpoved": "Koenigsegg",
+        "logo": "koenigsegg.com"
+      },
+      "L": {
+        "otazka": "Automobilka terénních aut se zeleným oválem.",
+        "odpoved": "Land Rover",
+        "logo": "landrover.com"
+      },
+      "M": {
+        "otazka": "Italská automobilka s trojzubcem v logu.",
+        "odpoved": "Maserati",
+        "logo": "maserati.com"
+      },
+      "N": {
+        "otazka": "Čínská značka elektromobilů se znakem z oblouku a šipek.",
+        "odpoved": "NIO",
+        "logo": "nio.com"
+      },
+      "O": {
+        "otazka": "Čínská značka aut se stylizovaným písmenem O.",
+        "odpoved": "Omoda",
+        "logo": "omoda.com"
+      },
+      "P": {
+        "otazka": "Automobilka se štítem s koněm, parohy a pruhy.",
+        "odpoved": "Porsche",
+        "logo": "porsche.com"
+      },
+      "R": {
+        "otazka": "Britská automobilka se znakem ze dvou písmen R.",
+        "odpoved": "Rolls-Royce",
+        "logo": "rolls-roycemotorcars.com"
+      },
+      "S": {
+        "otazka": "Japonská automobilka s červeným stylizovaným písmenem S.",
+        "odpoved": "Suzuki",
+        "logo": "suzuki.com"
+      },
+      "T": {
+        "otazka": "Značka elektromobilů se stylizovaným písmenem T.",
+        "odpoved": "Tesla",
+        "logo": "tesla.com"
+      },
+      "V": {
+        "otazka": "Švédská automobilka s kruhem se šipkou mířící vpravo nahoru.",
+        "odpoved": "Volvo",
+        "logo": "volvocars.com"
+      },
+      "X": {
+        "otazka": "Čínská značka elektromobilů se stylizovaným písmenem X.",
+        "odpoved": "XPeng",
+        "logo": "xpeng.com"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga českých značek 1",
+    "otazky": {
+      "A": {
+        "otazka": "Český e-shop se zelenou postavičkou s tykadly.",
+        "odpoved": "Alza",
+        "logo": "alza.cz"
+      },
+      "B": {
+        "otazka": "Česká obuvnická značka s červeným nápisem.",
+        "odpoved": "Baťa",
+        "logo": "bata.cz"
+      },
+      "C": {
+        "otazka": "Potravinový řetězec s červeným nápisem.",
+        "odpoved": "Coop",
+        "logo": "coop.cz"
+      },
+      "D": {
+        "otazka": "Lékárny se zeleným křížem v logu.",
+        "odpoved": "Dr. Max",
+        "logo": "drmax.cz"
+      },
+      "E": {
+        "otazka": "Česká značka domácích spotřebičů s červeným nápisem.",
+        "odpoved": "ETA",
+        "logo": "eta.cz"
+      },
+      "F": {
+        "otazka": "Česká banka s modrým nápisem.",
+        "odpoved": "Fio banka",
+        "logo": "fio.cz"
+      },
+      "G": {
+        "otazka": "Česká pivní značka s mužem v logu.",
+        "odpoved": "Gambrinus",
+        "logo": "gambrinus.cz"
+      },
+      "H": {
+        "otazka": "Česká potravinářská značka s červeným oválem.",
+        "odpoved": "Hamé",
+        "logo": "hame.cz"
+      },
+      "CH": {
+        "otazka": "Český pivovar s erbem v logu.",
+        "odpoved": "Chodovar",
+        "logo": "chodovar.cz"
+      },
+      "I": {
+        "otazka": "Český zpravodajský web s modrým nápisem.",
+        "odpoved": "iDNES.cz",
+        "logo": "idnes.cz"
+      },
+      "J": {
+        "otazka": "Česká kávová značka s červeným nápisem.",
+        "odpoved": "Jihlavanka",
+        "logo": "jihlavanka.cz"
+      },
+      "K": {
+        "otazka": "Český nápoj s hnědým nápisem a lístkem.",
+        "odpoved": "Kofola",
+        "logo": "kofola.cz"
+      },
+      "L": {
+        "otazka": "Česká online lékárna se zeleným křížem.",
+        "odpoved": "Lékárna.cz",
+        "logo": "lekarna.cz"
+      },
+      "M": {
+        "otazka": "Česká mlékárna s modrým nápisem.",
+        "odpoved": "Madeta",
+        "logo": "madeta.cz"
+      },
+      "N": {
+        "otazka": "Český e-shop s kosmetikou a černým nápisem.",
+        "odpoved": "Notino",
+        "logo": "notino.cz"
+      },
+      "O": {
+        "otazka": "Mobilní operátor s modrou bublinou v logu.",
+        "odpoved": "O2",
+        "logo": "o2.cz"
+      },
+      "P": {
+        "otazka": "Česká značka tvarohových dezertů s kočkou.",
+        "odpoved": "Pribina",
+        "logo": "pribina.cz"
+      },
+      "R": {
+        "otazka": "Český online supermarket se zeleným nápisem.",
+        "odpoved": "Rohlík",
+        "logo": "rohlik.cz"
+      },
+      "S": {
+        "otazka": "Český internetový portál s červeným písmenem S.",
+        "odpoved": "Seznam.cz",
+        "logo": "seznam.cz"
+      },
+      "T": {
+        "otazka": "Drogerie s růžovým nápisem.",
+        "odpoved": "Teta drogerie",
+        "logo": "tetadrogerie.cz"
+      },
+      "U": {
+        "otazka": "Značka salátů a šťáv se zeleným nápisem.",
+        "odpoved": "UGO",
+        "logo": "ugo.cz"
+      },
+      "V": {
+        "otazka": "České pivo s kozlem držícím půllitr.",
+        "odpoved": "Velkopopovický Kozel",
+        "logo": "kozel.cz"
+      },
+      "Z": {
+        "otazka": "Česká doručovací služba s červeným balíčkem v logu.",
+        "odpoved": "Zásilkovna",
+        "logo": "zasilkovna.cz"
+      },
+      "Ž": {
+        "otazka": "Síť malých prodejen se zeleným nápisem.",
+        "odpoved": "Žabka",
+        "logo": "zabka.cz"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga českých značek 2",
+    "otazky": {
+      "A": {
+        "otazka": "Česká antivirová firma s oranžovým znakem.",
+        "odpoved": "Avast",
+        "logo": "avast.com"
+      },
+      "B": {
+        "otazka": "Supermarket se žlutým nápisem na červeném pozadí.",
+        "odpoved": "Billa",
+        "logo": "billa.cz"
+      },
+      "C": {
+        "otazka": "Úvěrová společnost se zeleným nápisem.",
+        "odpoved": "Cetelem",
+        "logo": "cetelem.cz"
+      },
+      "D": {
+        "otazka": "Rozvoz jídla s červeným nápisem.",
+        "odpoved": "Dáme jídlo",
+        "logo": "damejidlo.cz"
+      },
+      "E": {
+        "otazka": "Energetická společnost s červeným nápisem.",
+        "odpoved": "E.ON",
+        "logo": "eon.cz"
+      },
+      "F": {
+        "otazka": "Sázková kancelář se žlutým písmenem F.",
+        "odpoved": "Fortuna",
+        "logo": "ifortuna.cz"
+      },
+      "G": {
+        "otazka": "Hypermarket s červeným nápisem.",
+        "odpoved": "Globus",
+        "logo": "globus.cz"
+      },
+      "H": {
+        "otazka": "Potravinový řetězec se zelenou hruškou v logu.",
+        "odpoved": "Hruška",
+        "logo": "hruska.cz"
+      },
+      "CH": {
+        "otazka": "Značka brambůrků s červeným nápisem.",
+        "odpoved": "Chio",
+        "logo": "chio.cz"
+      },
+      "I": {
+        "otazka": "Česká televize s růžovým nápisem.",
+        "odpoved": "iPrima",
+        "logo": "iprima.cz"
+      },
+      "J": {
+        "otazka": "Banka s modrým nápisem ze dvou písmen spojených znaménkem.",
+        "odpoved": "J&T Banka",
+        "logo": "jtbank.cz"
+      },
+      "K": {
+        "otazka": "Česká banka s modro-červeným čtvercovým znakem.",
+        "odpoved": "Komerční banka",
+        "logo": "kb.cz"
+      },
+      "L": {
+        "otazka": "Supermarket s modrým kruhem, žlutým nápisem a červeným okrajem.",
+        "odpoved": "Lidl",
+        "logo": "lidl.cz"
+      },
+      "M": {
+        "otazka": "Česká minerální voda s orlem v logu.",
+        "odpoved": "Mattoni",
+        "logo": "mattoni.cz"
+      },
+      "N": {
+        "otazka": "Český zpravodajský web s červeným nápisem.",
+        "odpoved": "Novinky.cz",
+        "logo": "novinky.cz"
+      },
+      "O": {
+        "otazka": "Benzínky s červeným orlem v logu.",
+        "odpoved": "Orlen",
+        "logo": "orlen.cz"
+      },
+      "P": {
+        "otazka": "Supermarket s červeným nápisem na žlutém pozadí.",
+        "odpoved": "Penny",
+        "logo": "penny.cz"
+      },
+      "R": {
+        "otazka": "Dopravce vlaků a autobusů se žlutým nápisem.",
+        "odpoved": "RegioJet",
+        "logo": "regiojet.cz"
+      },
+      "S": {
+        "otazka": "Česká loterijní společnost s modrým nápisem.",
+        "odpoved": "Sazka",
+        "logo": "sazka.cz"
+      },
+      "T": {
+        "otazka": "Supermarket s modrým nápisem a červenými čárkami pod písmeny.",
+        "odpoved": "Tesco",
+        "logo": "tesco.cz"
+      },
+      "U": {
+        "otazka": "Banka s červeným kruhovým znakem.",
+        "odpoved": "UniCredit Bank",
+        "logo": "unicreditbank.cz"
+      },
+      "V": {
+        "otazka": "Mobilní operátor s červenou kapkou v kruhu.",
+        "odpoved": "Vodafone",
+        "logo": "vodafone.cz"
+      },
+      "W": {
+        "otazka": "Stavební spořitelna s modrým nápisem.",
+        "odpoved": "Wüstenrot",
+        "logo": "wuestenrot.cz"
+      },
+      "Z": {
+        "otazka": "Výrobce léků s modrým nápisem.",
+        "odpoved": "Zentiva",
+        "logo": "zentiva.cz"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga světových značek 1",
+    "otazky": {
+      "A": {
+        "otazka": "Značka telefonů s nakousnutým jablkem.",
+        "odpoved": "Apple",
+        "logo": "apple.com"
+      },
+      "B": {
+        "otazka": "Restaurace s nápisem mezi dvěma půlkami housky.",
+        "odpoved": "Burger King",
+        "logo": "burgerking.com"
+      },
+      "C": {
+        "otazka": "Nápoj s bílým psacím nápisem na červeném pozadí.",
+        "odpoved": "Coca-Cola",
+        "logo": "coca-cola.com"
+      },
+      "D": {
+        "otazka": "Filmové studio s hradem a psacím písmenem D.",
+        "odpoved": "Disney",
+        "logo": "disney.com"
+      },
+      "E": {
+        "otazka": "Internetové tržiště s barevnými písmeny.",
+        "odpoved": "eBay",
+        "logo": "ebay.com"
+      },
+      "F": {
+        "otazka": "Sociální síť s bílým písmenem f v modrém kruhu.",
+        "odpoved": "Facebook",
+        "logo": "facebook.com"
+      },
+      "G": {
+        "otazka": "Vyhledávač s barevnými písmeny.",
+        "odpoved": "Google",
+        "logo": "google.com"
+      },
+      "H": {
+        "otazka": "Pivo s červenou hvězdou a zeleným nápisem.",
+        "odpoved": "Heineken",
+        "logo": "heineken.com"
+      },
+      "CH": {
+        "otazka": "Módní značka se dvěma propletenými písmeny C zády k sobě.",
+        "odpoved": "Chanel",
+        "logo": "chanel.com"
+      },
+      "I": {
+        "otazka": "Obchod s nábytkem se žlutým nápisem na modrém pozadí.",
+        "odpoved": "IKEA",
+        "logo": "ikea.com"
+      },
+      "J": {
+        "otazka": "Zdravotnická firma s červeným psacím nápisem.",
+        "odpoved": "Johnson & Johnson",
+        "logo": "jnj.com"
+      },
+      "K": {
+        "otazka": "Restaurace s plukovníkem s bradkou a motýlkem.",
+        "odpoved": "KFC",
+        "logo": "kfc.com"
+      },
+      "L": {
+        "otazka": "Stavebnice s bílým nápisem v červeném čtverci.",
+        "odpoved": "LEGO",
+        "logo": "lego.com"
+      },
+      "M": {
+        "otazka": "Platební karta se dvěma překrývajícími se kruhy.",
+        "odpoved": "Mastercard",
+        "logo": "mastercard.com"
+      },
+      "N": {
+        "otazka": "Sportovní značka se zakřiveným háčkem.",
+        "odpoved": "Nike",
+        "logo": "nike.com"
+      },
+      "O": {
+        "otazka": "Softwarová firma s červeným nápisem.",
+        "odpoved": "Oracle",
+        "logo": "oracle.com"
+      },
+      "P": {
+        "otazka": "Nápoj s kruhem, nahoře červeným a dole modrým.",
+        "odpoved": "Pepsi",
+        "logo": "pepsi.com"
+      },
+      "Q": {
+        "otazka": "Web s otázkami a odpověďmi s červeným nápisem.",
+        "odpoved": "Quora",
+        "logo": "quora.com"
+      },
+      "R": {
+        "otazka": "Energetický nápoj se dvěma červenými býky proti sobě.",
+        "odpoved": "Red Bull",
+        "logo": "redbull.com"
+      },
+      "S": {
+        "otazka": "Benzínky se žlutočervenou mušlí.",
+        "odpoved": "Shell",
+        "logo": "shell.com"
+      },
+      "T": {
+        "otazka": "Aplikace s notkou s barevným posunem.",
+        "odpoved": "TikTok",
+        "logo": "tiktok.com"
+      },
+      "U": {
+        "otazka": "Výrobce potravin a drogerie s modrým písmenem U z malých obrázků.",
+        "odpoved": "Unilever",
+        "logo": "unilever.com"
+      },
+      "V": {
+        "otazka": "Platební karta s modrým nápisem.",
+        "odpoved": "Visa",
+        "logo": "visa.com"
+      },
+      "W": {
+        "otazka": "Internetová encyklopedie s nedokončenou koulí z dílků puzzle.",
+        "odpoved": "Wikipedia",
+        "logo": "wikipedia.org"
+      },
+      "X": {
+        "otazka": "Herní konzole se zelenou koulí s písmenem X.",
+        "odpoved": "Xbox",
+        "logo": "xbox.com"
+      },
+      "Y": {
+        "otazka": "Videoportál s červeným obdélníkem a bílým trojúhelníkem.",
+        "odpoved": "YouTube",
+        "logo": "youtube.com"
+      },
+      "Z": {
+        "otazka": "Módní značka s černým nápisem s propletenými písmeny.",
+        "odpoved": "Zara",
+        "logo": "zara.com"
+      }
+    }
+  },
+  {
+    "tema": "Loga",
+    "nazev": "Loga světových značek 2",
+    "otazky": {
+      "A": {
+        "otazka": "Sportovní značka se třemi pruhy.",
+        "odpoved": "Adidas",
+        "logo": "adidas.com"
+      },
+      "B": {
+        "otazka": "Výrobce nářadí s kruhovým znakem.",
+        "odpoved": "Bosch",
+        "logo": "bosch.com"
+      },
+      "C": {
+        "otazka": "Výrobce fotoaparátů s červeným nápisem.",
+        "odpoved": "Canon",
+        "logo": "canon.com"
+      },
+      "D": {
+        "otazka": "Výrobce jogurtů s modrým nápisem a červenou hvězdou.",
+        "odpoved": "Danone",
+        "logo": "danone.com"
+      },
+      "E": {
+        "otazka": "Telekomunikační firma se třemi šikmými pruhy.",
+        "odpoved": "Ericsson",
+        "logo": "ericsson.com"
+      },
+      "F": {
+        "otazka": "Doručovací služba s fialovo-oranžovým nápisem a šipkou mezi písmeny.",
+        "odpoved": "FedEx",
+        "logo": "fedex.com"
+      },
+      "G": {
+        "otazka": "Značka žiletek s modrým nápisem.",
+        "odpoved": "Gillette",
+        "logo": "gillette.com"
+      },
+      "H": {
+        "otazka": "Výrobce telefonů s červeným vějířem v logu.",
+        "odpoved": "Huawei",
+        "logo": "huawei.com"
+      },
+      "CH": {
+        "otazka": "Energetická firma s modro-červeným lomeným pruhem.",
+        "odpoved": "Chevron",
+        "logo": "chevron.com"
+      },
+      "I": {
+        "otazka": "Aplikace s fotoaparátem v barevném rámečku.",
+        "odpoved": "Instagram",
+        "logo": "instagram.com"
+      },
+      "J": {
+        "otazka": "Výrobce reproduktorů s oranžovým nápisem.",
+        "odpoved": "JBL",
+        "logo": "jbl.com"
+      },
+      "K": {
+        "otazka": "Značka fotoaparátů a filmů s červeným nápisem na žlutém pozadí.",
+        "odpoved": "Kodak",
+        "logo": "kodak.com"
+      },
+      "L": {
+        "otazka": "Výrobce elektroniky s kruhem, ve kterém je obličej z písmen.",
+        "odpoved": "LG",
+        "logo": "lg.com"
+      },
+      "M": {
+        "otazka": "Softwarová firma se čtyřmi barevnými čtverci.",
+        "odpoved": "Microsoft",
+        "logo": "microsoft.com"
+      },
+      "N": {
+        "otazka": "Streamovací služba s červeným písmenem N na černém pozadí.",
+        "odpoved": "Netflix",
+        "logo": "netflix.com"
+      },
+      "O": {
+        "otazka": "Sušenky s modrým oválem a bílým nápisem.",
+        "odpoved": "Oreo",
+        "logo": "oreo.com"
+      },
+      "P": {
+        "otazka": "Sportovní značka se skákající pumou.",
+        "odpoved": "Puma",
+        "logo": "puma.com"
+      },
+      "Q": {
+        "otazka": "Učební aplikace s modrým nápisem.",
+        "odpoved": "Quizlet",
+        "logo": "quizlet.com"
+      },
+      "R": {
+        "otazka": "Značka hodinek se zlatou korunkou.",
+        "odpoved": "Rolex",
+        "logo": "rolex.com"
+      },
+      "S": {
+        "otazka": "Hudební služba se zeleným kruhem a třemi černými oblouky.",
+        "odpoved": "Spotify",
+        "logo": "spotify.com"
+      },
+      "T": {
+        "otazka": "Americký obchodní řetězec s červeným terčem.",
+        "odpoved": "Target",
+        "logo": "target.com"
+      },
+      "U": {
+        "otazka": "Služba pro objednání jízdy s černým nápisem.",
+        "odpoved": "Uber",
+        "logo": "uber.com"
+      },
+      "V": {
+        "otazka": "Značka bot s nápisem s prodlouženou čárou nahoře.",
+        "odpoved": "Vans",
+        "logo": "vans.com"
+      },
+      "W": {
+        "otazka": "Aplikace na zprávy se zelenou bublinou a telefonem.",
+        "odpoved": "WhatsApp",
+        "logo": "whatsapp.com"
+      },
+      "X": {
+        "otazka": "Výrobce tiskáren s červeným písmenem X.",
+        "odpoved": "Xerox",
+        "logo": "xerox.com"
+      },
+      "Y": {
+        "otazka": "Internetový portál s fialovým nápisem a vykřičníkem.",
+        "odpoved": "Yahoo",
+        "logo": "yahoo.com"
+      },
+      "Z": {
+        "otazka": "Aplikace na videohovory s modrou kamerou.",
+        "odpoved": "Zoom",
+        "logo": "zoom.com"
+      }
+    }
   }
+];
+
+// Ano/ne otázky pro šedá pole (vybírají se náhodně)
+const ANO_NE = [
+  [
+    "Je Slunce hvězda?",
+    "Ano"
+  ],
+  [
+    "Je Země plochá?",
+    "Ne"
+  ],
+  [
+    "Má pavouk osm nohou?",
+    "Ano"
+  ],
+  [
+    "Má hmyz osm nohou?",
+    "Ne"
+  ],
+  [
+    "Je Praha hlavní město Česka?",
+    "Ano"
+  ],
+  [
+    "Je Paříž hlavní město Itálie?",
+    "Ne"
+  ],
+  [
+    "Vře voda za běžného tlaku při 100 stupních Celsia?",
+    "Ano"
+  ],
+  [
+    "Je žralok savec?",
+    "Ne"
+  ],
+  [
+    "Je velryba savec?",
+    "Ano"
+  ],
+  [
+    "Má čtverec pět stran?",
+    "Ne"
+  ],
+  [
+    "Má trojúhelník tři strany?",
+    "Ano"
+  ],
+  [
+    "Je Mars blíže Slunci než Země?",
+    "Ne"
+  ],
+  [
+    "Je Měsíc přirozenou družicí Země?",
+    "Ano"
+  ],
+  [
+    "Dýchají lidé žábrami?",
+    "Ne"
+  ],
+  [
+    "Dýchají ryby žábrami?",
+    "Ano"
+  ],
+  [
+    "Je pára pevné skupenství vody?",
+    "Ne"
+  ],
+  [
+    "Je led pevné skupenství vody?",
+    "Ano"
+  ],
+  [
+    "Je tučňák savec?",
+    "Ne"
+  ],
+  [
+    "Má dospělý člověk obvykle 32 zubů?",
+    "Ano"
+  ],
+  [
+    "Má pavouk šest nohou?",
+    "Ne"
+  ],
+  [
+    "Je Austrálie zároveň kontinent i stát?",
+    "Ano"
+  ],
+  [
+    "Je Atlantský oceán nejmenší oceán na Zemi?",
+    "Ne"
+  ],
+  [
+    "Obíhá Země kolem Slunce?",
+    "Ano"
+  ],
+  [
+    "Svítí Měsíc vlastním světlem?",
+    "Ne"
+  ],
+  [
+    "Je zlato chemický prvek?",
+    "Ano"
+  ],
+  [
+    "Je železo za pokojové teploty plyn?",
+    "Ne"
+  ],
+  [
+    "Má fotbalový tým na hřišti 11 hráčů?",
+    "Ano"
+  ],
+  [
+    "Hraje se lední hokej s míčem?",
+    "Ne"
+  ],
+  [
+    "Je mrkev kořenová zelenina?",
+    "Ano"
+  ],
+  [
+    "Je brambor ovoce?",
+    "Ne"
+  ],
+  [
+    "Narodil se Karel IV. ve 14. století?",
+    "Ano"
+  ],
+  [
+    "Žil Jan Hus ve 20. století?",
+    "Ne"
+  ],
+  [
+    "Je Nil řeka v Africe?",
+    "Ano"
+  ],
+  [
+    "Teče Vltava přes Brno?",
+    "Ne"
+  ],
+  [
+    "Má kytara obvykle šest strun?",
+    "Ano"
+  ],
+  [
+    "Mají housle deset strun?",
+    "Ne"
+  ],
+  [
+    "Je kyslík potřebný k hoření?",
+    "Ano"
+  ],
+  [
+    "Tvoří kyslík většinu vzduchu?",
+    "Ne"
+  ],
+  [
+    "Je Sněžka nejvyšší hora Česka?",
+    "Ano"
+  ],
+  [
+    "Je Říp nejvyšší hora Česka?",
+    "Ne"
+  ],
+  [
+    "Jsou netopýři savci?",
+    "Ano"
+  ],
+  [
+    "Jsou žáby savci?",
+    "Ne"
+  ],
+  [
+    "Je diamant tvořen uhlíkem?",
+    "Ano"
+  ],
+  [
+    "Je olovo lehčí než hliník?",
+    "Ne"
+  ],
+  [
+    "Má přestupný rok 366 dní?",
+    "Ano"
+  ],
+  [
+    "Má únor vždy 30 dní?",
+    "Ne"
+  ],
+  [
+    "Připomíná tvar Itálie botu?",
+    "Ano"
+  ],
+  [
+    "Leží Španělsko v Asii?",
+    "Ne"
+  ],
+  [
+    "Umí tučňáci plavat?",
+    "Ano"
+  ],
+  [
+    "Umí pštrosi létat?",
+    "Ne"
+  ]
 ];
