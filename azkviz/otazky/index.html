@@ -362,14 +362,66 @@
       }
       .back-link { color: var(--ink); opacity: .85; font-weight: 700; text-decoration: none; }
       .back-link:hover { opacity: 1; text-decoration: underline; }
+
+      /* ---------- úvodní výběr sady ---------- */
+      .start-screen {
+        position: fixed; inset: 0; z-index: 40; overflow-y: auto;
+        background:
+          radial-gradient(circle at 50% -12%, rgba(255, 198, 26, .32), transparent 55%),
+          linear-gradient(170deg, var(--board-2), var(--board));
+        display: flex; flex-direction: column; align-items: center;
+        padding: 28px 16px 40px; gap: 18px;
+      }
+      .start-screen[hidden] { display: none; }
+      .start-screen h1 { margin: 0; font-size: clamp(1.8rem, 6vw, 2.6rem); text-align: center; }
+      .start-screen .podtitul { margin: 0; opacity: .85; font-weight: 700; text-align: center; }
+      .mix-btn {
+        font: inherit; font-weight: 800; font-size: 1.25rem; color: #4a3400;
+        background: linear-gradient(160deg, #ffe066, var(--gold));
+        border: 3px solid rgba(255,255,255,.5); border-radius: 999px;
+        padding: 14px 34px; cursor: pointer;
+        box-shadow: 0 10px 24px rgba(0,0,0,.4);
+      }
+      .mix-btn:hover { transform: scale(1.04); }
+      .tema-blok { width: min(880px, 100%); }
+      .tema-blok h2 { margin: 10px 0 8px; font-size: 1.25rem; }
+      .sady-rada { display: flex; flex-wrap: wrap; gap: 10px; }
+      .sada-btn {
+        font: inherit; font-weight: 700; color: var(--ink);
+        background: rgba(255,255,255,.12);
+        border: 2px solid rgba(255,255,255,.35); border-radius: 999px;
+        padding: 10px 20px; cursor: pointer;
+      }
+      .sada-btn:hover { background: rgba(255,255,255,.25); border-color: var(--gold); }
+      .qflag {
+        display: block; margin: 10px auto 4px; max-width: min(320px, 80%);
+        border-radius: 10px; border: 3px solid rgba(255,255,255,.4);
+        box-shadow: 0 8px 20px rgba(0,0,0,.4);
+      }
+      .qflag[hidden] { display: none; }
+      .nova-hra-btn {
+        font: inherit; font-weight: 800; color: var(--ink);
+        background: rgba(255,255,255,.12);
+        border: 2px solid rgba(255,255,255,.35); border-radius: 999px;
+        padding: 8px 18px; cursor: pointer;
+      }
+      .nova-hra-btn:hover { background: rgba(255,255,255,.25); }
     </style>
   </head>
   <body>
 
+    <div class="start-screen" id="startScreen">
+      <h1>🔺 AZ kvíz s otázkami</h1>
+      <p class="podtitul">Vyberte si sadu otázek pro novou hru</p>
+      <button type="button" class="mix-btn" id="mixBtn">🎲 Mix ze všech sad</button>
+      <div id="temataSeznam"></div>
+      <a class="back-link" href="../">← Zpět na rozcestník AZ kvíz</a>
+    </div>
+
     <div class="sada-bar">
       <a class="back-link" href="../">← AZ kvíz</a>
-      <label for="sadaSelect">Sada otázek:</label>
-      <select id="sadaSelect" aria-label="Sada otázek"></select>
+      <strong id="aktualniSadaNazev"></strong>
+      <button type="button" class="nova-hra-btn" id="novaHraBtn">Nová hra / jiná sada</button>
     </div>
     <main class="board" aria-label="Pyramida A až Ž">
       <div class="confetti" id="confetti" aria-hidden="true"></div>
@@ -402,6 +454,7 @@
         <button type="button" class="qclose" id="qClose" aria-label="Zavřít otázku">✕</button>
         <div class="qletter" id="qLetter" data-state="0" aria-hidden="true">A</div>
         <p class="qlabel" id="qLabel">Otázka na písmeno A</p>
+        <img class="qflag" id="qFlag" alt="Vlajka" hidden>
         <h2 class="qtext" id="qText"></h2>
         <p class="qanswer" id="qAnswer" hidden>
           <span class="qanswer-label">Odpověď:</span> <span id="qAnswerText"></span>
@@ -431,31 +484,79 @@
         // aby si je Lenka mohla sama doplňovat a editovat.
         // Každá sada: { nazev: "...", otazky: { "A": {otazka, odpoved}, ... } }
         // Případně i anoNe: [[otázka, odpověď], ...] pro šedá políčka.
-        var sadaSelect = document.getElementById("sadaSelect");
+        var startScreen = document.getElementById("startScreen");
+        var temataSeznam = document.getElementById("temataSeznam");
+        var aktualniSadaNazev = document.getElementById("aktualniSadaNazev");
         var aktualniSada = 0;
         var QUESTIONS = {};
+        function naplnOtazky(otazky) {
+          QUESTIONS = {};
+          Object.keys(otazky || {}).forEach(function (pismeno) {
+            var q = otazky[pismeno];
+            QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null];
+          });
+        }
         function nactiSadu(i) {
           aktualniSada = i;
           var sada = (typeof SADY !== "undefined" && SADY[i]) ? SADY[i] : { otazky: {} };
-          QUESTIONS = {};
-          Object.keys(sada.otazky || {}).forEach(function (pismeno) {
-            var q = sada.otazky[pismeno];
-            QUESTIONS[pismeno] = [q.otazka, q.odpoved];
-          });
+          naplnOtazky(sada.otazky);
           if (sada.anoNe && sada.anoNe.length) YES_NO = sada.anoNe;
           yesNoIndex = 0;
+          aktualniSadaNazev.textContent = sada.nazev || "";
+        }
+        function nactiMix() {
+          // pro každé písmeno náhodná otázka z některé sady
+          var otazky = {};
+          LETTERS.forEach(function (pismeno) {
+            var kandidati = [];
+            SADY.forEach(function (sada) {
+              if (sada.otazky && sada.otazky[pismeno]) kandidati.push(sada.otazky[pismeno]);
+            });
+            if (kandidati.length) {
+              otazky[pismeno] = kandidati[Math.floor(Math.random() * kandidati.length)];
+            }
+          });
+          naplnOtazky(otazky);
+          yesNoIndex = 0;
+          aktualniSadaNazev.textContent = "🎲 Mix ze všech sad";
+        }
+        function startHry() {
+          startScreen.hidden = true;
+          resetGame();
         }
         if (typeof SADY !== "undefined") {
+          var temata = [];
           SADY.forEach(function (sada, i) {
-            var opt = document.createElement("option");
-            opt.value = i;
-            opt.textContent = sada.nazev || ("Sada " + (i + 1));
-            sadaSelect.appendChild(opt);
+            var tema = sada.tema || "Ostatní";
+            var blok = temata.filter(function (t) { return t.nazev === tema; })[0];
+            if (!blok) { blok = { nazev: tema, sady: [] }; temata.push(blok); }
+            blok.sady.push(i);
+          });
+          temata.forEach(function (blok) {
+            var div = document.createElement("div");
+            div.className = "tema-blok";
+            var h2 = document.createElement("h2");
+            h2.textContent = blok.nazev;
+            div.appendChild(h2);
+            var rada = document.createElement("div");
+            rada.className = "sady-rada";
+            blok.sady.forEach(function (i) {
+              var btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "sada-btn";
+              btn.textContent = SADY[i].nazev || ("Sada " + (i + 1));
+              btn.addEventListener("click", function () { nactiSadu(i); startHry(); });
+              rada.appendChild(btn);
+            });
+            div.appendChild(rada);
+            temataSeznam.appendChild(div);
           });
         }
-        sadaSelect.addEventListener("change", function () {
-          nactiSadu(parseInt(sadaSelect.value, 10));
-          resetGame();
+        document.getElementById("mixBtn").addEventListener("click", function () {
+          nactiMix(); startHry();
+        });
+        document.getElementById("novaHraBtn").addEventListener("click", function () {
+          startScreen.hidden = false;
         });
 
         // náhradní otázky ano/ne pro šedá políčka, berou se postupně bez opakování
@@ -496,6 +597,7 @@
         var qLetter = document.getElementById("qLetter");
         var qLabel = document.getElementById("qLabel");
         var qText = document.getElementById("qText");
+        var qFlag = document.getElementById("qFlag");
         var qAnswer = document.getElementById("qAnswer");
         var qAnswerText = document.getElementById("qAnswerText");
         var qReveal = document.getElementById("qReveal");
@@ -637,6 +739,7 @@
           qLetter.textContent = letter;
           qLetter.dataset.state = String(state[i]);
           qAnswer.hidden = true;
+          qFlag.hidden = true;
           qVerdicts.hidden = true;
           qErase.hidden = true;
           qReveal.hidden = false;
@@ -658,8 +761,13 @@
           } else {
             openKind = "letter";
             qLabel.textContent = "Otázka na písmeno " + letter;
-            qText.textContent = QUESTIONS[letter][0];
-            qAnswerText.textContent = QUESTIONS[letter][1];
+            var q = QUESTIONS[letter] || ["Pro tohle písmeno v sadě není otázka. Políčko můžete obarvit ručně.", ""];
+            qText.textContent = q[0];
+            qAnswerText.textContent = q[1];
+            if (q[2]) {
+              qFlag.src = "https://flagcdn.com/w320/" + q[2] + ".png";
+              qFlag.hidden = false;
+            }
           }
 
           // předvybraná barva z ovládání pod pyramidou se na kartě zvýrazní
