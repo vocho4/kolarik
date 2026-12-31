@@ -15,206 +15,46 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: max(10px, env(safe-area-inset-top)) 10px max(14px, env(safe-area-inset-bottom));
-    gap: 10px;
+    justify-content: center;
+    padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+    gap: 28px;
   }
-  h1 { margin: 2px 0 0; font-size: clamp(24px, 5vw, 40px); letter-spacing: .04em; }
-  .sub { opacity: .85; font-size: clamp(13px, 2.6vw, 17px); text-align: center; }
-  .controls {
-    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;
+  h1 { margin: 0; font-size: clamp(36px, 8vw, 64px); letter-spacing: .04em; text-align: center; }
+  .cards {
+    display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;
     width: min(760px, 100%);
   }
-  .controls button {
-    border: 3px solid transparent; border-radius: 999px; cursor: pointer;
-    padding: 10px 18px; font-size: clamp(15px, 3.4vw, 19px); font-weight: 700; color: #fff;
-    min-height: 48px; touch-action: manipulation;
+  .card {
+    flex: 1 1 280px;
+    display: block;
+    background: rgba(255,255,255,.08);
+    border: 2px solid rgba(255,255,255,.25);
+    border-radius: 20px;
+    padding: 28px 24px;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    transition: background .15s ease, transform .15s ease;
   }
-  .controls button.active { border-color: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,.35); transform: scale(1.05); }
-  .b-blue { background: #2563eb; } .b-red { background: #dc2626; }
-  .b-grey { background: #6b7280; } .b-erase { background: #374151; }
-  .b-reset { background: transparent; border-color: rgba(255,255,255,.6) !important; }
-  #status { min-height: 1.5em; font-size: clamp(17px, 4vw, 24px); font-weight: 800; text-align: center; }
-  .board {
-    --cell: min(15.5vw, 15dvh, 120px);
-    display: flex; flex-direction: column; align-items: center;
-    gap: calc(var(--cell) * 0.015);
-    padding: 6px 0 2px;
-    user-select: none;
-  }
-  .row { display: flex; gap: calc(var(--cell) * 0.015); }
-  .row + .row { margin-top: calc(var(--cell) * -0.21); }
-  .cell {
-    width: var(--cell); height: calc(var(--cell) * 0.92);
-    border: none; cursor: pointer; touch-action: manipulation;
-    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-    background: #f8fafc; color: #16213e;
-    font-size: calc(var(--cell) * 0.42); font-weight: 900;
-    display: flex; align-items: center; justify-content: center;
-    transition: background .15s, transform .1s;
-  }
-  .cell:active { transform: scale(.94); }
-  .cell.blue { background: #2563eb; color: #fff; }
-  .cell.red { background: #dc2626; color: #fff; }
-  .cell.grey { background: #9ca3af; color: #374151; }
-  .overlay {
-    position: fixed; inset: 0; background: rgba(10,16,32,.72);
-    display: none; align-items: center; justify-content: center; z-index: 10;
-    padding: 16px;
-  }
-  .overlay.open { display: flex; }
-  .bigcell {
-    background: #f8fafc; color: #16213e; text-align: center;
-    width: min(88vw, 440px); max-height: 92dvh; overflow: auto;
-    border-radius: 28px; padding: 22px 18px 18px;
-    transform-origin: center;
-  }
-  .bigcell.zoom-in { animation: zoomIn .38s cubic-bezier(.2,1.4,.4,1) both; }
-  .bigcell.zoom-out { animation: zoomOut .38s ease-in both; }
-  @keyframes zoomIn { from { transform: scale(.25); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-  @keyframes zoomOut { from { transform: scale(1); opacity: 1; } to { transform: scale(.2); opacity: 0; } }
-  .bigletter {
-    width: min(52vw, 220px); height: min(48vw, 202px); margin: 0 auto 8px;
-    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-    background: #e2e8f0; display: flex; align-items: center; justify-content: center;
-    font-size: min(30vw, 128px); font-weight: 900;
-  }
-  .bigcell h2 { margin: 6px 0 14px; font-size: clamp(20px,5vw,28px); }
-  .bigcell .choices { display: grid; gap: 10px; }
-  .bigcell .choices button {
-    border: none; border-radius: 16px; cursor: pointer; color: #fff;
-    padding: 16px; font-size: clamp(17px,4.5vw,22px); font-weight: 800; min-height: 56px;
-    touch-action: manipulation;
-  }
-  .cell.winpath { transform: scale(1.14); z-index: 2; filter: brightness(1.25) saturate(1.3);
-    box-shadow: 0 0 22px 6px rgba(255,215,0,.85); animation: winPulse .7s ease-in-out infinite alternate; }
-  .cell.dim { opacity: .35; }
-  @keyframes winPulse { from { transform: scale(1.08); } to { transform: scale(1.2); } }
-  .cell.pop { animation: pop .45s ease; }
-  @keyframes pop { 0% { transform: scale(1.45); } 100% { transform: scale(1); } }
-  .legend { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; font-size: clamp(13px,3vw,16px); }
-  .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; margin-right: 6px; }
-  /* Landscape phones / wide screens: controls beside board */
-  @media (orientation: landscape) and (max-height: 560px) {
-    body { flex-direction: row; justify-content: center; gap: 22px; }
-    .side { display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: 300px; }
-    .board { --cell: min(13.5dvh, 11vw, 96px); }
-    h1 { font-size: 26px; }
-  }
-  @media (min-width: 900px) and (min-height: 700px) {
-    .board { --cell: min(11vw, 12.5dvh, 118px); }
-  }
+  .card:hover, .card:focus-visible { background: rgba(255,255,255,.16); transform: translateY(-2px); }
+  .card .icon { font-size: 44px; line-height: 1; display: block; margin-bottom: 14px; }
+  .card .title { font-size: clamp(22px, 4.5vw, 30px); font-weight: 800; display: block; }
+  .card .desc { opacity: .85; font-size: clamp(14px, 2.8vw, 17px); display: block; margin-top: 8px; }
 </style>
 </head>
 <body>
-  <div class="side">
-    <div class="controls">
-      <button class="b-reset" id="reset" aria-label="Reset" title="Reset">↺</button>
-    </div>
+  <h1>AZ kvíz</h1>
+  <div class="cards">
+    <a class="card" href="otazky/">
+      <span class="icon">❓</span>
+      <span class="title">AZ kvíz s otázkami</span>
+      <span class="desc">Pyramida s otázkou ke každému písmenu</span>
+    </a>
+    <a class="card" href="herni-pole/">
+      <span class="icon">🔺</span>
+      <span class="title">AZ kvíz herní pole</span>
+      <span class="desc">Jen pyramida, otázky si vymýšlíte sami</span>
+    </a>
   </div>
-  <main class="board" id="board" aria-label="Hrací pyramida AZ kvízu"></main>
-  <div id="status"></div>
-  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="bigTitle">
-    <div class="bigcell" id="bigcell">
-      <div class="bigletter" id="bigLetter">A</div>
-      <h2 id="bigTitle">Kdo vyhrál políčko A?</h2>
-      <div class="choices">
-        <button class="b-blue" data-result="blue">🔵 Vyhrál modrý</button>
-        <button class="b-red" data-result="red">🔴 Vyhrál červený</button>
-        <button class="b-grey" data-result="grey">⚪ Šedá — neuhodnuto</button>
-        <button class="b-erase" data-result="cancel">Zrušit</button>
-      </div>
-    </div>
-  </div>
-<script>
-  const rows = [["A"],["B","C"],["D","E","F"],["G","H","I","J"],["K","L","M","N","O"],["P","R","S","T","V","Z"]];
-  const board = document.getElementById('board');
-  const statusEl = document.getElementById('status');
-  const cells = {}; // "r,c" -> button
-  rows.forEach((letters, r) => {
-    const row = document.createElement('div'); row.className = 'row';
-    letters.forEach((letter, c) => {
-      const b = document.createElement('button');
-      b.className = 'cell'; b.textContent = letter; b.dataset.r = r; b.dataset.c = c;
-      b.setAttribute('aria-label', 'Políčko ' + letter);
-      b.addEventListener('click', () => pick(r, c));
-      cells[r + ',' + c] = b; row.appendChild(b);
-    });
-    board.appendChild(row);
-  });
-  let selected = null;
-  const overlay = document.getElementById('overlay');
-  const bigcell = document.getElementById('bigcell');
-  function pick(r, c) {
-    selected = [r, c];
-    const letter = cells[r + ',' + c].textContent;
-    document.getElementById('bigLetter').textContent = letter;
-    document.getElementById('bigTitle').textContent = 'Kdo vyhrál políčko ' + letter + '?';
-    overlay.classList.add('open');
-    bigcell.className = 'bigcell zoom-in';
-  }
-  document.querySelectorAll('[data-result]').forEach(btn => btn.addEventListener('click', () => {
-    const result = btn.dataset.result;
-    bigcell.className = 'bigcell zoom-out';
-    setTimeout(() => {
-      overlay.classList.remove('open');
-      if (result !== 'cancel' && selected) {
-        const [r, c] = selected;
-        const cell = cells[r + ',' + c];
-        cell.className = 'cell ' + result + ' pop';
-        const winPath = (result === 'blue' || result === 'red') ? checkWin(result) : null;
-        if (winPath) {
-          Object.entries(cells).forEach(([k, b]) => b.classList.toggle('dim', !winPath.includes(k)));
-          winPath.forEach(k => cells[k].classList.add('winpath'));
-          statusEl.textContent = result === 'blue' ? '🏆 Vyhrál modrý tým! 🔵' : '🏆 Vyhrál červený tým! 🔴';
-          fanfare();
-        } else {
-          statusEl.textContent = '';
-        }
-      }
-      selected = null;
-    }, 380);
-  }));
-  overlay.addEventListener('click', e => { if (e.target === overlay) document.querySelector('[data-result="cancel"]').click(); });
-  function neighbours(r, c) {
-    return [[r, c-1],[r, c+1],[r-1, c-1],[r-1, c],[r+1, c],[r+1, c+1]]
-      .filter(([rr, cc]) => cells[rr + ',' + cc]);
-  }
-  function checkWin(color) {
-    const seen = new Set();
-    for (const key of Object.keys(cells)) {
-      if (!cells[key].classList.contains(color) || seen.has(key)) continue;
-      // BFS one connected component, note which sides it touches
-      const stack = [key]; seen.add(key); const component = [key];
-      let left = false, right = false, bottom = false;
-      while (stack.length) {
-        const [r, c] = stack.pop().split(',').map(Number);
-        if (c === 0) left = true;
-        if (c === r) right = true;
-        if (r === rows.length - 1) bottom = true;
-        for (const [rr, cc] of neighbours(r, c)) {
-          const k = rr + ',' + cc;
-          if (!seen.has(k) && cells[k].classList.contains(color)) { seen.add(k); component.push(k); stack.push(k); }
-        }
-      }
-      if (left && right && bottom) return [...component];
-    }
-    return null;
-  }
-  function fanfare() {
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
-      notes.forEach((freq, i) => {
-        const o = ctx.createOscillator(), g = ctx.createGain();
-        o.type = 'triangle'; o.frequency.value = freq;
-        const t = ctx.currentTime + i * 0.16;
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(0.28, t + 0.03);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + (i === notes.length - 1 ? 0.9 : 0.22));
-        o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 1);
-      });
-    } catch (e) {}
-  }
-</script>
 </body>
 </html>

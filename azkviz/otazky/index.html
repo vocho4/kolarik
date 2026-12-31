@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>A-Z kvíz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --board: #0d153d;
+        --board-2: #1d2a6e;
+        --ink: #f4f6ff;
+        --team1: #2477ff;
+        --team1-dark: #1553c4;
+        --team2: #ff7a1a;
+        --team2-dark: #d95d05;
+        --grey: #77809a;
+        --grey-dark: #565f78;
+        --gold: #ffc61a;
+        --danger: #d92d4b;
+        --hex: min(13.2vw, 11.4dvh, 118px);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        font-family: "Baloo 2", system-ui, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 50% -12%, rgba(255, 198, 26, .32), transparent 55%),
+          radial-gradient(rgba(255, 255, 255, .13) 1.5px, transparent 1.6px) 0 0 / 26px 26px,
+          linear-gradient(170deg, var(--board-2), var(--board));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(10px, 2.4dvh, 22px);
+        padding: 16px 10px calc(16px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        overflow: hidden;
+      }
+      button { font: inherit; cursor: pointer; }
+      button:focus-visible {
+        outline: 4px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      /* ---------- ovládání: jen barevné prvky ---------- */
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: clamp(10px, 2.6vw, 18px);
+      }
+      .ctl {
+        position: relative;
+        width: clamp(46px, 8dvh, 58px);
+        height: clamp(46px, 8dvh, 58px);
+        border-radius: 50%;
+        border: 3px solid rgba(255, 255, 255, .35);
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: clamp(1.15rem, 3.4dvh, 1.5rem);
+        font-weight: 800;
+        color: #fff;
+        box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .22), 0 8px 18px rgba(0, 0, 0, .35);
+        transition: transform .12s, border-color .12s, box-shadow .12s;
+      }
+      .ctl[data-mode="1"] { background: linear-gradient(160deg, #5ea2ff, var(--team1) 55%, var(--team1-dark)); }
+      .ctl[data-mode="2"] { background: linear-gradient(160deg, #ffb066, var(--team2) 55%, var(--team2-dark)); }
+      .ctl[data-mode="3"] { background: repeating-linear-gradient(45deg, #8b94ad 0 8px, var(--grey) 8px 16px); }
+      .ctl[data-mode="erase"] { background: rgba(255, 255, 255, .1); color: var(--ink); }
+      .ctl[aria-pressed="true"] {
+        border-color: var(--gold);
+        transform: scale(1.16);
+        box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .22), 0 0 0 4px rgba(255, 198, 26, .35), 0 12px 24px rgba(0, 0, 0, .4);
+      }
+      .ctl .check {
+        position: absolute;
+        top: -9px;
+        right: -7px;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--gold);
+        color: #4a3400;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        font-size: .85rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, .3);
+      }
+      .ctl[aria-pressed="true"] .check { display: flex; }
+      .divider {
+        width: 3px;
+        align-self: stretch;
+        margin: 6px 2px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, .25);
+      }
+      #resetBtn { background: rgba(255, 255, 255, .1); color: var(--ink); }
+      #resetBtn.armed {
+        background: linear-gradient(160deg, #f04a68, var(--danger));
+        border-color: #fff;
+        transform: scale(1.16);
+      }
+
+      /* ---------- pyramida ---------- */
+      .board { position: relative; }
+      .pyramid { display: flex; flex-direction: column; align-items: center; }
+      .hex-row { display: flex; justify-content: center; gap: calc(var(--hex) * .07); }
+      .hex-row + .hex-row { margin-top: calc(var(--hex) * -.265); }
+      .hex {
+        width: var(--hex);
+        aspect-ratio: .866;
+        flex: none;
+        border: 0;
+        padding: 0;
+        clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+        background: linear-gradient(165deg, #ffffff, #f7f9ff 55%, #dbe4ff);
+        color: #1b2760;
+        font-weight: 800;
+        font-size: calc(var(--hex) * .42);
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform .12s, filter .12s;
+        position: relative;
+      }
+      .hex:hover { transform: scale(1.07); z-index: 3; }
+      .hex:focus-visible {
+        outline: none;
+        transform: scale(1.1);
+        z-index: 4;
+        filter: drop-shadow(0 0 8px var(--gold)) drop-shadow(0 0 3px var(--gold));
+      }
+      .hex[data-state="1"] { background: linear-gradient(165deg, #5ea2ff, var(--team1) 55%, var(--team1-dark)); color: #fff; text-shadow: 0 2px 4px rgba(0, 0, 0, .35); }
+      .hex[data-state="2"] { background: linear-gradient(165deg, #ffb066, var(--team2) 55%, var(--team2-dark)); color: #fff; text-shadow: 0 2px 4px rgba(0, 0, 0, .35); }
+      .hex[data-state="3"] {
+        background: repeating-linear-gradient(45deg, #8b94ad 0 9px, var(--grey) 9px 18px);
+        color: #eef1f9;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, .4);
+      }
+      .hex.pop { animation: pop .35s ease; }
+      @keyframes pop { 40% { transform: scale(1.22); } }
+
+      /* ---------- nápis o vítězi ---------- */
+      .win-banner {
+        display: none;
+        position: absolute;
+        left: 50%;
+        bottom: calc(var(--hex) * .18);
+        transform: translateX(-50%);
+        z-index: 6;
+        width: max-content;
+        max-width: 94vw;
+        text-align: center;
+        background: linear-gradient(160deg, #ffe066, var(--gold));
+        color: #4a3400;
+        border-radius: 999px;
+        padding: 12px 30px;
+        font-weight: 800;
+        font-size: clamp(1.2rem, 4.6vw, 2rem);
+        line-height: 1.2;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, .45);
+        pointer-events: none;
+      }
+      .win-banner.show { display: block; animation: banner-in .4s ease; }
+      @keyframes banner-in {
+        from { transform: translateX(-50%) translateY(18px) scale(.92); opacity: 0; }
+      }
+      .confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+      .confetti i {
+        position: absolute;
+        top: -14px;
+        width: 10px;
+        height: 15px;
+        border-radius: 3px;
+        animation: fall 2.6s ease-in forwards;
+      }
+      @keyframes fall { to { transform: translateY(88dvh) rotate(680deg); opacity: .15; } }
+
+      /* ---------- karta s otázkou ---------- */
+      [hidden] { display: none !important; }
+      .overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 12px calc(14px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: rgba(5, 8, 30, .74);
+        backdrop-filter: blur(3px);
+      }
+      .qcard {
+        position: relative;
+        width: min(94vw, 620px);
+        max-height: calc(100dvh - 28px);
+        overflow-y: auto;
+        background: linear-gradient(170deg, #ffffff, #eef2ff);
+        color: #1b2760;
+        border-radius: 28px;
+        padding: clamp(20px, 4.5vw, 34px);
+        text-align: center;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, .55);
+        animation: card-in .28s ease;
+      }
+      @keyframes card-in {
+        from { transform: translateY(22px) scale(.96); opacity: 0; }
+      }
+      .qclose {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 44px;
+        height: 44px;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(27, 39, 96, .09);
+        color: #1b2760;
+        font-size: 1.15rem;
+        font-weight: 800;
+        line-height: 1;
+      }
+      .qclose:hover { background: rgba(27, 39, 96, .18); }
+      .qletter {
+        width: 86px;
+        aspect-ratio: .866;
+        margin: 0 auto 10px;
+        clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+        background: linear-gradient(165deg, #ffe066, var(--gold));
+        color: #4a3400;
+        font-weight: 800;
+        font-size: 2.1rem;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .qletter[data-state="1"] { background: linear-gradient(165deg, #5ea2ff, var(--team1) 55%, var(--team1-dark)); color: #fff; text-shadow: 0 2px 4px rgba(0, 0, 0, .35); }
+      .qletter[data-state="2"] { background: linear-gradient(165deg, #ffb066, var(--team2) 55%, var(--team2-dark)); color: #fff; text-shadow: 0 2px 4px rgba(0, 0, 0, .35); }
+      .qletter[data-state="3"] { background: repeating-linear-gradient(45deg, #8b94ad 0 9px, var(--grey) 9px 18px); color: #eef1f9; text-shadow: 0 2px 4px rgba(0, 0, 0, .4); }
+      .qlabel {
+        margin: 0 0 6px;
+        font-weight: 700;
+        font-size: 1.02rem;
+        color: #5a6690;
+      }
+      .qtext {
+        margin: 0 0 20px;
+        font-weight: 800;
+        font-size: clamp(1.45rem, 5.4vw, 2.15rem);
+        line-height: 1.28;
+        text-wrap: balance;
+      }
+      .qanswer {
+        margin: 0 0 20px;
+        padding: 14px 18px;
+        border-radius: 18px;
+        background: #fff3c4;
+        font-size: clamp(1.25rem, 4.6vw, 1.7rem);
+        font-weight: 800;
+        line-height: 1.3;
+        animation: card-in .25s ease;
+      }
+      .qanswer .qanswer-label { color: #8a6d00; font-weight: 700; }
+      .qbtn {
+        border: 0;
+        border-radius: 999px;
+        padding: 14px 22px;
+        font-weight: 800;
+        font-size: 1.12rem;
+        line-height: 1.2;
+        color: #fff;
+        box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .22), 0 8px 18px rgba(27, 39, 96, .25);
+        transition: transform .12s;
+      }
+      .qbtn:hover { transform: scale(1.04); }
+      .qreveal {
+        width: 100%;
+        background: linear-gradient(160deg, #ffe066, var(--gold));
+        color: #4a3400;
+        font-size: 1.25rem;
+        padding: 16px 22px;
+      }
+      .qverdicts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .qverdicts .qbtn { flex: 1 1 130px; }
+      .qbtn[data-verdict="1"] { background: linear-gradient(160deg, #5ea2ff, var(--team1) 55%, var(--team1-dark)); }
+      .qbtn[data-verdict="2"] { background: linear-gradient(160deg, #ffb066, var(--team2) 55%, var(--team2-dark)); }
+      .qbtn[data-verdict="3"] { background: repeating-linear-gradient(45deg, #8b94ad 0 9px, var(--grey) 9px 18px); }
+      .qbtn.preselected {
+        box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .22), 0 0 0 4px var(--gold), 0 10px 22px rgba(27, 39, 96, .3);
+      }
+      .qerase {
+        margin-top: 12px;
+        width: 100%;
+        background: rgba(27, 39, 96, .09);
+        color: #1b2760;
+        box-shadow: none;
+      }
+      .qback {
+        margin-top: 16px;
+        border: 0;
+        background: none;
+        color: #5a6690;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 8px 14px;
+        border-radius: 999px;
+      }
+      .qback:hover { color: #1b2760; background: rgba(27, 39, 96, .08); }
+      @media (prefers-reduced-motion: reduce) {
+        .hex.pop, .confetti i, .win-banner.show, .qcard, .qanswer { animation: none; }
+      }
+
+      /* ---------- TV ---------- */
+      html[data-hatch-target="tv"] { --hex: min(13.2vw, 10.6dvh, 118px); }
+      html[data-hatch-target="tv"] body { padding: 27px 48px; }
+      html[data-hatch-target="tv"] button:focus-visible { outline-width: 5px; }
+      html[data-hatch-target="tv"] .hex:focus-visible { filter: drop-shadow(0 0 10px var(--gold)) drop-shadow(0 0 5px var(--gold)); }
+      html[data-hatch-target="tv"] .overlay { padding: 27px 48px; }
+      html[data-hatch-target="tv"] .qcard { max-height: calc(100dvh - 54px); }
+      html[data-hatch-target="tv"] .qbtn:focus-visible,
+      html[data-hatch-target="tv"] .qback:focus-visible,
+      html[data-hatch-target="tv"] .qclose:focus-visible { outline: 5px solid var(--gold); outline-offset: 3px; }
+
+      /* ---------- tisk šablony ---------- */
+      @media print {
+        body { background: #fff; padding: 0; }
+        .controls, .win-banner, .confetti, .overlay { display: none !important; }
+        :root { --hex: 92px; }
+        .hex {
+          background: #fff !important;
+          color: #000 !important;
+          text-shadow: none !important;
+          filter: drop-shadow(0 0 1.5px #000);
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+
+      /* ---------- výběr sady otázek ---------- */
+      .sada-bar {
+        display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+      }
+      .sada-bar label { font-weight: 800; font-size: 1.05rem; }
+      .sada-bar select {
+        font: inherit; font-weight: 700; color: #16213e;
+        border-radius: 999px; border: 3px solid rgba(255,255,255,.35);
+        padding: 8px 16px; cursor: pointer; max-width: 80vw;
+      }
+      .back-link { color: var(--ink); opacity: .85; font-weight: 700; text-decoration: none; }
+      .back-link:hover { opacity: 1; text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+
+    <div class="sada-bar">
+      <a class="back-link" href="../">← AZ kvíz</a>
+      <label for="sadaSelect">Sada otázek:</label>
+      <select id="sadaSelect" aria-label="Sada otázek"></select>
+    </div>
+    <main class="board" aria-label="Pyramida A až Ž">
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+      <div class="pyramid" id="pyramid"></div>
+      <div class="win-banner" id="winBanner" role="alert"></div>
+    </main>
+
+    <div class="controls" role="group" aria-label="Ovládání">
+      <button type="button" class="ctl" data-mode="1" aria-pressed="true" aria-label="Modrý" title="Modrý">
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button type="button" class="ctl" data-mode="2" aria-pressed="false" aria-label="Oranžový" title="Oranžový">
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button type="button" class="ctl" data-mode="3" aria-pressed="false" aria-label="Šedé – neuhodnuto" title="Šedé – neuhodnuto">
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button type="button" class="ctl" data-mode="erase" aria-pressed="false" aria-label="Mazat políčko" title="Mazat políčko">
+        <span aria-hidden="true">✕</span>
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <span class="divider" aria-hidden="true"></span>
+      <button type="button" class="ctl" id="resetBtn" aria-label="Reset hry" title="Reset hry">
+        <span aria-hidden="true">↻</span>
+      </button>
+    </div>
+
+    <div class="overlay" id="qOverlay" hidden>
+      <section class="qcard" role="dialog" aria-modal="true" aria-labelledby="qText">
+        <button type="button" class="qclose" id="qClose" aria-label="Zavřít otázku">✕</button>
+        <div class="qletter" id="qLetter" data-state="0" aria-hidden="true">A</div>
+        <p class="qlabel" id="qLabel">Otázka na písmeno A</p>
+        <h2 class="qtext" id="qText"></h2>
+        <p class="qanswer" id="qAnswer" hidden>
+          <span class="qanswer-label">Odpověď:</span> <span id="qAnswerText"></span>
+        </p>
+        <button type="button" class="qbtn qreveal" id="qReveal">Zobrazit odpověď</button>
+        <div class="qverdicts" id="qVerdicts" hidden>
+          <button type="button" class="qbtn" data-verdict="1">Modrý</button>
+          <button type="button" class="qbtn" data-verdict="2">Oranžový</button>
+          <button type="button" class="qbtn" data-verdict="3" id="qGreyBtn">Šedé</button>
+        </div>
+        <button type="button" class="qbtn qerase" id="qErase" hidden>Vymazat políčko</button>
+        <button type="button" class="qback" id="qBack">← Zpět k pyramidě</button>
+      </section>
+    </div>
+
+    <script src="otazky.js"></script>
+    <script>
+      (function () {
+        "use strict";
+
+        var LETTERS = ["A", "B", "C", "D", "E", "F", "G", "H", "CH", "I", "J", "K", "L", "M",
+          "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "Ž"];
+        var ROWS = [1, 2, 3, 4, 5, 6, 7];
+        var STATE_NAMES = { 0: "volné", 1: "modré", 2: "oranžové", 3: "šedé, neuhodnuto" };
+
+        // Otázky jsou v samostatném souboru otazky.js (proměnná SADY),
+        // aby si je Lenka mohla sama doplňovat a editovat.
+        // Každá sada: { nazev: "...", otazky: { "A": {otazka, odpoved}, ... } }
+        // Případně i anoNe: [[otázka, odpověď], ...] pro šedá políčka.
+        var sadaSelect = document.getElementById("sadaSelect");
+        var aktualniSada = 0;
+        var QUESTIONS = {};
+        function nactiSadu(i) {
+          aktualniSada = i;
+          var sada = (typeof SADY !== "undefined" && SADY[i]) ? SADY[i] : { otazky: {} };
+          QUESTIONS = {};
+          Object.keys(sada.otazky || {}).forEach(function (pismeno) {
+            var q = sada.otazky[pismeno];
+            QUESTIONS[pismeno] = [q.otazka, q.odpoved];
+          });
+          if (sada.anoNe && sada.anoNe.length) YES_NO = sada.anoNe;
+          yesNoIndex = 0;
+        }
+        if (typeof SADY !== "undefined") {
+          SADY.forEach(function (sada, i) {
+            var opt = document.createElement("option");
+            opt.value = i;
+            opt.textContent = sada.nazev || ("Sada " + (i + 1));
+            sadaSelect.appendChild(opt);
+          });
+        }
+        sadaSelect.addEventListener("change", function () {
+          nactiSadu(parseInt(sadaSelect.value, 10));
+          resetGame();
+        });
+
+        // náhradní otázky ano/ne pro šedá políčka, berou se postupně bez opakování
+        var YES_NO = [
+          ["Je Rusko největší stát světa?", "Ano"],
+          ["Má včela pět očí?", "Ano"],
+          ["Je Mount Everest v Himalájích?", "Ano"],
+          ["Protéká Labe Německem?", "Ano"],
+          ["Je voda chemicky H₂O?", "Ano"],
+          ["Má kočka devět životů doopravdy?", "Ne"],
+          ["Je Grónsko největší ostrov světa?", "Ano"],
+          ["Umí velryba dýchat pod vodou jako ryba?", "Ne"],
+          ["Je Jupiter větší než všechny ostatní planety dohromady?", "Ano"],
+          ["Má člověk na jazyku chuťové pohárky?", "Ano"],
+          ["Je ocel slitina železa a uhlíku?", "Ano"],
+          ["Žili dinosauři zároveň s lidmi?", "Ne"],
+          ["Je Tichý oceán větší než Atlantský?", "Ano"],
+          ["Má netopýr peří?", "Ne"],
+          ["Je blesk teplejší než povrch Slunce?", "Ano"]
+        ];
+        nactiSadu(0);
+
+        var cells = []; // {row, col, el}
+        var state = LETTERS.map(function () { return 0; }); // 0 volné, 1 tým1, 2 tým2, 3 šedé
+        var mode = "1";
+        var resetArmed = false;
+        var resetTimer = null;
+        var yesNoIndex = 0; // další nepoužitá ano/ne otázka
+        var openCell = -1; // políčko, jehož otázka je právě otevřená
+        var openKind = ""; // "letter" | "yesno" | "exhausted"
+
+        var pyramidEl = document.getElementById("pyramid");
+        var winBanner = document.getElementById("winBanner");
+        var confettiEl = document.getElementById("confetti");
+        var resetBtn = document.getElementById("resetBtn");
+        var modeBtns = document.querySelectorAll(".ctl[data-mode]");
+        var qOverlay = document.getElementById("qOverlay");
+        var qLetter = document.getElementById("qLetter");
+        var qLabel = document.getElementById("qLabel");
+        var qText = document.getElementById("qText");
+        var qAnswer = document.getElementById("qAnswer");
+        var qAnswerText = document.getElementById("qAnswerText");
+        var qReveal = document.getElementById("qReveal");
+        var qVerdicts = document.getElementById("qVerdicts");
+        var qGreyBtn = document.getElementById("qGreyBtn");
+        var qErase = document.getElementById("qErase");
+        var verdictBtns = qVerdicts.querySelectorAll("[data-verdict]");
+
+        // ---- pyramida ----
+        var idx = 0;
+        ROWS.forEach(function (count, row) {
+          var rowEl = document.createElement("div");
+          rowEl.className = "hex-row";
+          for (var col = 0; col < count; col++) {
+            (function (i, r, c) {
+              var btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "hex";
+              btn.textContent = LETTERS[i];
+              btn.dataset.state = "0";
+              btn.setAttribute("aria-label", "Písmeno " + LETTERS[i] + ", volné");
+              btn.addEventListener("click", function () { onHex(i); });
+              rowEl.appendChild(btn);
+              cells.push({ row: r, col: c, el: btn });
+            })(idx, row, col);
+            idx++;
+          }
+          pyramidEl.appendChild(rowEl);
+        });
+
+        function neighbors(i) {
+          var r = cells[i].row, c = cells[i].col, out = [];
+          var dirs = [[0, -1], [0, 1], [-1, -1], [-1, 0], [1, 0], [1, 1]];
+          dirs.forEach(function (d) {
+            var nr = r + d[0], nc = c + d[1];
+            if (nr < 0 || nr > 6 || nc < 0 || nc > nr) return;
+            out.push(nr * (nr + 1) / 2 + nc);
+          });
+          return out;
+        }
+
+        function sidesOf(i) {
+          var s = [];
+          if (cells[i].col === 0) s.push(0);
+          if (cells[i].col === cells[i].row) s.push(1);
+          if (cells[i].row === 6) s.push(2);
+          return s;
+        }
+
+        function teamWins(team) {
+          var seen = {};
+          for (var start = 0; start < state.length; start++) {
+            if (state[start] !== team || seen[start]) continue;
+            var stack = [start], touched = {};
+            seen[start] = true;
+            while (stack.length) {
+              var cur = stack.pop();
+              sidesOf(cur).forEach(function (s) { touched[s] = true; });
+              neighbors(cur).forEach(function (n) {
+                if (state[n] === team && !seen[n]) { seen[n] = true; stack.push(n); }
+              });
+            }
+            if (touched[0] && touched[1] && touched[2]) return true;
+          }
+          return false;
+        }
+
+        function render() {
+          cells.forEach(function (cell, i) {
+            cell.el.dataset.state = String(state[i]);
+            var hint = state[i] === 3 ? ", stisknutím zobrazíte náhradní otázku ano/ne"
+              : state[i] === 0 ? ", stisknutím zobrazíte otázku" : "";
+            cell.el.setAttribute("aria-label", "Písmeno " + LETTERS[i] + ", " + STATE_NAMES[state[i]] + hint);
+          });
+          var w1 = teamWins(1), w2 = teamWins(2);
+          var full = state.every(function (s) { return s !== 0; });
+          if (w1 || w2) {
+            winBanner.textContent = "🏆 Vyhráli " + (w1 ? "modří" : "oranžoví") + "!";
+            winBanner.classList.add("show");
+          } else if (full) {
+            winBanner.textContent = "Nikdo nepropojil všechny tři strany.";
+            winBanner.classList.add("show");
+          } else {
+            winBanner.classList.remove("show");
+            winBanner.textContent = "";
+          }
+          return w1 || w2;
+        }
+
+        function celebrate() {
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+          var colors = ["#2477ff", "#ff7a1a", "#ffc61a", "#7c4dff", "#2ecc71"];
+          confettiEl.innerHTML = "";
+          for (var i = 0; i < 44; i++) {
+            var piece = document.createElement("i");
+            piece.style.left = Math.random() * 100 + "%";
+            piece.style.background = colors[i % colors.length];
+            piece.style.animationDelay = (Math.random() * 0.7) + "s";
+            confettiEl.appendChild(piece);
+          }
+          setTimeout(function () { confettiEl.innerHTML = ""; }, 3800);
+        }
+
+        // ---- ovládání ----
+        function setMode(next) {
+          mode = next;
+          modeBtns.forEach(function (b) {
+            b.setAttribute("aria-pressed", String(b.dataset.mode === mode));
+          });
+        }
+        modeBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () { setMode(btn.dataset.mode); });
+        });
+
+        function applyState(i, next) {
+          var wasWon = teamWins(1) || teamWins(2);
+          state[i] = next;
+          var won = render();
+          var el = cells[i].el;
+          el.classList.remove("pop");
+          void el.offsetWidth;
+          el.classList.add("pop");
+          if (won && !wasWon) celebrate();
+        }
+
+        function onHex(i) {
+          // v režimu mazání se políčko smaže rovnou, jinak se nejdřív ukáže otázka
+          if (mode === "erase") {
+            if (state[i] !== 0) applyState(i, 0);
+            return;
+          }
+          openQuestion(i);
+        }
+
+        // ---- karta s otázkou ----
+        function openQuestion(i) {
+          openCell = i;
+          var letter = LETTERS[i];
+          qLetter.textContent = letter;
+          qLetter.dataset.state = String(state[i]);
+          qAnswer.hidden = true;
+          qVerdicts.hidden = true;
+          qErase.hidden = true;
+          qReveal.hidden = false;
+          qGreyBtn.textContent = "Šedé";
+
+          if (state[i] === 3 && yesNoIndex < YES_NO.length) {
+            openKind = "yesno";
+            qLabel.textContent = "Náhradní otázka ano / ne (" + (yesNoIndex + 1) + " z " + YES_NO.length + ") o písmeno " + letter;
+            qText.textContent = YES_NO[yesNoIndex][0];
+            qAnswerText.textContent = YES_NO[yesNoIndex][1];
+            qGreyBtn.textContent = "Zůstává šedé";
+          } else if (state[i] === 3) {
+            openKind = "exhausted";
+            qLabel.textContent = "Písmeno " + letter;
+            qText.textContent = "Ano/ne otázky už došly. Políčko můžete obarvit ručně.";
+            qReveal.hidden = true;
+            qVerdicts.hidden = false;
+            qGreyBtn.textContent = "Zůstává šedé";
+          } else {
+            openKind = "letter";
+            qLabel.textContent = "Otázka na písmeno " + letter;
+            qText.textContent = QUESTIONS[letter][0];
+            qAnswerText.textContent = QUESTIONS[letter][1];
+          }
+
+          // předvybraná barva z ovládání pod pyramidou se na kartě zvýrazní
+          verdictBtns.forEach(function (b) {
+            b.classList.toggle("preselected", b.dataset.verdict === mode);
+          });
+
+          qOverlay.hidden = false;
+          (qReveal.hidden ? verdictBtns[0] : qReveal).focus();
+        }
+
+        function closeQuestion() {
+          var i = openCell;
+          openCell = -1;
+          openKind = "";
+          qOverlay.hidden = true;
+          if (i >= 0) cells[i].el.focus();
+        }
+
+        qReveal.addEventListener("click", function () {
+          qAnswer.hidden = false;
+          qReveal.hidden = true;
+          qVerdicts.hidden = false;
+          // u už obarveného políčka jde po odhalení i vymazat
+          if (openKind === "letter" && state[openCell] !== 0) qErase.hidden = false;
+          var pre = qVerdicts.querySelector(".preselected") || verdictBtns[0];
+          pre.focus();
+        });
+
+        verdictBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (openCell < 0) return;
+            var i = openCell;
+            // zodpovězená ano/ne otázka se spotřebuje, i když políčko zůstane šedé
+            if (openKind === "yesno") yesNoIndex++;
+            closeQuestion();
+            applyState(i, Number(btn.dataset.verdict));
+          });
+        });
+
+        qErase.addEventListener("click", function () {
+          if (openCell < 0) return;
+          var i = openCell;
+          closeQuestion();
+          applyState(i, 0);
+        });
+
+        document.getElementById("qClose").addEventListener("click", closeQuestion);
+        document.getElementById("qBack").addEventListener("click", closeQuestion);
+        qOverlay.addEventListener("click", function (ev) {
+          if (ev.target === qOverlay) closeQuestion();
+        });
+
+        // reset: první kliknutí tlačítko rozsvítí, druhé smaže
+        function disarmReset() {
+          resetArmed = false;
+          resetBtn.classList.remove("armed");
+          resetBtn.setAttribute("aria-label", "Reset hry");
+          if (resetTimer) { clearTimeout(resetTimer); resetTimer = null; }
+        }
+        resetBtn.addEventListener("click", function () {
+          if (!resetArmed) {
+            resetArmed = true;
+            resetBtn.classList.add("armed");
+            resetBtn.setAttribute("aria-label", "Opravdu smazat celou hru?");
+            resetTimer = setTimeout(disarmReset, 4000);
+            return;
+          }
+          disarmReset();
+          resetGame();
+        });
+        function resetGame() {
+          state = LETTERS.map(function () { return 0; });
+          yesNoIndex = 0;
+          render();
+        }
+
+        // ---- klávesy: 1–4 režimy, šipky pohyb (i D-pad na TV) ----
+        var SHORTCUTS = { "1": "1", "2": "2", "3": "3", "4": "erase" };
+        document.addEventListener("keydown", function (ev) {
+          var dialogOpen = openCell >= 0;
+          if (ev.key === "Escape") {
+            if (dialogOpen) closeQuestion();
+            else if (resetArmed) disarmReset();
+            return;
+          }
+          if (dialogOpen && ev.key === "Tab") {
+            // fokus zůstává uvnitř karty s otázkou
+            var inCard = Array.prototype.slice.call(
+              qOverlay.querySelectorAll("button")
+            ).filter(function (el) {
+              var r = el.getBoundingClientRect();
+              return r.width > 0 && r.height > 0;
+            });
+            if (!inCard.length) return;
+            var at = inCard.indexOf(document.activeElement);
+            var nextEl = ev.shiftKey
+              ? inCard[(at <= 0 ? inCard.length : at) - 1]
+              : inCard[(at + 1) % inCard.length];
+            nextEl.focus();
+            ev.preventDefault();
+            return;
+          }
+          if (!dialogOpen && SHORTCUTS[ev.key] && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
+            setMode(SHORTCUTS[ev.key]);
+            return;
+          }
+          var dirs = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+          if (!dirs[ev.key]) return;
+          var focusables = Array.prototype.slice.call(
+            (dialogOpen ? qOverlay : document).querySelectorAll("button")
+          ).filter(function (el) {
+            var r = el.getBoundingClientRect();
+            return r.width > 0 && r.height > 0;
+          });
+          var current = document.activeElement;
+          if (focusables.indexOf(current) === -1) {
+            if (focusables.length) { focusables[0].focus(); ev.preventDefault(); }
+            return;
+          }
+          var cr = current.getBoundingClientRect();
+          var cx = cr.left + cr.width / 2, cy = cr.top + cr.height / 2;
+          var d = dirs[ev.key];
+          var best = null, bestScore = Infinity;
+          focusables.forEach(function (el) {
+            if (el === current) return;
+            var r = el.getBoundingClientRect();
+            var dx = (r.left + r.width / 2) - cx;
+            var dy = (r.top + r.height / 2) - cy;
+            var primary = dx * d[0] + dy * d[1];
+            if (primary <= 4) return;
+            var secondary = Math.abs(dx * d[1] - dy * d[0]);
+            var score = primary + secondary * 2.2;
+            if (score < bestScore) { bestScore = score; best = el; }
+          });
+          if (best) {
+            best.focus();
+            ev.preventDefault();
+          }
+        });
+
+        render();
+        if (document.documentElement.dataset.hatchTarget === "tv") {
+          var first = document.querySelector('.ctl[data-mode="1"]');
+          if (first) first.focus();
+        }
+      })();
+    </script>
+  </body>
+</html>
