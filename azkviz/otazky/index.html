@@ -481,6 +481,8 @@
         var aktualniSadaNazev = document.getElementById("aktualniSadaNazev");
         var aktualniSada = 0;
         var QUESTIONS = {};
+        var AKTUALNI_PISMENA = LETTERS.slice();
+        var OTATKY_PODLE_INDEXU = null;
         function naplnOtazky(otazky) {
           QUESTIONS = {};
           Object.keys(otazky || {}).forEach(function (pismeno) {
@@ -496,19 +498,59 @@
           }
           return a;
         }
+        function prvniPismenoOdpovedi(odpoved) {
+          var s = String(odpoved || "").trim().replace(/^[„"'(\[]+/, "");
+          if (/^ch/i.test(s)) return "CH";
+          var m = s.match(/[A-Za-zÁČĎÉĚÍŇÓŘŠŤÚŮÝŽá-ž]/);
+          if (!m) return null;
+          var p = m[0].toUpperCase();
+          var mapa = {"Č":"C","Ď":"D","Ň":"N","Ř":"R","Š":"S","Ť":"T","Á":"A","É":"E","Ě":"E","Í":"I","Ó":"O","Ú":"U","Ů":"U","Ý":"Y"};
+          return mapa[p] || p;
+        }
+        function sadaBezNapovedy(sada) {
+          return sada.tema === "Český jazyk" || sada.nazev === "Matematika" || sada.nazev === "Nepravidelná slovesa";
+        }
+        function nastavPolicka(policka) {
+          // policka: pole {pismeno, q} v pořadí políček pyramidy
+          AKTUALNI_PISMENA = policka.map(function (x) { return x.pismeno; });
+          OTATKY_PODLE_INDEXU = policka.map(function (x) {
+            return x.q ? [x.q.otazka, x.q.odpoved, x.q.vlajka || null, x.q.obrazek || null, x.q.kategorie || null] : null;
+          });
+          QUESTIONS = {};
+          policka.forEach(function (x) {
+            if (x.q && !QUESTIONS[x.pismeno]) QUESTIONS[x.pismeno] = [x.q.otazka, x.q.odpoved, x.q.vlajka || null, x.q.obrazek || null, x.q.kategorie || null];
+          });
+          if (typeof cells !== "undefined" && cells.length) {
+            cells.forEach(function (cell, i) { cell.el.textContent = AKTUALNI_PISMENA[i] || LETTERS[i]; });
+          }
+        }
         function nactiSadu(i) {
           aktualniSada = i;
           var sada = (typeof SADY !== "undefined" && SADY[i]) ? SADY[i] : { otazky: {} };
           if (sada.zasobnik && sada.zasobnik.length) {
-            // zásobníková sada: před každou hrou náhodně vylosovat otázky na políčka
-            var vylosovane = zamichej(sada.zasobnik).slice(0, LETTERS.length);
-            var otazky = {};
-            LETTERS.forEach(function (pismeno, idx) {
-              if (vylosovane[idx]) otazky[pismeno] = vylosovane[idx];
-            });
-            naplnOtazky(otazky);
+            if (sadaBezNapovedy(sada)) {
+              // čeština, matematika, nepravidelná slovesa: pyramida seřazená, písmeno není nápověda
+              var vylosovane = zamichej(sada.zasobnik).slice(0, LETTERS.length);
+              nastavPolicka(LETTERS.map(function (pismeno, idx) { return { pismeno: pismeno, q: vylosovane[idx] || null }; }));
+            } else {
+              // písmeno políčka = první písmeno odpovědi, pozice rozházené
+              var zamichane = zamichej(sada.zasobnik);
+              var vybrane = [], pouzita = {}, zbytek = [];
+              zamichane.forEach(function (q) {
+                var p = prvniPismenoOdpovedi(q.odpoved);
+                if (p && !pouzita[p] && vybrane.length < LETTERS.length) { pouzita[p] = true; vybrane.push({ pismeno: p, q: q }); }
+                else zbytek.push(q);
+              });
+              while (vybrane.length < LETTERS.length && zbytek.length) {
+                var q2 = zbytek.shift();
+                var p2 = prvniPismenoOdpovedi(q2.odpoved) || LETTERS[Math.floor(Math.random() * LETTERS.length)];
+                vybrane.push({ pismeno: p2, q: q2 });
+              }
+              nastavPolicka(zamichej(vybrane));
+            }
           } else {
-            naplnOtazky(sada.otazky);
+            var policka = LETTERS.map(function (pismeno) { return { pismeno: pismeno, q: (sada.otazky || {})[pismeno] || null }; });
+            nastavPolicka(zamichej(policka));
           }
           yesNoIndex = 0;
           yesNoPouzite = [];
@@ -520,12 +562,11 @@
           LETTERS.forEach(function (pismeno) {
             var kandidati = [];
             SADY.forEach(function (sada) {
+              if (sadaBezNapovedy(sada)) return;
               if (sada.otazky && sada.otazky[pismeno]) { var kopie = Object.assign({}, sada.otazky[pismeno]); kopie.kategorie = (sada.tema ? sada.tema + " – " : "") + (sada.nazev || ""); kandidati.push(kopie); }
               if (sada.zasobnik) {
                 sada.zasobnik.forEach(function (q) {
-                  var prvni = (q.odpoved || "").charAt(0).toUpperCase();
-                  var mapa = {"Č":"C","Ď":"D","Ň":"N","Ř":"R","Š":"S","Ť":"T","Á":"A","É":"E","Í":"I","Ó":"O","Ú":"U","Ů":"U","Ý":"Y"};
-                  if (mapa[prvni]) prvni = mapa[prvni];
+                  var prvni = prvniPismenoOdpovedi(q.odpoved);
                   if (prvni === pismeno) { var kopie2 = Object.assign({}, q); kopie2.kategorie = (sada.tema ? sada.tema + " – " : "") + (sada.nazev || ""); kandidati.push(kopie2); }
                 });
               }
@@ -534,7 +575,7 @@
               otazky[pismeno] = kandidati[Math.floor(Math.random() * kandidati.length)];
             }
           });
-          naplnOtazky(otazky);
+          nastavPolicka(zamichej(LETTERS.map(function (pismeno) { return { pismeno: pismeno, q: otazky[pismeno] || null }; })));
           yesNoIndex = 0;
           yesNoPouzite = [];
           aktualniSadaNazev.textContent = "🎲 Mix ze všech sad";
@@ -699,7 +740,8 @@
             cell.el.dataset.state = String(state[i]);
             var hint = state[i] === 3 ? ", stisknutím zobrazíte náhradní otázku ano/ne"
               : state[i] === 0 ? ", stisknutím zobrazíte otázku" : "";
-            cell.el.setAttribute("aria-label", "Písmeno " + LETTERS[i] + ", " + STATE_NAMES[state[i]] + hint);
+            cell.el.textContent = AKTUALNI_PISMENA[i] || LETTERS[i];
+            cell.el.setAttribute("aria-label", "Písmeno " + (AKTUALNI_PISMENA[i] || LETTERS[i]) + ", " + STATE_NAMES[state[i]] + hint);
           });
           var w1 = teamWins(1), w2 = teamWins(2);
           var full = state.every(function (s) { return s !== 0; });
@@ -788,7 +830,7 @@
         // ---- karta s otázkou ----
         function openQuestion(i) {
           openCell = i;
-          var letter = LETTERS[i];
+          var letter = AKTUALNI_PISMENA[i] || LETTERS[i];
           qLetter.textContent = letter;
           qLetter.dataset.state = String(state[i]);
           qAnswer.hidden = true;
@@ -814,7 +856,7 @@
             qGreyBtn.textContent = "Zůstává šedé";
           } else {
             openKind = "letter";
-            var q = QUESTIONS[letter];
+            var q = OTATKY_PODLE_INDEXU ? OTATKY_PODLE_INDEXU[i] : QUESTIONS[letter];
             if (!q) {
               qLabel.textContent = "";
               qText.textContent = "Bonus - vyhráváš pole zdarma";
