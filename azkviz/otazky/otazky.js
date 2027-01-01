@@ -11363,23 +11363,19 @@ const SADY = [
     "zasobnik": [
       {
         "otazka": "Trenér, jehož nejlepší kamarád je Pikachu.",
-        "odpoved": "Ash Ketchum",
-        "obrazek": "https://media.kitsu.app/character/8263/image/medium-acc13bbade6368f911170ad4e2efa975.jpeg"
+        "odpoved": "Ash Ketchum"
       },
       {
         "otazka": "Vědkyně a kamarádka Gokua z Dragon Ball.",
-        "odpoved": "Bulma",
-        "obrazek": "https://media.kitsu.app/character/4117/image/medium-311513e501647a0c96b4d29cce23b9f5.jpeg"
+        "odpoved": "Bulma"
       },
       {
         "otazka": "Záporák z Dragon Ball, který vstřebával jiné bojovníky.",
-        "odpoved": "Cell",
-        "obrazek": "https://media.kitsu.app/character/4210/image/medium-729003be5cfddb24b5c6b22778e0db6d.jpeg"
+        "odpoved": "Cell"
       },
       {
         "otazka": "Přezdívka Izukua Midoriyi z My Hero Academia.",
-        "odpoved": "Deku",
-        "obrazek": "https://media.kitsu.app/character/61663/image/medium-59b8503fe46759a964d4e324294324ff.jpeg"
+        "odpoved": "Deku"
       },
       {
         "otazka": "Pokémon, který se umí vyvinout do mnoha podob.",
@@ -11392,23 +11388,19 @@ const SADY = [
       },
       {
         "otazka": "Saiyan, hlavní hrdina Dragon Ball.",
-        "odpoved": "Goku",
-        "obrazek": "https://media.kitsu.app/character/26182/image/medium-6611e0cad3a8f6556aec02acc76bfdcd.jpeg"
+        "odpoved": "Goku"
       },
       {
         "otazka": "Kunoichi z Naruta s očima Byakugan.",
-        "odpoved": "Hinata",
-        "obrazek": "https://media.kitsu.app/character/350/image/medium-bae94fe4b71b9895e1f257ef89cccb52.jpeg"
+        "odpoved": "Hinata"
       },
       {
         "otazka": "Mluvící sob a lékař z One Piece.",
-        "odpoved": "Chopper",
-        "obrazek": "https://media.kitsu.app/character/44342/image/medium-7aa9cbbedd3738afe363c3f61432b848.jpeg"
+        "odpoved": "Chopper"
       },
       {
         "otazka": "Starší bratr Sasukeho z Naruta.",
-        "odpoved": "Itachi",
-        "obrazek": "https://media.kitsu.app/character/388/image/medium-001e35a16f67a12f76cd7fae98295c7c.jpeg"
+        "odpoved": "Itachi"
       },
       {
         "otazka": "Pokémon, který zpěvem uspává ostatní.",
@@ -11417,28 +11409,23 @@ const SADY = [
       },
       {
         "otazka": "Učitel Naruta s maskou a Sharinganem.",
-        "odpoved": "Kakashi",
-        "obrazek": "https://media.kitsu.app/character/219/image/medium-0c7f28e802bf2ca08d491fedc3ba2017.jpeg"
+        "odpoved": "Kakashi"
       },
       {
         "otazka": "Gumový kapitán pirátů Slamáků.",
-        "odpoved": "Luffy",
-        "obrazek": "https://media.kitsu.app/character/411/image/medium-bd56e50d84c943420b6400d9a027c8d6.jpeg"
+        "odpoved": "Luffy"
       },
       {
         "otazka": "Trenérka vodních Pokémonů, kamarádka Ashe.",
-        "odpoved": "Misty",
-        "obrazek": "https://media.kitsu.app/character/73897/image/medium-403729c8c3b324c9a50f8fc9d031a467.jpeg"
+        "odpoved": "Misty"
       },
       {
         "otazka": "Ninja, který se chce stát Hokagem.",
-        "odpoved": "Naruto",
-        "obrazek": "https://media.kitsu.app/character/221/image/medium-53e3cf20ea4707fbc4894b2c54ab57ed.jpeg"
+        "odpoved": "Naruto"
       },
       {
         "otazka": "Série o pirátech hledajících velký poklad.",
-        "odpoved": "One Piece",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/12/medium.jpg"
+        "odpoved": "One Piece"
       },
       {
         "otazka": "Žlutý elektrický Pokémon Ashe.",
@@ -11447,38 +11434,31 @@ const SADY = [
       },
       {
         "otazka": "Anglicky se superschopnost v My Hero Academia řekne…",
-        "odpoved": "Quirk",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/11469/medium.jpg"
+        "odpoved": "Quirk"
       },
       {
         "otazka": "Pilíř plamene z Demon Slayer.",
-        "odpoved": "Rengoku",
-        "obrazek": "https://media.kitsu.app/character/63634/image/medium-b78f2e58794655fc98fbe2a994c17c6b.jpeg"
+        "odpoved": "Rengoku"
       },
       {
         "otazka": "Kamarád a rival Naruta z klanu Uchiha.",
-        "odpoved": "Sasuke",
-        "obrazek": "https://media.kitsu.app/character/220/image/medium-688f64267bc602d95cffc1d5325b4285.jpeg"
+        "odpoved": "Sasuke"
       },
       {
         "otazka": "Hlavní hrdina Demon Slayer s kostkovaným pláštěm.",
-        "odpoved": "Tanjiro",
-        "obrazek": "https://media.kitsu.app/character/75716/image/medium-1e1ebc69c3593da7ff40d3f28c4fc338.jpeg"
+        "odpoved": "Tanjiro"
       },
       {
         "otazka": "Dlouhonosý střelec pirátů Slamáků.",
-        "odpoved": "Usopp",
-        "obrazek": "https://media.kitsu.app/character/409/image/medium-96db9f3d2fcb56aed76a65d8ea0bb1c4.jpeg"
+        "odpoved": "Usopp"
       },
       {
         "otazka": "Hrdý princ Saiyanů z Dragon Ball.",
-        "odpoved": "Vegeta",
-        "obrazek": "https://media.kitsu.app/character/4196/image/medium-85beb6190e47e6bc64fb69de9d0f3465.jpeg"
+        "odpoved": "Vegeta"
       },
       {
         "otazka": "Země samurajů v One Piece.",
-        "odpoved": "Wano",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/12/medium.jpg"
+        "odpoved": "Wano"
       },
       {
         "otazka": "Legendární jelení Pokémon života.",
@@ -11491,73 +11471,59 @@ const SADY = [
       },
       {
         "otazka": "Šermíř se třemi meči z One Piece.",
-        "odpoved": "Zoro",
-        "obrazek": "https://media.kitsu.app/character/413/image/medium-3eb2bc7f52ecd51ab93c4f6db92453bf.jpeg"
+        "odpoved": "Zoro"
       },
       {
         "otazka": "Holčička ze Spy x Family, která čte myšlenky.",
-        "odpoved": "Anya Forger",
-        "obrazek": "https://media.kitsu.app/character/10644/image/medium-3eee742888125c1a155b9a212fa924d8.jpeg"
+        "odpoved": "Anya Forger"
       },
       {
         "otazka": "Chovatel Pokémonů, který cestoval s Ashem.",
-        "odpoved": "Brock",
-        "obrazek": "https://media.kitsu.app/character/28419/image/medium-d2409cb7f4bbdf4a03f4194979238928.jpeg"
+        "odpoved": "Brock"
       },
       {
         "otazka": "Detektiv v těle malého chlapce.",
-        "odpoved": "Conan",
-        "obrazek": "https://media.kitsu.app/character/4370/image/medium-199a7c512e205ff98ceff5fa19de71e3.jpeg"
+        "odpoved": "Conan"
       },
       {
         "otazka": "Robotická kočka s kapsou plnou vynálezů.",
-        "odpoved": "Doraemon",
-        "obrazek": "https://media.kitsu.app/character/21039/image/medium-1beddb7826b44126f11c84e9f73ab12f.jpeg"
+        "odpoved": "Doraemon"
       },
       {
         "otazka": "Kouzelnice z Fairy Tail, která mění brnění.",
-        "odpoved": "Erza",
-        "obrazek": "https://media.kitsu.app/character/29661/image/medium-42a360941d176cd49a014b485ab8f317.jpeg"
+        "odpoved": "Erza"
       },
       {
         "otazka": "Cyborg a loďař z posádky Slamáků.",
-        "odpoved": "Franky",
-        "obrazek": "https://media.kitsu.app/character/406/image/medium-cc15b9f3226c88a7a56f461461843846.jpeg"
+        "odpoved": "Franky"
       },
       {
         "otazka": "Starší syn Gokua.",
-        "odpoved": "Gohan",
-        "obrazek": "https://media.kitsu.app/character/4231/image/medium-7c57a4f65ce1341f584ff19748ad203f.jpeg"
+        "odpoved": "Gohan"
       },
       {
         "otazka": "Kouzelník z pohyblivého zámku studia Ghibli.",
-        "odpoved": "Howl",
-        "obrazek": "https://media.kitsu.app/character/7266/image/medium-36c2ea78f608e46113b6fcbcc372e2f1.jpeg"
+        "odpoved": "Howl"
       },
       {
         "otazka": "Holčička z filmu Cesta do fantazie.",
-        "odpoved": "Chihiro",
-        "obrazek": "https://media.kitsu.app/character/3796/image/medium-4375dd4267da4e462cec558a376bea74.jpeg"
+        "odpoved": "Chihiro"
       },
       {
         "otazka": "Bojovník s kančí hlavou z Demon Slayer.",
-        "odpoved": "Inosuke",
-        "obrazek": "https://media.kitsu.app/character/85908/image/medium-bd164695452cd27ed3430ffd46e16ed5.jpeg"
+        "odpoved": "Inosuke"
       },
       {
         "otazka": "Žabí mudrc a učitel Naruta.",
-        "odpoved": "Jiraiya",
-        "obrazek": "https://media.kitsu.app/character/226/image/medium-1f483dcc082da5f45af621f3e085b0da.jpeg"
+        "odpoved": "Jiraiya"
       },
       {
         "otazka": "Mladá čarodějka, která doručuje balíčky.",
-        "odpoved": "Kiki",
-        "obrazek": "https://media.kitsu.app/character/29868/image/medium-297a9a8af60cc31cc1f42a14454b9cbe.jpeg"
+        "odpoved": "Kiki"
       },
       {
         "otazka": "Nebeská kouzelnice z Fairy Tail.",
-        "odpoved": "Lucy",
-        "obrazek": "https://media.kitsu.app/character/29659/image/medium-f2b80a23340af734be76ea06ecc38b9a.jpeg"
+        "odpoved": "Lucy"
       },
       {
         "otazka": "Uměle vytvořený silný Pokémon.",
@@ -11566,33 +11532,27 @@ const SADY = [
       },
       {
         "otazka": "Navigátorka pirátů Slamáků.",
-        "odpoved": "Nami",
-        "obrazek": "https://media.kitsu.app/character/408/image/medium-4af87fae17b8c505c57d55673c24a695.jpeg"
+        "odpoved": "Nami"
       },
       {
         "otazka": "Hrdinka z My Hero Academia, která ruší gravitaci.",
-        "odpoved": "Ochaco",
-        "obrazek": "https://media.kitsu.app/character/61665/image/medium-b326dc5b582f1325b4c80f1c553a06af.jpeg"
+        "odpoved": "Ochaco"
       },
       {
         "otazka": "Rybí holčička z filmu studia Ghibli.",
-        "odpoved": "Ponyo",
-        "obrazek": "https://media.kitsu.app/character/22544/image/medium-eefe5a3b19bc0bf7fb8d513223990b9b.jpeg"
+        "odpoved": "Ponyo"
       },
       {
         "otazka": "Archeoložka Nico z One Piece má příjmení…",
-        "odpoved": "Robin",
-        "obrazek": "https://media.kitsu.app/character/12355/image/medium-2e7d9adb69d059d7945c6a66fd6048b3.jpeg"
+        "odpoved": "Robin"
       },
       {
         "otazka": "Kunoichi s růžovými vlasy a lékařskou silou.",
-        "odpoved": "Sakura",
-        "obrazek": "https://media.kitsu.app/character/8623/image/medium-bf56af6defec3b229e9f91896e44e5df.jpeg"
+        "odpoved": "Sakura"
       },
       {
         "otazka": "Velký lesní duch ze studia Ghibli.",
-        "odpoved": "Totoro",
-        "obrazek": "https://media.kitsu.app/character/8227/image/medium-c9428447546def2bd54653be75eb2238.jpeg"
+        "odpoved": "Totoro"
       },
       {
         "otazka": "Temná evoluce Pokémona Eevee.",
@@ -11611,53 +11571,43 @@ const SADY = [
       },
       {
         "otazka": "Hlavní hrdina Jujutsu Kaisen.",
-        "odpoved": "Yuji",
-        "obrazek": "https://media.kitsu.app/character/56376/image/medium-5a36fc04793d7ddc8ddc0f64dd2a9aae.jpeg"
+        "odpoved": "Yuji"
       },
       {
         "otazka": "Strašpytel a bleskový šermíř z Demon Slayer.",
-        "odpoved": "Zenitsu",
-        "obrazek": "https://media.kitsu.app/character/85514/image/medium-8f4e72e5d7393a21a5522fec9667164e.jpeg"
+        "odpoved": "Zenitsu"
       },
       {
         "otazka": "Usměvavý hrdina a učitel z My Hero Academia.",
-        "odpoved": "All Might",
-        "obrazek": "https://media.kitsu.app/character/61660/image/medium-c9be0765e8eb43c13e6fc897b6f89719.jpeg"
+        "odpoved": "All Might"
       },
       {
         "otazka": "Syn Naruta a Hinaty.",
-        "odpoved": "Boruto",
-        "obrazek": "https://media.kitsu.app/character/61790/image/medium-69cd4c68455d1df80bd1b32e0af34c94.jpeg"
+        "odpoved": "Boruto"
       },
       {
         "otazka": "Ohnivý démon z Howlova pohyblivého zámku.",
-        "odpoved": "Calcifer",
-        "obrazek": "https://media.kitsu.app/character/7271/image/medium-420c0540c9bcb7d6a5047b066f50a70f.jpeg"
+        "odpoved": "Calcifer"
       },
       {
         "otazka": "Série o Gokuovi a dračích koulích.",
-        "odpoved": "Dragon Ball",
-        "obrazek": "https://media.kitsu.app/anime/720/poster_image/medium-05eada51035c41796b6ed65fc5add636.jpeg"
+        "odpoved": "Dragon Ball"
       },
       {
         "otazka": "Blonďatý alchymista z Fullmetal Alchemist.",
-        "odpoved": "Edward Elric",
-        "obrazek": "https://media.kitsu.app/character/2536/image/medium-dd7f5acc8532007b1e6ff294e0140d59.jpeg"
+        "odpoved": "Edward Elric"
       },
       {
         "otazka": "Žabí hrdinka Tsuyu má přezdívku…",
-        "odpoved": "Froppy",
-        "obrazek": "https://media.kitsu.app/character/61669/image/medium-8cd70e4f34726db6df8d87556685368f.jpeg"
+        "odpoved": "Froppy"
       },
       {
         "otazka": "Chlapec z Hunter x Hunter, který hledá tátu.",
-        "odpoved": "Gon",
-        "obrazek": "https://media.kitsu.app/character/2816/image/medium-a4ca4546793e29b0a39c2e875eb2882b.jpeg"
+        "odpoved": "Gon"
       },
       {
         "otazka": "Drak z filmu Cesta do fantazie.",
-        "odpoved": "Haku",
-        "obrazek": "https://media.kitsu.app/character/80352/image/medium-646e646dba027ccc7588521009c4d733.jpeg"
+        "odpoved": "Haku"
       },
       {
         "otazka": "Velký ohnivý dračí Pokémon.",
@@ -11666,58 +11616,47 @@ const SADY = [
       },
       {
         "otazka": "Křestní jméno hrdiny Dekua.",
-        "odpoved": "Izuku",
-        "obrazek": "https://media.kitsu.app/character/61663/image/medium-59b8503fe46759a964d4e324294324ff.jpeg"
+        "odpoved": "Izuku"
       },
       {
         "otazka": "Rybí muž a kormidelník z One Piece.",
-        "odpoved": "Jinbei",
-        "obrazek": "https://media.kitsu.app/character/16240/image/medium-94695f69986ad2df4c1512b540741d4a.jpeg"
+        "odpoved": "Jinbei"
       },
       {
         "otazka": "Kamarád Gona, který ovládá blesky.",
-        "odpoved": "Killua",
-        "obrazek": "https://media.kitsu.app/character/2818/image/medium-525899e8756dc962aed90724d29398e2.jpeg"
+        "odpoved": "Killua"
       },
       {
         "otazka": "Létající zámek z filmu studia Ghibli.",
-        "odpoved": "Laputa",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/472/medium.jpg"
+        "odpoved": "Laputa"
       },
       {
         "otazka": "Pilíř lásky z Demon Slayer.",
-        "odpoved": "Mitsuri",
-        "obrazek": "https://media.kitsu.app/character/10040/image/medium-702a0ee1e7f7d78a572fdf39f539befd.jpeg"
+        "odpoved": "Mitsuri"
       },
       {
         "otazka": "Sestra Tanjiroa, která se stala démonkou.",
-        "odpoved": "Nezuko",
-        "obrazek": "https://media.kitsu.app/character/74558/image/medium-65db39f8cb8feef95f9949a3299e63bb.jpeg"
+        "odpoved": "Nezuko"
       },
       {
         "otazka": "Hadí záporák z Naruta.",
-        "odpoved": "Orochimaru",
-        "obrazek": "https://media.kitsu.app/character/227/image/medium-56e52b485bdeb03097d5350cf5d7519f.jpeg"
+        "odpoved": "Orochimaru"
       },
       {
         "otazka": "Zelený bojovník z planety Namek.",
-        "odpoved": "Piccolo",
-        "obrazek": "https://media.kitsu.app/character/4121/image/medium-95e26e8a75e48bc750e7ce1670dfe462.jpeg"
+        "odpoved": "Piccolo"
       },
       {
         "otazka": "Ninja z Naruta, mistr boje tělem.",
-        "odpoved": "Rock Lee",
-        "obrazek": "https://media.kitsu.app/character/375/image/medium-a22f9d767518ed145a33fa3ce87da458.jpeg"
+        "odpoved": "Rock Lee"
       },
       {
         "otazka": "Kuchař pirátů Slamáků, bojuje nohama.",
-        "odpoved": "Sanji",
-        "obrazek": "https://media.kitsu.app/character/407/image/medium-d1d43fb46a7a4912eee0abd0e212c1c4.jpeg"
+        "odpoved": "Sanji"
       },
       {
         "otazka": "Hrdina s ohněm a ledem, příjmením…",
-        "odpoved": "Todoroki",
-        "obrazek": "https://media.kitsu.app/character/272/image/medium-88462a0f7a9f94bbc4ca4884f2c04c75.jpeg"
+        "odpoved": "Todoroki"
       },
       {
         "otazka": "Učitel Tanjiroa s maskou tengu.",
@@ -11725,48 +11664,39 @@ const SADY = [
       },
       {
         "otazka": "Dívka, která píše dopisy pro druhé lidi.",
-        "odpoved": "Violet Evergarden",
-        "obrazek": "https://media.kitsu.app/character/70513/image/medium-8d030b0f430561d6afc063befe794d54.jpeg"
+        "odpoved": "Violet Evergarden"
       },
       {
         "otazka": "Mechanička z Fullmetal Alchemist.",
-        "odpoved": "Winry",
-        "obrazek": "https://media.kitsu.app/character/2600/image/medium-46c6ca4b616d9a3c4f03b16b871243ce.jpeg"
+        "odpoved": "Winry"
       },
       {
         "otazka": "Maminka ze Spy x Family, tajně nájemná vražedkyně.",
-        "odpoved": "Yor",
-        "obrazek": "https://media.kitsu.app/character/22629/image/medium-10755183a29bf74a34138c9f2ce2c4a8.jpeg"
+        "odpoved": "Yor"
       },
       {
         "otazka": "Mlžný šermíř z Naruta s velkým mečem.",
-        "odpoved": "Zabuza",
-        "obrazek": "https://media.kitsu.app/character/367/image/medium-f60e733a24ec3d3ea2ea37c40909b683.jpeg"
+        "odpoved": "Zabuza"
       },
       {
         "otazka": "Klasický robotický chlapec z japonského anime.",
-        "odpoved": "Astro Boy",
-        "obrazek": "https://media.kitsu.app/character/93118/image/medium-f0b746c06a0a63a4f1206edc002fc09e.jpeg"
+        "odpoved": "Astro Boy"
       },
       {
         "otazka": "Výbušný spolužák Dekua, příjmením se jmenuje…",
-        "odpoved": "Bakugo",
-        "obrazek": "https://media.kitsu.app/character/61661/image/medium-7728999781423df0090359b4c780b70c.jpeg"
+        "odpoved": "Bakugo"
       },
       {
         "otazka": "Růžovovlasý námořník z One Piece.",
-        "odpoved": "Coby",
-        "obrazek": "https://media.kitsu.app/character/486/image/medium-408cb7576599c0c96cc091d8d9473e00.jpeg"
+        "odpoved": "Coby"
       },
       {
         "otazka": "Anglický název série o Tanjirovi a démonech.",
-        "odpoved": "Demon Slayer",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/41370/medium.jpg"
+        "odpoved": "Demon Slayer"
       },
       {
         "otazka": "Malá holčička s rohem z My Hero Academia.",
-        "odpoved": "Eri",
-        "obrazek": "https://media.kitsu.app/character/94359/image/medium-a191bf2f5a51d1ae195473fe454c519f.jpeg"
+        "odpoved": "Eri"
       },
       {
         "otazka": "Ohnivá evoluce Pokémona Eevee.",
@@ -11775,13 +11705,11 @@ const SADY = [
       },
       {
         "otazka": "Učitel z Jujutsu Kaisen s páskou přes oči, příjmením…",
-        "odpoved": "Gojo",
-        "obrazek": "https://media.kitsu.app/character/6734/image/medium-457791779e83c9042130077a56ed3b95.jpeg"
+        "odpoved": "Gojo"
       },
       {
         "otazka": "Hrdina s červenými křídly z My Hero Academia.",
-        "odpoved": "Hawks",
-        "obrazek": "https://media.kitsu.app/character/3829/image/medium-e4d2ccb91c9da5ff63ef4a0f4f286808.jpeg"
+        "odpoved": "Hawks"
       },
       {
         "otazka": "Malý ohnivý Pokémon s plamínkem na ocase.",
@@ -11790,13 +11718,11 @@ const SADY = [
       },
       {
         "otazka": "Polodémon se psíma ušima a velkým mečem.",
-        "odpoved": "Inuyasha",
-        "obrazek": "https://media.kitsu.app/character/5109/image/medium-a85eb8bb1db38c4e2d97f886fe02b3d8.jpeg"
+        "odpoved": "Inuyasha"
       },
       {
         "otazka": "Série o Yujim a prokletých duších.",
-        "odpoved": "Jujutsu Kaisen",
-        "obrazek": "https://media.kitsu.app/anime/42765/poster_image/medium-d34c203fcd7c3a03a29645f1e44ce747.jpeg"
+        "odpoved": "Jujutsu Kaisen"
       },
       {
         "otazka": "Dívka s motýlí sponkou z Demon Slayer.",
@@ -11809,8 +11735,7 @@ const SADY = [
       },
       {
         "otazka": "Čtvrtý Hokage a otec Naruta.",
-        "odpoved": "Minato",
-        "obrazek": "https://media.kitsu.app/character/371/image/medium-dec4ea0aa134aceda6a4d91e77f11ec4.jpeg"
+        "odpoved": "Minato"
       },
       {
         "otazka": "Dívka z Jujutsu Kaisen s kladivem a hřebíky.",
@@ -11818,8 +11743,7 @@ const SADY = [
       },
       {
         "otazka": "Série o Saitamovi, který porazí každého jednou ranou.",
-        "odpoved": "One Punch Man",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/10740/medium.jpg"
+        "odpoved": "One Punch Man"
       },
       {
         "otazka": "Tučňáčí vodní Pokémon.",
@@ -11828,13 +11752,11 @@ const SADY = [
       },
       {
         "otazka": "Shinigami z Bleach, kamarádka Ichiga.",
-        "odpoved": "Rukia",
-        "obrazek": "https://media.kitsu.app/character/5450/image/medium-50e91ccf2925414b913af4cf2fc08b95.jpeg"
+        "odpoved": "Rukia"
       },
       {
         "otazka": "Kouzelná dívka Usagi, bojovnice za lásku a spravedlnost.",
-        "odpoved": "Sailor Moon",
-        "obrazek": "https://media.kitsu.app/character/8384/image/medium-fbffc9add42e0de5986409d6a8ce4742.jpeg"
+        "odpoved": "Sailor Moon"
       },
       {
         "otazka": "Pokémon, který vypadá jako vajíčko ve skořápce.",
@@ -11843,8 +11765,7 @@ const SADY = [
       },
       {
         "otazka": "Zkratka školy hrdinů v My Hero Academia.",
-        "odpoved": "U.A.",
-        "obrazek": "https://media.kitsu.app/anime/poster_images/11469/medium.jpg"
+        "odpoved": "U.A."
       },
       {
         "otazka": "Velký travní Pokémon s květem na zádech.",
@@ -11853,18 +11774,5147 @@ const SADY = [
       },
       {
         "otazka": "Dračí kouzelnice větru z Fairy Tail.",
-        "odpoved": "Wendy",
-        "obrazek": "https://media.kitsu.app/character/29660/image/medium-73856c8a4f19f17e4c7310cd22bb2dc4.jpeg"
+        "odpoved": "Wendy"
       },
       {
         "otazka": "Čarodějnice, která řídí lázně v Cestě do fantazie.",
-        "odpoved": "Yubaba",
-        "obrazek": "https://media.kitsu.app/character/3797/image/medium-868554671056b1f92ec3883d18523356.jpeg"
+        "odpoved": "Yubaba"
       },
       {
         "otazka": "Temný Pokémon, mistr iluzí.",
         "odpoved": "Zoroark",
         "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png"
+      }
+    ]
+  },
+  {
+    "tema": "Populární kultura",
+    "nazev": "Poznávání Pokémonů",
+    "zasobnik": [
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bulbasaur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ivysaur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Venusaur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Charmander",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Charmeleon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Charizard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Squirtle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wartortle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blastoise",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Caterpie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Metapod",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Butterfree",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Weedle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kakuna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Beedrill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pidgey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pidgeotto",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pidgeot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rattata",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Raticate",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spearow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fearow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ekans",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arbok",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pikachu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Raichu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandshrew",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandslash",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidoran♀",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidorina",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidoqueen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidoran♂",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidorino",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nidoking",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clefairy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clefable",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vulpix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ninetales",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jigglypuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wigglytuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zubat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golbat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Oddish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gloom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vileplume",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Paras",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Parasect",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Venonat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Venomoth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Diglett",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dugtrio",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meowth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Persian",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Psyduck",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golduck",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mankey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Primeape",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Growlithe",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arcanine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poliwag",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poliwhirl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poliwrath",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Abra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kadabra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Alakazam",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Machop",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Machoke",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Machamp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bellsprout",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Weepinbell",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Victreebel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tentacool",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tentacruel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Geodude",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Graveler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ponyta",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rapidash",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slowpoke",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slowbro",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magnemite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magneton",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Farfetch'd",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Doduo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dodrio",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dewgong",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grimer",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Muk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shellder",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cloyster",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gastly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Haunter",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gengar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Onix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drowzee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hypno",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Krabby",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kingler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Voltorb",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Electrode",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Exeggcute",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Exeggutor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cubone",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Marowak",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hitmonlee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hitmonchan",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lickitung",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Koffing",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Weezing",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rhyhorn",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rhydon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chansey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tangela",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kangaskhan",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Horsea",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seadra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Goldeen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seaking",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Staryu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Starmie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mr. Mime",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scyther",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jynx",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Electabuzz",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magmar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pinsir",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tauros",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magikarp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gyarados",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lapras",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ditto",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eevee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vaporeon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jolteon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flareon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Porygon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Omanyte",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Omastar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kabuto",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kabutops",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aerodactyl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snorlax",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Articuno",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zapdos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Moltres",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dratini",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dragonair",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dragonite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mewtwo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mew",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chikorita",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bayleef",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meganium",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cyndaquil",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quilava",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Typhlosion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Totodile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Croconaw",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Feraligatr",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sentret",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Furret",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hoothoot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Noctowl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ledyba",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ledian",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spinarak",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ariados",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crobat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chinchou",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/170.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lanturn",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/171.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pichu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cleffa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Igglybuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/174.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Togepi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Togetic",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Natu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Xatu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mareep",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flaaffy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ampharos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bellossom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Marill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Azumarill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sudowoodo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Politoed",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hoppip",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skiploom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/188.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jumpluff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aipom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sunkern",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sunflora",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yanma",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wooper",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quagsire",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/195.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Espeon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Umbreon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Murkrow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slowking",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Misdreavus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/200.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Unown",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wobbuffet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Girafarig",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pineco",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Forretress",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dunsparce",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/206.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gligar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Steelix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snubbull",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Granbull",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Qwilfish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scizor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/212.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shuckle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Heracross",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sneasel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/215.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Teddiursa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ursaring",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slugma",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magcargo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swinub",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/220.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Piloswine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Corsola",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Remoraid",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Octillery",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Delibird",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mantine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skarmory",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Houndour",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Houndoom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kingdra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Phanpy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Donphan",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Porygon2",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stantler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Smeargle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tyrogue",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hitmontop",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Smoochum",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Elekid",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magby",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/240.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Miltank",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blissey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Raikou",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/243.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Entei",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Suicune",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Larvitar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pupitar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tyranitar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lugia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ho-Oh",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Celebi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Treecko",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grovyle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/253.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sceptile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Torchic",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Combusken",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blaziken",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mudkip",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Marshtomp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swampert",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poochyena",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mightyena",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zigzagoon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/263.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Linoone",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wurmple",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/265.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Silcoon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/266.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Beautifly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/267.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cascoon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dustox",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lotad",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lombre",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ludicolo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/272.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seedot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nuzleaf",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/274.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shiftry",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/275.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Taillow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swellow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wingull",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pelipper",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ralts",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/280.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kirlia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gardevoir",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Surskit",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Masquerain",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shroomish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/285.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Breloom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slakoth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/287.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vigoroth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/288.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slaking",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nincada",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ninjask",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shedinja",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/292.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Whismur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Loudred",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Exploud",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/295.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Makuhita",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hariyama",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Azurill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nosepass",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skitty",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Delcatty",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sableye",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mawile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/303.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aron",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lairon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aggron",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/306.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meditite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/307.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Medicham",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/308.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Electrike",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/309.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Manectric",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/310.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Plusle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/311.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Minun",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/312.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Volbeat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/313.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Illumise",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Roselia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/315.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gulpin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swalot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/317.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Carvanha",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sharpedo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/319.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wailmer",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wailord",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Numel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Camerupt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Torkoal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spoink",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grumpig",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spinda",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Trapinch",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vibrava",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flygon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/330.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cacnea",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cacturne",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swablu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/333.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Altaria",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zangoose",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seviper",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lunatone",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Solrock",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Barboach",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Whiscash",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Corphish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crawdaunt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Baltoy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Claydol",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lileep",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cradily",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Anorith",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/347.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Armaldo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Feebas",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Milotic",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Castform",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kecleon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shuppet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/353.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Banette",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/354.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Duskull",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dusclops",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tropius",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/357.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chimecho",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Absol",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wynaut",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/360.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snorunt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glalie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spheal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sealeo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Walrein",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/365.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clamperl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/366.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Huntail",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/367.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gorebyss",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Relicanth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Luvdisc",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/370.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bagon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shelgon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Salamence",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Beldum",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/374.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Metang",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Metagross",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Regirock",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/377.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Regice",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Registeel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Latias",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Latios",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kyogre",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Groudon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rayquaza",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jirachi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Deoxys Normal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Turtwig",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grotle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/388.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Torterra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chimchar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Monferno",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/391.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Infernape",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Piplup",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Prinplup",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/394.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Empoleon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/395.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Starly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Staravia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Staraptor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bidoof",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bibarel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kricketot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kricketune",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shinx",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Luxio",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Luxray",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Budew",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Roserade",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cranidos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rampardos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/409.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shieldon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bastiodon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Burmy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wormadam Plant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mothim",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/414.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Combee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vespiquen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pachirisu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Buizel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Floatzel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cherubi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cherrim",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shellos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gastrodon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ambipom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/424.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drifloon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drifblim",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Buneary",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lopunny",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mismagius",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/429.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Honchkrow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/430.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glameow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Purugly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chingling",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stunky",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/434.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skuntank",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bronzor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bronzong",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/437.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bonsly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mime Jr.",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Happiny",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chatot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spiritomb",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gible",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gabite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Garchomp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Munchlax",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Riolu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lucario",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hippopotas",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hippowdon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skorupi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drapion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Croagunk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toxicroak",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/454.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Carnivine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Finneon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lumineon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/457.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mantyke",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/458.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snover",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Abomasnow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Weavile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magnezone",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lickilicky",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rhyperior",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tangrowth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/465.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Electivire",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magmortar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Togekiss",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yanmega",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/469.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Leafeon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glaceon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gliscor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mamoswine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Porygon-Z",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gallade",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Probopass",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dusknoir",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Froslass",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rotom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Uxie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mesprit",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Azelf",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/482.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dialga",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Palkia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/484.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Heatran",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Regigigas",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Giratina Altered",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cresselia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/488.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Phione",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Manaphy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Darkrai",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shaymin Land",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arceus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Victini",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snivy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Servine",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Serperior",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tepig",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pignite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Emboar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Oshawott",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dewott",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Samurott",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Patrat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Watchog",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lillipup",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Herdier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stoutland",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Purrloin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Liepard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pansage",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/511.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Simisage",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pansear",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Simisear",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Panpour",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Simipour",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Munna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Musharna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pidove",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tranquill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Unfezant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blitzle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zebstrika",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/523.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Roggenrola",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Boldore",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gigalith",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Woobat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swoobat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drilbur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Excadrill",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Audino",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Timburr",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gurdurr",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Conkeldurr",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tympole",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/535.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Palpitoad",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Seismitoad",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Throh",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sawk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sewaddle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swadloon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Leavanny",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Venipede",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Whirlipede",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scolipede",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/545.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cottonee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Whimsicott",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Petilil",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lilligant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Basculin Red Striped",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Krokorok",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Krookodile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Darumaka",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Darmanitan Standard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Maractus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dwebble",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crustle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scraggy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scrafty",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sigilyph",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yamask",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cofagrigus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tirtouga",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Carracosta",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Archen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Archeops",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Trubbish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Garbodor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zorua",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zoroark",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Minccino",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cinccino",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gothita",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gothorita",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gothitelle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Solosis",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Duosion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Reuniclus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ducklett",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swanna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vanillite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vanillish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vanilluxe",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Deerling",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sawsbuck",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Emolga",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Karrablast",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Escavalier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Foongus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Amoonguss",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Frillish Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jellicent Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Alomomola",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Joltik",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/595.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Galvantula",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ferroseed",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ferrothorn",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Klink",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/599.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Klang",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Klinklang",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tynamo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/602.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eelektrik",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eelektross",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Elgyem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Beheeyem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Litwick",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lampent",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chandelure",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Axew",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fraxure",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Haxorus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cubchoo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Beartic",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cryogonal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shelmet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Accelgor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stunfisk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mienfoo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mienshao",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Druddigon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golett",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golurk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pawniard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bisharp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bouffalant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rufflet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Braviary",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vullaby",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mandibuzz",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/630.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Heatmor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Durant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Deino",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zweilous",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/634.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hydreigon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Larvesta",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Volcarona",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cobalion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Terrakion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Virizion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tornadus Incarnate",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Thundurus Incarnate",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Reshiram",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zekrom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Landorus Incarnate",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kyurem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/646.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Keldeo Ordinary",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meloetta Aria",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Genesect",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chespin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quilladin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chesnaught",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fennekin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Braixen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Delphox",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Froakie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Frogadier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/657.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Greninja",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bunnelby",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Diggersby",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fletchling",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fletchinder",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Talonflame",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scatterbug",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spewpa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vivillon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Litleo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pyroar Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/668.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flabebe",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Floette",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Florges",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/671.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skiddo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/672.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gogoat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pancham",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pangoro",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Furfrou",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/676.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Espurr",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meowstic Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Honedge",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Doublade",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aegislash Shield",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/681.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spritzee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/682.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aromatisse",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Swirlix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/684.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slurpuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/685.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Inkay",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Malamar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Binacle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Barbaracle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skrelp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dragalge",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clauncher",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clawitzer",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Helioptile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/694.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Heliolisk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tyrunt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tyrantrum",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Amaura",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/698.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Aurorus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sylveon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hawlucha",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dedenne",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Carbink",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Goomy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sliggoo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Goodra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/706.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Klefki",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Phantump",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/708.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Trevenant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/709.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pumpkaboo Average",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gourgeist Average",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bergmite",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Avalugg",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Noibat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Noivern",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Xerneas",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yveltal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zygarde 50",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Diancie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/719.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hoopa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Volcanion",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rowlet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dartrix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Decidueye",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Litten",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Torracat",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/726.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Incineroar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Popplio",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Brionne",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Primarina",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pikipek",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Trumbeak",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/732.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toucannon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/733.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yungoos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gumshoos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/735.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grubbin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Charjabug",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/737.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Vikavolt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crabrawler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crabominable",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Oricorio Baile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cutiefly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ribombee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/743.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rockruff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lycanroc Midday",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wishiwashi Solo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mareanie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toxapex",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/748.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mudbray",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mudsdale",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dewpider",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Araquanid",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fomantis",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/753.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lurantis",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/754.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Morelull",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shiinotic",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/756.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Salandit",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Salazzle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stufful",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bewear",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bounsweet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Steenee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/762.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tsareena",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Comfey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/764.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Oranguru",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/765.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Passimian",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wimpod",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Golisopod",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandygast",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Palossand",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/770.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pyukumuku",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Type: Null",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/772.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Silvally",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Minior Red Meteor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Komala",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Turtonator",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Togedemaru",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mimikyu Disguised",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bruxish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drampa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dhelmise",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/781.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Jangmo-o",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hakamo-o",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kommo-o",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/784.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tapu Koko",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tapu Lele",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tapu Bulu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tapu Fini",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cosmog",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cosmoem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/790.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Solgaleo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lunala",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nihilego",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Buzzwole",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pheromosa",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Xurkitree",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Celesteela",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kartana",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Guzzlord",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/799.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Necrozma",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Magearna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Marshadow",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poipole",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Naganadel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/804.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stakataka",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blacephalon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zeraora",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/807.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meltan",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/808.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Melmetal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/809.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grookey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/810.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Thwackey",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rillaboom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scorbunny",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Raboot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/814.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cinderace",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sobble",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drizzile",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Inteleon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skwovet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/819.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Greedent",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/820.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rookidee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Corvisquire",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/822.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Corviknight",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Blipbug",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dottler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/825.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Orbeetle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nickit",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Thievul",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gossifleur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eldegoss",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/830.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wooloo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/831.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dubwool",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chewtle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drednaw",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/834.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Yamper",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/835.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Boltund",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rolycoly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Carkol",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Coalossal",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/839.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Applin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/840.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flapple",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/841.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Appletun",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Silicobra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandaconda",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/844.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cramorant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arrokuda",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/846.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Barraskewda",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/847.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toxel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toxtricity Amped",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sizzlipede",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Centiskorch",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clobbopus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grapploct",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/853.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sinistea",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Polteageist",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/855.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hatenna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/856.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hattrem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/857.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hatterene",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/858.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Impidimp",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Morgrem",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/860.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grimmsnarl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/861.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Obstagoon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/862.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Perrserker",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cursola",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sirfetch'd",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/865.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mr Rime",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Runerigus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Milcery",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Alcremie",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/869.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Falinks",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pincurchin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/871.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Snom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Frosmoth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Stonjourner",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/874.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eiscue Ice",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Indeedee Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/876.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Morpeko Full Belly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cufant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Copperajah",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dracozolt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arctozolt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dracovish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arctovish",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Duraludon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/884.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dreepy",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/885.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Drakloak",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dragapult",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zacian",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/888.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zamazenta",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/889.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Eternatus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/890.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kubfu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Urshifu Single Strike",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/892.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Zarude",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/893.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Regieleki",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Regidrago",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glastrier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spectrier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/897.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Calyrex",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/898.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wyrdeer",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kleavor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/900.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ursaluna",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/901.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Basculegion Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/902.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sneasler",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Overqwil",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Enamorus Incarnate",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sprigatito",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Floragato",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Meowscarada",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fuecoco",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Crocalor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/910.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Skeledirge",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/911.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quaxly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quaxwell",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Quaquaval",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lechonk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Oinkologne Male",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tarountula",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/917.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Spidops",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nymble",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Lokix",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/920.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pawmi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pawmo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/922.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pawmot",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tandemaus",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Maushold Family Of Four",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/925.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fidough",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dachsbun",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Smoliv",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dolliv",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/929.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arboliva",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/930.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Squawkabilly Green Plumage",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/931.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Nacli",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Naclstack",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/933.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Garganacl",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Charcadet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Armarouge",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ceruledge",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tadbulb",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bellibolt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wattrel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/940.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kilowattrel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Maschiff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Mabosstiff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Shroodle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Grafaiai",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bramblin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Brambleghast",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toedscool",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Toedscruel",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Klawf",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Capsakid",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/951.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scovillain",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/952.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rellor",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/953.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Rabsca",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/954.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flittle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Espathra",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tinkatink",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/957.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tinkatuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/958.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tinkaton",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wiglett",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wugtrio",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Bombirdier",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Finizen",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Palafin Zero",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Varoom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Revavroom",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cyclizar",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Orthworm",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glimmet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Glimmora",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Greavard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Houndstone",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flamigo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cetoddle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Cetitan",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Veluza",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dondozo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Tatsugiri Curly",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Annihilape",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/979.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Clodsire",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/980.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Farigiraf",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/981.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dudunsparce Two Segment",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Kingambit",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/983.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Great Tusk",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Scream Tail",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Brute Bonnet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Flutter Mane",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Slither Wing",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/988.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sandy Shocks",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Treads",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Bundle",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Hands",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/992.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Jugulis",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Moth",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Thorns",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/995.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Frigibax",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Arctibax",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/997.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Baxcalibur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gimmighoul",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gholdengo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Wo Chien",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chien Pao",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ting Lu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Chi Yu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Roaring Moon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1005.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Valiant",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Koraidon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Miraidon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Walking Wake",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1009.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Leaves",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Dipplin",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Poltchageist",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Sinistcha",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Okidogi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Munkidori",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1015.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Fezandipiti",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Ogerpon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Archaludon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Hydrapple",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Gouging Fire",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Raging Bolt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1021.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Boulder",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1022.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Iron Crown",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Terapagos",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png"
+      },
+      {
+        "otazka": "Který Pokémon je na obrázku?",
+        "odpoved": "Pecharunt",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png"
       }
     ]
   },
