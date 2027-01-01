@@ -518,23 +518,28 @@ const SADY = [
     "zasobnik": [
       {
         "otazka": "Trenér, jehož nejlepší kamarád je Pikachu.",
-        "odpoved": "Ash Ketchum"
+        "odpoved": "Ash Ketchum",
+        "obrazek": "https://media.kitsu.app/character/8263/image/medium-acc13bbade6368f911170ad4e2efa975.jpeg"
       },
       {
         "otazka": "Vědkyně a kamarádka Gokua z Dragon Ball.",
-        "odpoved": "Bulma"
+        "odpoved": "Bulma",
+        "obrazek": "https://media.kitsu.app/character/4117/image/medium-311513e501647a0c96b4d29cce23b9f5.jpeg"
       },
       {
         "otazka": "Záporák z Dragon Ball, který vstřebával jiné bojovníky.",
-        "odpoved": "Cell"
+        "odpoved": "Cell",
+        "obrazek": "https://media.kitsu.app/character/4210/image/medium-729003be5cfddb24b5c6b22778e0db6d.jpeg"
       },
       {
         "otazka": "Přezdívka Izukua Midoriyi z My Hero Academia.",
-        "odpoved": "Deku"
+        "odpoved": "Deku",
+        "obrazek": "https://media.kitsu.app/character/61663/image/medium-59b8503fe46759a964d4e324294324ff.jpeg"
       },
       {
         "otazka": "Pokémon, který se umí vyvinout do mnoha podob.",
-        "odpoved": "Eevee"
+        "odpoved": "Eevee",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
       },
       {
         "otazka": "Elfí kouzelnice, která žije mnohem déle než lidé.",
@@ -542,79 +547,98 @@ const SADY = [
       },
       {
         "otazka": "Saiyan, hlavní hrdina Dragon Ball.",
-        "odpoved": "Goku"
+        "odpoved": "Goku",
+        "obrazek": "https://media.kitsu.app/character/26182/image/medium-6611e0cad3a8f6556aec02acc76bfdcd.jpeg"
       },
       {
         "otazka": "Kunoichi z Naruta s očima Byakugan.",
-        "odpoved": "Hinata"
+        "odpoved": "Hinata",
+        "obrazek": "https://media.kitsu.app/character/350/image/medium-bae94fe4b71b9895e1f257ef89cccb52.jpeg"
       },
       {
         "otazka": "Mluvící sob a lékař z One Piece.",
-        "odpoved": "Chopper"
+        "odpoved": "Chopper",
+        "obrazek": "https://media.kitsu.app/character/44342/image/medium-7aa9cbbedd3738afe363c3f61432b848.jpeg"
       },
       {
         "otazka": "Starší bratr Sasukeho z Naruta.",
-        "odpoved": "Itachi"
+        "odpoved": "Itachi",
+        "obrazek": "https://media.kitsu.app/character/388/image/medium-001e35a16f67a12f76cd7fae98295c7c.jpeg"
       },
       {
         "otazka": "Pokémon, který zpěvem uspává ostatní.",
-        "odpoved": "Jigglypuff"
+        "odpoved": "Jigglypuff",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png"
       },
       {
         "otazka": "Učitel Naruta s maskou a Sharinganem.",
-        "odpoved": "Kakashi"
+        "odpoved": "Kakashi",
+        "obrazek": "https://media.kitsu.app/character/219/image/medium-0c7f28e802bf2ca08d491fedc3ba2017.jpeg"
       },
       {
         "otazka": "Gumový kapitán pirátů Slamáků.",
-        "odpoved": "Luffy"
+        "odpoved": "Luffy",
+        "obrazek": "https://media.kitsu.app/character/411/image/medium-bd56e50d84c943420b6400d9a027c8d6.jpeg"
       },
       {
         "otazka": "Trenérka vodních Pokémonů, kamarádka Ashe.",
-        "odpoved": "Misty"
+        "odpoved": "Misty",
+        "obrazek": "https://media.kitsu.app/character/73897/image/medium-403729c8c3b324c9a50f8fc9d031a467.jpeg"
       },
       {
         "otazka": "Ninja, který se chce stát Hokagem.",
-        "odpoved": "Naruto"
+        "odpoved": "Naruto",
+        "obrazek": "https://media.kitsu.app/character/221/image/medium-53e3cf20ea4707fbc4894b2c54ab57ed.jpeg"
       },
       {
         "otazka": "Série o pirátech hledajících velký poklad.",
-        "odpoved": "One Piece"
+        "odpoved": "One Piece",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/12/medium.jpg"
       },
       {
         "otazka": "Žlutý elektrický Pokémon Ashe.",
-        "odpoved": "Pikachu"
+        "odpoved": "Pikachu",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
       },
       {
         "otazka": "Anglicky se superschopnost v My Hero Academia řekne…",
-        "odpoved": "Quirk"
+        "odpoved": "Quirk",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/11469/medium.jpg"
       },
       {
         "otazka": "Pilíř plamene z Demon Slayer.",
-        "odpoved": "Rengoku"
+        "odpoved": "Rengoku",
+        "obrazek": "https://media.kitsu.app/character/63634/image/medium-b78f2e58794655fc98fbe2a994c17c6b.jpeg"
       },
       {
         "otazka": "Kamarád a rival Naruta z klanu Uchiha.",
-        "odpoved": "Sasuke"
+        "odpoved": "Sasuke",
+        "obrazek": "https://media.kitsu.app/character/220/image/medium-688f64267bc602d95cffc1d5325b4285.jpeg"
       },
       {
         "otazka": "Hlavní hrdina Demon Slayer s kostkovaným pláštěm.",
-        "odpoved": "Tanjiro"
+        "odpoved": "Tanjiro",
+        "obrazek": "https://media.kitsu.app/character/75716/image/medium-1e1ebc69c3593da7ff40d3f28c4fc338.jpeg"
       },
       {
         "otazka": "Dlouhonosý střelec pirátů Slamáků.",
-        "odpoved": "Usopp"
+        "odpoved": "Usopp",
+        "obrazek": "https://media.kitsu.app/character/409/image/medium-96db9f3d2fcb56aed76a65d8ea0bb1c4.jpeg"
       },
       {
         "otazka": "Hrdý princ Saiyanů z Dragon Ball.",
-        "odpoved": "Vegeta"
+        "odpoved": "Vegeta",
+        "obrazek": "https://media.kitsu.app/character/4196/image/medium-85beb6190e47e6bc64fb69de9d0f3465.jpeg"
       },
       {
         "otazka": "Země samurajů v One Piece.",
-        "odpoved": "Wano"
+        "odpoved": "Wano",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/12/medium.jpg"
       },
       {
         "otazka": "Legendární jelení Pokémon života.",
-        "odpoved": "Xerneas"
+        "odpoved": "Xerneas",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png"
       },
       {
         "otazka": "Chlapec, který hraje karetní souboje v Yu-Gi-Oh!.",
@@ -622,187 +646,233 @@ const SADY = [
       },
       {
         "otazka": "Šermíř se třemi meči z One Piece.",
-        "odpoved": "Zoro"
+        "odpoved": "Zoro",
+        "obrazek": "https://media.kitsu.app/character/413/image/medium-3eb2bc7f52ecd51ab93c4f6db92453bf.jpeg"
       },
       {
         "otazka": "Holčička ze Spy x Family, která čte myšlenky.",
-        "odpoved": "Anya Forger"
+        "odpoved": "Anya Forger",
+        "obrazek": "https://media.kitsu.app/character/10644/image/medium-3eee742888125c1a155b9a212fa924d8.jpeg"
       },
       {
         "otazka": "Chovatel Pokémonů, který cestoval s Ashem.",
-        "odpoved": "Brock"
+        "odpoved": "Brock",
+        "obrazek": "https://media.kitsu.app/character/28419/image/medium-d2409cb7f4bbdf4a03f4194979238928.jpeg"
       },
       {
         "otazka": "Detektiv v těle malého chlapce.",
-        "odpoved": "Conan"
+        "odpoved": "Conan",
+        "obrazek": "https://media.kitsu.app/character/4370/image/medium-199a7c512e205ff98ceff5fa19de71e3.jpeg"
       },
       {
         "otazka": "Robotická kočka s kapsou plnou vynálezů.",
-        "odpoved": "Doraemon"
+        "odpoved": "Doraemon",
+        "obrazek": "https://media.kitsu.app/character/21039/image/medium-1beddb7826b44126f11c84e9f73ab12f.jpeg"
       },
       {
         "otazka": "Kouzelnice z Fairy Tail, která mění brnění.",
-        "odpoved": "Erza"
+        "odpoved": "Erza",
+        "obrazek": "https://media.kitsu.app/character/29661/image/medium-42a360941d176cd49a014b485ab8f317.jpeg"
       },
       {
         "otazka": "Cyborg a loďař z posádky Slamáků.",
-        "odpoved": "Franky"
+        "odpoved": "Franky",
+        "obrazek": "https://media.kitsu.app/character/406/image/medium-cc15b9f3226c88a7a56f461461843846.jpeg"
       },
       {
         "otazka": "Starší syn Gokua.",
-        "odpoved": "Gohan"
+        "odpoved": "Gohan",
+        "obrazek": "https://media.kitsu.app/character/4231/image/medium-7c57a4f65ce1341f584ff19748ad203f.jpeg"
       },
       {
         "otazka": "Kouzelník z pohyblivého zámku studia Ghibli.",
-        "odpoved": "Howl"
+        "odpoved": "Howl",
+        "obrazek": "https://media.kitsu.app/character/7266/image/medium-36c2ea78f608e46113b6fcbcc372e2f1.jpeg"
       },
       {
         "otazka": "Holčička z filmu Cesta do fantazie.",
-        "odpoved": "Chihiro"
+        "odpoved": "Chihiro",
+        "obrazek": "https://media.kitsu.app/character/3796/image/medium-4375dd4267da4e462cec558a376bea74.jpeg"
       },
       {
         "otazka": "Bojovník s kančí hlavou z Demon Slayer.",
-        "odpoved": "Inosuke"
+        "odpoved": "Inosuke",
+        "obrazek": "https://media.kitsu.app/character/85908/image/medium-bd164695452cd27ed3430ffd46e16ed5.jpeg"
       },
       {
         "otazka": "Žabí mudrc a učitel Naruta.",
-        "odpoved": "Jiraiya"
+        "odpoved": "Jiraiya",
+        "obrazek": "https://media.kitsu.app/character/226/image/medium-1f483dcc082da5f45af621f3e085b0da.jpeg"
       },
       {
         "otazka": "Mladá čarodějka, která doručuje balíčky.",
-        "odpoved": "Kiki"
+        "odpoved": "Kiki",
+        "obrazek": "https://media.kitsu.app/character/29868/image/medium-297a9a8af60cc31cc1f42a14454b9cbe.jpeg"
       },
       {
         "otazka": "Nebeská kouzelnice z Fairy Tail.",
-        "odpoved": "Lucy"
+        "odpoved": "Lucy",
+        "obrazek": "https://media.kitsu.app/character/29659/image/medium-f2b80a23340af734be76ea06ecc38b9a.jpeg"
       },
       {
         "otazka": "Uměle vytvořený silný Pokémon.",
-        "odpoved": "Mewtwo"
+        "odpoved": "Mewtwo",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
       },
       {
         "otazka": "Navigátorka pirátů Slamáků.",
-        "odpoved": "Nami"
+        "odpoved": "Nami",
+        "obrazek": "https://media.kitsu.app/character/408/image/medium-4af87fae17b8c505c57d55673c24a695.jpeg"
       },
       {
         "otazka": "Hrdinka z My Hero Academia, která ruší gravitaci.",
-        "odpoved": "Ochaco"
+        "odpoved": "Ochaco",
+        "obrazek": "https://media.kitsu.app/character/61665/image/medium-b326dc5b582f1325b4c80f1c553a06af.jpeg"
       },
       {
         "otazka": "Rybí holčička z filmu studia Ghibli.",
-        "odpoved": "Ponyo"
+        "odpoved": "Ponyo",
+        "obrazek": "https://media.kitsu.app/character/22544/image/medium-eefe5a3b19bc0bf7fb8d513223990b9b.jpeg"
       },
       {
         "otazka": "Archeoložka Nico z One Piece má příjmení…",
-        "odpoved": "Robin"
+        "odpoved": "Robin",
+        "obrazek": "https://media.kitsu.app/character/12355/image/medium-2e7d9adb69d059d7945c6a66fd6048b3.jpeg"
       },
       {
         "otazka": "Kunoichi s růžovými vlasy a lékařskou silou.",
-        "odpoved": "Sakura"
+        "odpoved": "Sakura",
+        "obrazek": "https://media.kitsu.app/character/8623/image/medium-bf56af6defec3b229e9f91896e44e5df.jpeg"
       },
       {
         "otazka": "Velký lesní duch ze studia Ghibli.",
-        "odpoved": "Totoro"
+        "odpoved": "Totoro",
+        "obrazek": "https://media.kitsu.app/character/8227/image/medium-c9428447546def2bd54653be75eb2238.jpeg"
       },
       {
         "otazka": "Temná evoluce Pokémona Eevee.",
-        "odpoved": "Umbreon"
+        "odpoved": "Umbreon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png"
       },
       {
         "otazka": "Vodní evoluce Pokémona Eevee.",
-        "odpoved": "Vaporeon"
+        "odpoved": "Vaporeon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png"
       },
       {
         "otazka": "Pokémon, který odráží útoky zpátky.",
-        "odpoved": "Wobbuffet"
+        "odpoved": "Wobbuffet",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png"
       },
       {
         "otazka": "Hlavní hrdina Jujutsu Kaisen.",
-        "odpoved": "Yuji"
+        "odpoved": "Yuji",
+        "obrazek": "https://media.kitsu.app/character/56376/image/medium-5a36fc04793d7ddc8ddc0f64dd2a9aae.jpeg"
       },
       {
         "otazka": "Strašpytel a bleskový šermíř z Demon Slayer.",
-        "odpoved": "Zenitsu"
+        "odpoved": "Zenitsu",
+        "obrazek": "https://media.kitsu.app/character/85514/image/medium-8f4e72e5d7393a21a5522fec9667164e.jpeg"
       },
       {
         "otazka": "Usměvavý hrdina a učitel z My Hero Academia.",
-        "odpoved": "All Might"
+        "odpoved": "All Might",
+        "obrazek": "https://media.kitsu.app/character/61660/image/medium-c9be0765e8eb43c13e6fc897b6f89719.jpeg"
       },
       {
         "otazka": "Syn Naruta a Hinaty.",
-        "odpoved": "Boruto"
+        "odpoved": "Boruto",
+        "obrazek": "https://media.kitsu.app/character/61790/image/medium-69cd4c68455d1df80bd1b32e0af34c94.jpeg"
       },
       {
         "otazka": "Ohnivý démon z Howlova pohyblivého zámku.",
-        "odpoved": "Calcifer"
+        "odpoved": "Calcifer",
+        "obrazek": "https://media.kitsu.app/character/7271/image/medium-420c0540c9bcb7d6a5047b066f50a70f.jpeg"
       },
       {
         "otazka": "Série o Gokuovi a dračích koulích.",
-        "odpoved": "Dragon Ball"
+        "odpoved": "Dragon Ball",
+        "obrazek": "https://media.kitsu.app/anime/720/poster_image/medium-05eada51035c41796b6ed65fc5add636.jpeg"
       },
       {
         "otazka": "Blonďatý alchymista z Fullmetal Alchemist.",
-        "odpoved": "Edward Elric"
+        "odpoved": "Edward Elric",
+        "obrazek": "https://media.kitsu.app/character/2536/image/medium-dd7f5acc8532007b1e6ff294e0140d59.jpeg"
       },
       {
         "otazka": "Žabí hrdinka Tsuyu má přezdívku…",
-        "odpoved": "Froppy"
+        "odpoved": "Froppy",
+        "obrazek": "https://media.kitsu.app/character/61669/image/medium-8cd70e4f34726db6df8d87556685368f.jpeg"
       },
       {
         "otazka": "Chlapec z Hunter x Hunter, který hledá tátu.",
-        "odpoved": "Gon"
+        "odpoved": "Gon",
+        "obrazek": "https://media.kitsu.app/character/2816/image/medium-a4ca4546793e29b0a39c2e875eb2882b.jpeg"
       },
       {
         "otazka": "Drak z filmu Cesta do fantazie.",
-        "odpoved": "Haku"
+        "odpoved": "Haku",
+        "obrazek": "https://media.kitsu.app/character/80352/image/medium-646e646dba027ccc7588521009c4d733.jpeg"
       },
       {
         "otazka": "Velký ohnivý dračí Pokémon.",
-        "odpoved": "Charizard"
+        "odpoved": "Charizard",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
       },
       {
         "otazka": "Křestní jméno hrdiny Dekua.",
-        "odpoved": "Izuku"
+        "odpoved": "Izuku",
+        "obrazek": "https://media.kitsu.app/character/61663/image/medium-59b8503fe46759a964d4e324294324ff.jpeg"
       },
       {
         "otazka": "Rybí muž a kormidelník z One Piece.",
-        "odpoved": "Jinbei"
+        "odpoved": "Jinbei",
+        "obrazek": "https://media.kitsu.app/character/16240/image/medium-94695f69986ad2df4c1512b540741d4a.jpeg"
       },
       {
         "otazka": "Kamarád Gona, který ovládá blesky.",
-        "odpoved": "Killua"
+        "odpoved": "Killua",
+        "obrazek": "https://media.kitsu.app/character/2818/image/medium-525899e8756dc962aed90724d29398e2.jpeg"
       },
       {
         "otazka": "Létající zámek z filmu studia Ghibli.",
-        "odpoved": "Laputa"
+        "odpoved": "Laputa",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/472/medium.jpg"
       },
       {
         "otazka": "Pilíř lásky z Demon Slayer.",
-        "odpoved": "Mitsuri"
+        "odpoved": "Mitsuri",
+        "obrazek": "https://media.kitsu.app/character/10040/image/medium-702a0ee1e7f7d78a572fdf39f539befd.jpeg"
       },
       {
         "otazka": "Sestra Tanjiroa, která se stala démonkou.",
-        "odpoved": "Nezuko"
+        "odpoved": "Nezuko",
+        "obrazek": "https://media.kitsu.app/character/74558/image/medium-65db39f8cb8feef95f9949a3299e63bb.jpeg"
       },
       {
         "otazka": "Hadí záporák z Naruta.",
-        "odpoved": "Orochimaru"
+        "odpoved": "Orochimaru",
+        "obrazek": "https://media.kitsu.app/character/227/image/medium-56e52b485bdeb03097d5350cf5d7519f.jpeg"
       },
       {
         "otazka": "Zelený bojovník z planety Namek.",
-        "odpoved": "Piccolo"
+        "odpoved": "Piccolo",
+        "obrazek": "https://media.kitsu.app/character/4121/image/medium-95e26e8a75e48bc750e7ce1670dfe462.jpeg"
       },
       {
         "otazka": "Ninja z Naruta, mistr boje tělem.",
-        "odpoved": "Rock Lee"
+        "odpoved": "Rock Lee",
+        "obrazek": "https://media.kitsu.app/character/375/image/medium-a22f9d767518ed145a33fa3ce87da458.jpeg"
       },
       {
         "otazka": "Kuchař pirátů Slamáků, bojuje nohama.",
-        "odpoved": "Sanji"
+        "odpoved": "Sanji",
+        "obrazek": "https://media.kitsu.app/character/407/image/medium-d1d43fb46a7a4912eee0abd0e212c1c4.jpeg"
       },
       {
         "otazka": "Hrdina s ohněm a ledem, příjmením…",
-        "odpoved": "Todoroki"
+        "odpoved": "Todoroki",
+        "obrazek": "https://media.kitsu.app/character/272/image/medium-88462a0f7a9f94bbc4ca4884f2c04c75.jpeg"
       },
       {
         "otazka": "Učitel Tanjiroa s maskou tengu.",
@@ -810,63 +880,78 @@ const SADY = [
       },
       {
         "otazka": "Dívka, která píše dopisy pro druhé lidi.",
-        "odpoved": "Violet Evergarden"
+        "odpoved": "Violet Evergarden",
+        "obrazek": "https://media.kitsu.app/character/70513/image/medium-8d030b0f430561d6afc063befe794d54.jpeg"
       },
       {
         "otazka": "Mechanička z Fullmetal Alchemist.",
-        "odpoved": "Winry"
+        "odpoved": "Winry",
+        "obrazek": "https://media.kitsu.app/character/2600/image/medium-46c6ca4b616d9a3c4f03b16b871243ce.jpeg"
       },
       {
         "otazka": "Maminka ze Spy x Family, tajně nájemná vražedkyně.",
-        "odpoved": "Yor"
+        "odpoved": "Yor",
+        "obrazek": "https://media.kitsu.app/character/22629/image/medium-10755183a29bf74a34138c9f2ce2c4a8.jpeg"
       },
       {
         "otazka": "Mlžný šermíř z Naruta s velkým mečem.",
-        "odpoved": "Zabuza"
+        "odpoved": "Zabuza",
+        "obrazek": "https://media.kitsu.app/character/367/image/medium-f60e733a24ec3d3ea2ea37c40909b683.jpeg"
       },
       {
         "otazka": "Klasický robotický chlapec z japonského anime.",
-        "odpoved": "Astro Boy"
+        "odpoved": "Astro Boy",
+        "obrazek": "https://media.kitsu.app/character/93118/image/medium-f0b746c06a0a63a4f1206edc002fc09e.jpeg"
       },
       {
         "otazka": "Výbušný spolužák Dekua, příjmením se jmenuje…",
-        "odpoved": "Bakugo"
+        "odpoved": "Bakugo",
+        "obrazek": "https://media.kitsu.app/character/61661/image/medium-7728999781423df0090359b4c780b70c.jpeg"
       },
       {
         "otazka": "Růžovovlasý námořník z One Piece.",
-        "odpoved": "Coby"
+        "odpoved": "Coby",
+        "obrazek": "https://media.kitsu.app/character/486/image/medium-408cb7576599c0c96cc091d8d9473e00.jpeg"
       },
       {
         "otazka": "Anglický název série o Tanjirovi a démonech.",
-        "odpoved": "Demon Slayer"
+        "odpoved": "Demon Slayer",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/41370/medium.jpg"
       },
       {
         "otazka": "Malá holčička s rohem z My Hero Academia.",
-        "odpoved": "Eri"
+        "odpoved": "Eri",
+        "obrazek": "https://media.kitsu.app/character/94359/image/medium-a191bf2f5a51d1ae195473fe454c519f.jpeg"
       },
       {
         "otazka": "Ohnivá evoluce Pokémona Eevee.",
-        "odpoved": "Flareon"
+        "odpoved": "Flareon",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
       },
       {
         "otazka": "Učitel z Jujutsu Kaisen s páskou přes oči, příjmením…",
-        "odpoved": "Gojo"
+        "odpoved": "Gojo",
+        "obrazek": "https://media.kitsu.app/character/6734/image/medium-457791779e83c9042130077a56ed3b95.jpeg"
       },
       {
         "otazka": "Hrdina s červenými křídly z My Hero Academia.",
-        "odpoved": "Hawks"
+        "odpoved": "Hawks",
+        "obrazek": "https://media.kitsu.app/character/3829/image/medium-e4d2ccb91c9da5ff63ef4a0f4f286808.jpeg"
       },
       {
         "otazka": "Malý ohnivý Pokémon s plamínkem na ocase.",
-        "odpoved": "Charmander"
+        "odpoved": "Charmander",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
       },
       {
         "otazka": "Polodémon se psíma ušima a velkým mečem.",
-        "odpoved": "Inuyasha"
+        "odpoved": "Inuyasha",
+        "obrazek": "https://media.kitsu.app/character/5109/image/medium-a85eb8bb1db38c4e2d97f886fe02b3d8.jpeg"
       },
       {
         "otazka": "Série o Yujim a prokletých duších.",
-        "odpoved": "Jujutsu Kaisen"
+        "odpoved": "Jujutsu Kaisen",
+        "obrazek": "https://media.kitsu.app/anime/42765/poster_image/medium-d34c203fcd7c3a03a29645f1e44ce747.jpeg"
       },
       {
         "otazka": "Dívka s motýlí sponkou z Demon Slayer.",
@@ -874,11 +959,13 @@ const SADY = [
       },
       {
         "otazka": "Legendární Pokémon moří a bouří.",
-        "odpoved": "Lugia"
+        "odpoved": "Lugia",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
       },
       {
         "otazka": "Čtvrtý Hokage a otec Naruta.",
-        "odpoved": "Minato"
+        "odpoved": "Minato",
+        "obrazek": "https://media.kitsu.app/character/371/image/medium-dec4ea0aa134aceda6a4d91e77f11ec4.jpeg"
       },
       {
         "otazka": "Dívka z Jujutsu Kaisen s kladivem a hřebíky.",
@@ -886,43 +973,53 @@ const SADY = [
       },
       {
         "otazka": "Série o Saitamovi, který porazí každého jednou ranou.",
-        "odpoved": "One Punch Man"
+        "odpoved": "One Punch Man",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/10740/medium.jpg"
       },
       {
         "otazka": "Tučňáčí vodní Pokémon.",
-        "odpoved": "Piplup"
+        "odpoved": "Piplup",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
       },
       {
         "otazka": "Shinigami z Bleach, kamarádka Ichiga.",
-        "odpoved": "Rukia"
+        "odpoved": "Rukia",
+        "obrazek": "https://media.kitsu.app/character/5450/image/medium-50e91ccf2925414b913af4cf2fc08b95.jpeg"
       },
       {
         "otazka": "Kouzelná dívka Usagi, bojovnice za lásku a spravedlnost.",
-        "odpoved": "Sailor Moon"
+        "odpoved": "Sailor Moon",
+        "obrazek": "https://media.kitsu.app/character/8384/image/medium-fbffc9add42e0de5986409d6a8ce4742.jpeg"
       },
       {
         "otazka": "Pokémon, který vypadá jako vajíčko ve skořápce.",
-        "odpoved": "Togepi"
+        "odpoved": "Togepi",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png"
       },
       {
         "otazka": "Zkratka školy hrdinů v My Hero Academia.",
-        "odpoved": "U.A."
+        "odpoved": "U.A.",
+        "obrazek": "https://media.kitsu.app/anime/poster_images/11469/medium.jpg"
       },
       {
         "otazka": "Velký travní Pokémon s květem na zádech.",
-        "odpoved": "Venusaur"
+        "odpoved": "Venusaur",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
       },
       {
         "otazka": "Dračí kouzelnice větru z Fairy Tail.",
-        "odpoved": "Wendy"
+        "odpoved": "Wendy",
+        "obrazek": "https://media.kitsu.app/character/29660/image/medium-73856c8a4f19f17e4c7310cd22bb2dc4.jpeg"
       },
       {
         "otazka": "Čarodějnice, která řídí lázně v Cestě do fantazie.",
-        "odpoved": "Yubaba"
+        "odpoved": "Yubaba",
+        "obrazek": "https://media.kitsu.app/character/3797/image/medium-868554671056b1f92ec3883d18523356.jpeg"
       },
       {
         "otazka": "Temný Pokémon, mistr iluzí.",
-        "odpoved": "Zoroark"
+        "odpoved": "Zoroark",
+        "obrazek": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png"
       }
     ]
   },
@@ -1775,7 +1872,7 @@ const SADY = [
     ]
   },
   {
-    "tema": "Vlajky",
+    "tema": "Zeměpis",
     "nazev": "Vlajky",
     "zasobnik": [
       {
@@ -2197,7 +2294,7 @@ const SADY = [
   },
   {
     "tema": "Český jazyk",
-    "nazev": "Podstatná jména – rod a vzor (200)",
+    "nazev": "Podstatná jména – rod a vzor",
     "zasobnik": [
       {
         "otazka": "Urči rod a vzor podstatného jména: král",
@@ -3003,7 +3100,7 @@ const SADY = [
   },
   {
     "tema": "Český jazyk",
-    "nazev": "Přídavná jména – vzory (100)",
+    "nazev": "Přídavná jména – vzory",
     "zasobnik": [
       {
         "otazka": "Urči vzor přídavného jména: mladý",
@@ -3409,7 +3506,7 @@ const SADY = [
   },
   {
     "tema": "Český jazyk",
-    "nazev": "Shoda přísudku s podmětem i/y (250)",
+    "nazev": "Shoda přísudku s podmětem i/y",
     "zasobnik": [
       {
         "otazka": "Doplň i/y: Chlapci byl_.",
@@ -4415,7 +4512,7 @@ const SADY = [
   },
   {
     "tema": "Český jazyk",
-    "nazev": "Slovní druhy (500)",
+    "nazev": "Slovní druhy",
     "zasobnik": [
       {
         "otazka": "Urči slovní druh zvýrazněného slova: To je **kniha**.",
@@ -12364,428 +12461,468 @@ const SADY = [
     ]
   },
   {
-    "tema": "Marvel",
-    "nazev": "Marvel",
+    "tema": "Marvel Avengers",
+    "nazev": "Marvel Avengers",
     "zasobnik": [
       {
-        "otazka": "Hrdina Scott Lang, který se umí zmenšit na velikost mravence.",
-        "odpoved": "Ant-Man"
+        "otazka": "Jak se jmenuje miliardář v létajícím brnění, zakladatel Avengers?",
+        "odpoved": "Tony Stark (Iron Man)"
       },
       {
-        "otazka": "Bratr Shuri a král Wakandy v černém obleku z vibrania.",
-        "odpoved": "Black Panther"
+        "otazka": "Jak se jmenuje supersoldát se štítem z vibrania?",
+        "odpoved": "Captain America (Steve Rogers)"
       },
       {
-        "otazka": "Hrdina Steve Rogers se štítem z vibrania a uniformou v barvách americké vlajky.",
-        "odpoved": "Captain America"
-      },
-      {
-        "otazka": "Bývalý chirurg Stephen Strange, který se stal mistrem mystických umění.",
-        "odpoved": "Doctor Strange"
-      },
-      {
-        "otazka": "Bojovnice se dvěma zbraněmi sai, spojená s Daredevilem.",
-        "odpoved": "Elektra"
-      },
-      {
-        "otazka": "Hrdinské jméno Sama Wilsona s mechanickými křídly, než se stal Kapitánem Amerikou.",
-        "odpoved": "Falcon"
-      },
-      {
-        "otazka": "Stromový Strážce Galaxie, který říká jen Já jsem a své jméno.",
-        "odpoved": "Groot"
-      },
-      {
-        "otazka": "Lukostřelec Clint Barton z týmu Avengers.",
-        "odpoved": "Hawkeye"
-      },
-      {
-        "otazka": "Telepat na vozíku, který založil školu pro mladé mutanty.",
-        "odpoved": "Charles Xavier"
-      },
-      {
-        "otazka": "Hrdina Tonyho Starka v létajícím kovovém brnění.",
-        "odpoved": "Iron Man"
-      },
-      {
-        "otazka": "Soukromá detektivka se super silou z New Yorku.",
-        "odpoved": "Jessica Jones"
-      },
-      {
-        "otazka": "Mladá hrdinka z Jersey City se světelnými silami, známá jako Ms. Marvel.",
-        "odpoved": "Kamala Khan"
-      },
-      {
-        "otazka": "Hrdina z Harlemu s neprůstřelnou kůží.",
-        "odpoved": "Luke Cage"
-      },
-      {
-        "otazka": "Strážkyně Galaxie, která dotykem cítí emoce druhých.",
-        "odpoved": "Mantis"
-      },
-      {
-        "otazka": "Ředitel organizace SHIELD s páskou přes jedno oko.",
-        "odpoved": "Nick Fury"
-      },
-      {
-        "otazka": "Generálka wakandské jednotky Dora Milaje s kopím.",
-        "odpoved": "Okoye"
-      },
-      {
-        "otazka": "Civilní jméno pavoučího hrdiny z newyorského Queensu.",
-        "odpoved": "Peter Parker"
-      },
-      {
-        "otazka": "Rychlý bratr Wandy Maximoffové, který běhá rychleji než kulka.",
-        "odpoved": "Quicksilver"
-      },
-      {
-        "otazka": "Mluvící mýval a pilot Strážců Galaxie.",
-        "odpoved": "Rocket"
-      },
-      {
-        "otazka": "Pavoučí hrdina, kterého kousl radioaktivní pavouk.",
-        "odpoved": "Spider-Man"
-      },
-      {
-        "otazka": "Bůh hromu s kladivem Mjolnir a bratrem Lokim.",
+        "otazka": "Kdo je bůh hromu s kladivem Mjolnir?",
         "odpoved": "Thor"
       },
       {
-        "otazka": "Pozorovatel, který sleduje Zemi a nesmí zasahovat do dění.",
-        "odpoved": "Uatu"
+        "otazka": "Jak se jmenuje Thorovo kladivo?",
+        "odpoved": "Mjolnir"
       },
       {
-        "otazka": "Android s Kamenem mysli na čele, vytvořený z programu JARVIS.",
-        "odpoved": "Vision"
+        "otazka": "Kdo je zelený obr, do kterého se mění Bruce Banner?",
+        "odpoved": "Hulk"
       },
       {
-        "otazka": "Hrdinka Hope van Dyne, která se umí zmenšit a létat jako vosa.",
-        "odpoved": "Wasp"
-      },
-      {
-        "otazka": "Tým mutantů vedený profesorem Charlesem Xavierem.",
-        "odpoved": "X-Men"
-      },
-      {
-        "otazka": "Modrý vesmírný pirát, který pískáním ovládá létající šíp a vychoval Petera Quilla.",
-        "odpoved": "Yondu"
-      },
-      {
-        "otazka": "České označení Buckyho Barnese, anglicky Winter Soldier.",
-        "odpoved": "Zimní voják"
-      },
-      {
-        "otazka": "Film z roku 2012, ve kterém se poprvé spojí Iron Man, Kapitán Amerika, Thor a Hulk.",
-        "odpoved": "Avengers"
-      },
-      {
-        "otazka": "Film z roku 2021 o agentce Natashě Romanoffové a její adoptivní sestře.",
+        "otazka": "Jak se jmenuje špionka a bojovnice Natasha Romanoffová?",
         "odpoved": "Black Widow"
       },
       {
-        "otazka": "Film z roku 2019 o pilotce Carol Danversové, která získá kosmické síly.",
-        "odpoved": "Captain Marvel"
+        "otazka": "Kdo je lučištník Avengers s přesnou muškou?",
+        "odpoved": "Hawkeye (Clint Barton)"
       },
       {
-        "otazka": "Film o žoldákovi Wadeu Wilsonovi, který se rychle hojí a hodně mluví.",
-        "odpoved": "Deadpool"
-      },
-      {
-        "otazka": "Film z roku 2021 o nesmrtelných bytostech, které tisíce let chrání Zemi.",
-        "odpoved": "Eternals"
-      },
-      {
-        "otazka": "Tým Reeda Richardse, Sue Stormové, Johnnyho Storma a Bena Grimma.",
-        "odpoved": "Fantastická čtyřka"
-      },
-      {
-        "otazka": "Film z roku 2007 o kaskadérovi Johnnym Blazeovi s hořící lebkou.",
-        "odpoved": "Ghost Rider"
-      },
-      {
-        "otazka": "Řidič a věrný přítel Tonyho Starka ve filmech Iron Man.",
-        "odpoved": "Happy Hogan"
-      },
-      {
-        "otazka": "Mimozemská armáda, která ve filmu Avengers útočí na New York.",
-        "odpoved": "Chitauri"
-      },
-      {
-        "otazka": "Podtitul filmu Avengers z roku 2018, ve kterém Thanos sbírá kameny nekonečna.",
-        "odpoved": "Infinity War"
-      },
-      {
-        "otazka": "Režisér trilogie Strážci Galaxie.",
-        "odpoved": "James Gunn"
-      },
-      {
-        "otazka": "Kamenný přítel Thora z planety Sakaar ve filmu Thor: Ragnarök.",
-        "odpoved": "Korg"
-      },
-      {
-        "otazka": "Film z roku 2017 o stárnoucím Wolverinovi.",
-        "odpoved": "Logan"
-      },
-      {
-        "otazka": "Film o vědci, který se po pokusu o léčbu mění v upíra.",
-        "odpoved": "Morbius"
-      },
-      {
-        "otazka": "Film z roku 2008 o Bruci Bannerovi, který se mění v zeleného obra.",
-        "odpoved": "Neuvěřitelný Hulk"
-      },
-      {
-        "otazka": "Podtitul filmu Captain America, ve kterém se Avengers rozdělí na dva tábory.",
-        "odpoved": "Občanská válka"
-      },
-      {
-        "otazka": "Manželka Tonyho Starka a ředitelka firmy Stark Industries.",
-        "odpoved": "Pepper Potts"
-      },
-      {
-        "otazka": "Podtitul filmu Ant-Man a Wasp z roku 2023 o cestě do kvantové říše.",
-        "odpoved": "Quantumania"
-      },
-      {
-        "otazka": "Podtitul filmu Thor z roku 2017 o konci Asgardu.",
-        "odpoved": "Ragnarök"
-      },
-      {
-        "otazka": "Film o Peteru Quillovi, Gamore, Draxovi, Rocketovi a Grootovi.",
-        "odpoved": "Strážci Galaxie"
-      },
-      {
-        "otazka": "Podtitul druhého filmu o Thorovi z roku 2013.",
-        "odpoved": "Temný svět"
-      },
-      {
-        "otazka": "Padouch, který ukradl vibranium z Wakandy.",
-        "odpoved": "Ulysses Klaue"
-      },
-      {
-        "otazka": "Film o Eddiem Brockovi a mimozemském symbiontovi.",
-        "odpoved": "Venom"
-      },
-      {
-        "otazka": "Podtitul druhého filmu Black Panther z roku 2022.",
-        "odpoved": "Wakanda nechť žije"
-      },
-      {
-        "otazka": "Škola pro mladé mutanty ve filmech X-Men.",
-        "odpoved": "Xavierova škola"
-      },
-      {
-        "otazka": "Adoptivní sestra Natashy Romanoffové ve filmu Black Widow.",
-        "odpoved": "Yelena Belova"
-      },
-      {
-        "otazka": "Rukavice, do které Thanos vkládá kameny nekonečna.",
-        "odpoved": "Zlatá rukavice"
-      },
-      {
-        "otazka": "Český překlad jména hrdiny Iron Man.",
-        "odpoved": "Železný muž"
-      },
-      {
-        "otazka": "Herec, který hraje Sama Wilsona, Falcona a nového Kapitána Ameriku.",
-        "odpoved": "Anthony Mackie"
-      },
-      {
-        "otazka": "Herečka, která hraje Carol Danversovou, tedy Captain Marvel.",
-        "odpoved": "Brie Larson"
-      },
-      {
-        "otazka": "Herečka, která hraje bohyni smrti Helu ve filmu Thor: Ragnarök.",
-        "odpoved": "Cate Blanchett"
-      },
-      {
-        "otazka": "Herec, který hraje Draxe Ničitele ze Strážců Galaxie.",
-        "odpoved": "Dave Bautista"
-      },
-      {
-        "otazka": "Herečka, která hraje Wandu Maximoffovou.",
-        "odpoved": "Elizabeth Olsen"
-      },
-      {
-        "otazka": "Herečka, která hraje Yelenu Belovovou.",
-        "odpoved": "Florence Pugh"
-      },
-      {
-        "otazka": "Herečka, která hraje Pepper Pottsovou.",
-        "odpoved": "Gwyneth Paltrow"
-      },
-      {
-        "otazka": "Herec, který hraje Wolverina s kovovými drápy.",
-        "odpoved": "Hugh Jackman"
-      },
-      {
-        "otazka": "Herec, který hraje boha hromu Thora.",
-        "odpoved": "Chris Hemsworth"
-      },
-      {
-        "otazka": "Herec, který hraje Heimdalla, strážce duhového mostu Bifrost.",
-        "odpoved": "Idris Elba"
-      },
-      {
-        "otazka": "Herec, který hraje lukostřelce Clinta Bartona.",
-        "odpoved": "Jeremy Renner"
-      },
-      {
-        "otazka": "Herečka, která hraje modrou Nebulu.",
-        "odpoved": "Karen Gillan"
-      },
-      {
-        "otazka": "Herečka, která hraje wakandskou princeznu Shuri.",
-        "odpoved": "Letitia Wright"
-      },
-      {
-        "otazka": "Herec, který hraje Bruce Bannera, tedy Hulka.",
-        "odpoved": "Mark Ruffalo"
-      },
-      {
-        "otazka": "Herečka, která hraje vědkyni Jane Fosterovou.",
-        "odpoved": "Natalie Portman"
-      },
-      {
-        "otazka": "Herec, který hraje Marca Spectora, tedy Moon Knighta.",
-        "odpoved": "Oscar Isaac"
-      },
-      {
-        "otazka": "Herec, který hraje Scotta Langa, tedy Ant-Mana.",
-        "odpoved": "Paul Rudd"
-      },
-      {
-        "otazka": "Herec, který hraje Tonyho Starka, tedy Iron Mana.",
-        "odpoved": "Robert Downey"
-      },
-      {
-        "otazka": "Herečka, která hraje Natashu Romanoffovou, tedy Black Widow.",
-        "odpoved": "Scarlett Johansson"
-      },
-      {
-        "otazka": "Herec, který hraje Petera Parkera, tedy Spider-Mana.",
-        "odpoved": "Tom Holland"
-      },
-      {
-        "otazka": "Herec, který v angličtině mluví hlasem Groota.",
-        "odpoved": "Vin Diesel"
-      },
-      {
-        "otazka": "Herec, který hraje Normana Osborna, tedy Green Goblina.",
-        "odpoved": "Willem Dafoe"
-      },
-      {
-        "otazka": "Herečka, která hraje Americu Chavezovou ve filmu Doctor Strange v mnohovesmíru šílenství.",
-        "odpoved": "Xochitl Gomez"
-      },
-      {
-        "otazka": "Herečka, která hraje MJ ve filmech o Spider-Manovi s Tomem Hollandem.",
-        "odpoved": "Zendaya"
-      },
-      {
-        "otazka": "Záporák Emil Blonsky, který se mění v obří monstrum a bojuje s Hulkem.",
-        "odpoved": "Abomination"
-      },
-      {
-        "otazka": "Zabiják s dokonalou muškou a nepřítel Daredevila.",
-        "odpoved": "Bullseye"
-      },
-      {
-        "otazka": "Červený symbiont Cletuse Kasadyho a nepřítel Venoma.",
-        "odpoved": "Carnage"
-      },
-      {
-        "otazka": "Záporák Otto Octavius se čtyřmi kovovými chapadly.",
-        "odpoved": "Doctor Octopus"
-      },
-      {
-        "otazka": "Záporák Max Dillon, který ovládá elektřinu a bojuje se Spider-Manem.",
-        "odpoved": "Electro"
-      },
-      {
-        "otazka": "Příjmení Wilsona, zločineckého bosse zvaného Kingpin.",
-        "odpoved": "Fisk"
-      },
-      {
-        "otazka": "Záporák Norman Osborn na létajícím kluzáku, nepřítel Spider-Mana.",
-        "odpoved": "Green Goblin"
-      },
-      {
-        "otazka": "Bohyně smrti a starší sestra Thora.",
-        "odpoved": "Hela"
-      },
-      {
-        "otazka": "Záporák Dmitri Smerďakov, mistr převleků a nepřítel Spider-Mana.",
-        "odpoved": "Chameleon"
-      },
-      {
-        "otazka": "Záporák s elektrickými biči z filmu Iron Man 2.",
-        "odpoved": "Ivan Vanko"
-      },
-      {
-        "otazka": "Nezastavitelný mutant Cain Marko v obří helmě.",
-        "odpoved": "Juggernaut"
-      },
-      {
-        "otazka": "Záporák Erik Stevens, který vyzve krále Wakandy na souboj.",
-        "odpoved": "Killmonger"
-      },
-      {
-        "otazka": "Bůh lsti a adoptivní bratr Thora.",
-        "odpoved": "Loki"
-      },
-      {
-        "otazka": "Mutant Erik Lehnsherr, který ovládá kov a magnetismus.",
-        "odpoved": "Magneto"
-      },
-      {
-        "otazka": "Modrá adoptivní dcera Thanose a sestra Gamory.",
-        "odpoved": "Nebula"
-      },
-      {
-        "otazka": "Bývalý společník Tonyho Starka a záporák prvního filmu Iron Man.",
-        "odpoved": "Obadiah Stane"
-      },
-      {
-        "otazka": "Členka Thanosova Černého řádu bojující s kopím.",
-        "odpoved": "Proxima Midnight"
-      },
-      {
-        "otazka": "Civilní jméno záporáka Mysterio, který vytváří dokonalé iluze.",
-        "odpoved": "Quentin Beck"
-      },
-      {
-        "otazka": "České označení záporáka Johanna Schmidta, anglicky Red Skull.",
-        "odpoved": "Rudá lebka"
-      },
-      {
-        "otazka": "Ohnivý démon, který ve filmu Thor: Ragnarök zničí Asgard.",
-        "odpoved": "Surtur"
-      },
-      {
-        "otazka": "Titán, který sbírá kameny nekonečna do své rukavice.",
+        "otazka": "Kdo je padouch, který v Avengers sesbíral kameny nekonečna a lusknutím vymazal polovinu života?",
         "odpoved": "Thanos"
       },
       {
-        "otazka": "Robot vytvořený Tonym Starkem a Brucem Bannerem, který chce zničit lidstvo.",
+        "otazka": "Kolik kamenů nekonečna existuje?",
+        "odpoved": "Šest"
+      },
+      {
+        "otazka": "Jak se jmenuje rukavice, do které se kameny nekonečna zasazují?",
+        "odpoved": "Rukavice nekonečna (Infinity Gauntlet)"
+      },
+      {
+        "otazka": "Který kámen nekonečna je v Lokiho žezlu a ve Visionově čele?",
+        "odpoved": "Kámen mysli"
+      },
+      {
+        "otazka": "Který kámen nekonečna ovládá čas a střeží ho Doctor Strange?",
+        "odpoved": "Kámen času"
+      },
+      {
+        "otazka": "Který kámen nekonečna ovládá prostor a byl v Tesseractu?",
+        "odpoved": "Kámen prostoru"
+      },
+      {
+        "otazka": "Který kámen nekonečna ovládá duše a hlídá ho Red Skull?",
+        "odpoved": "Kámen duše"
+      },
+      {
+        "otazka": "Který kámen nekonečna ovládá sílu a byl v Orbovi?",
+        "odpoved": "Kámen síly"
+      },
+      {
+        "otazka": "Který kámen nekonečna ovládá realitu a byl v Aetheru?",
+        "odpoved": "Kámen reality"
+      },
+      {
+        "otazka": "Kdo zabil Thanose podruhé, když už neměl kameny?",
+        "odpoved": "Thor (usekl mu hlavu)"
+      },
+      {
+        "otazka": "Kdo v Endgame luskl prsty a obětoval se, aby porazil Thanose?",
+        "odpoved": "Tony Stark (Iron Man)"
+      },
+      {
+        "otazka": "Kdo se obětoval na Vormiru, aby Hawkeye získal kámen duše?",
+        "odpoved": "Black Widow (Natasha Romanoffová)"
+      },
+      {
+        "otazka": "Kdo zabil Lokioho v Infinity War?",
+        "odpoved": "Thanos"
+      },
+      {
+        "otazka": "Kdo zabil Visiona v Infinity War?",
+        "odpoved": "Thanos (vytrhl mu kámen mysli)"
+      },
+      {
+        "otazka": "Kdo zabil Gamoru v Infinity War?",
+        "odpoved": "Thanos (obětoval ji pro kámen duše)"
+      },
+      {
+        "otazka": "Kdo je Thorův adoptivní bratr a bůh lsti?",
+        "odpoved": "Loki"
+      },
+      {
+        "otazka": "Jak se jmenuje král Wakandy v obleku z vibrania?",
+        "odpoved": "Black Panther (T'Challa)"
+      },
+      {
+        "otazka": "Z jakého kovu je štít Kapitána Ameriky a oblek Black Panthera?",
+        "odpoved": "Vibranium"
+      },
+      {
+        "otazka": "Jak se jmenuje země Black Panthera?",
+        "odpoved": "Wakanda"
+      },
+      {
+        "otazka": "Kdo je čaroděj, který chrání Zemi před magickými hrozbami a nosí Oko Agamotto?",
+        "odpoved": "Doctor Strange"
+      },
+      {
+        "otazka": "Jak se jmenuje artefakt Doctora Strange s kamenem času?",
+        "odpoved": "Oko Agamotto"
+      },
+      {
+        "otazka": "Kdo je pavoučí hrdina, kterého kousl radioaktivní pavouk?",
+        "odpoved": "Spider-Man (Peter Parker)"
+      },
+      {
+        "otazka": "Jak se jmenuje umělá inteligence Tonyho Starka, ze které vznikl Vision?",
+        "odpoved": "J.A.R.V.I.S."
+      },
+      {
+        "otazka": "Kdo je android s kamenem mysli v čele, milý Wandy?",
+        "odpoved": "Vision"
+      },
+      {
+        "otazka": "Jak se jmenuje čarodějka s červenou magií, sestra Quicksilvera?",
+        "odpoved": "Wanda Maximoffová (Scarlet Witch)"
+      },
+      {
+        "otazka": "Kdo je rychlý hrdina, bratr Wandy, který zemřel v Age of Ultron?",
+        "odpoved": "Quicksilver (Pietro Maximoff)"
+      },
+      {
+        "otazka": "Kdo zabil Quicksilvera v Age of Ultron?",
+        "odpoved": "Ultron (jeho roboti ho zastřelili, když chránil Hawkeye a dítě)"
+      },
+      {
+        "otazka": "Kdo je robotický padouch, kterého vytvořil Tony Stark a chtěl vyhladit lidstvo?",
         "odpoved": "Ultron"
       },
       {
-        "otazka": "Záporák Adrian Toomes s velkými mechanickými křídly, nepřítel Spider-Mana.",
-        "odpoved": "Vulture"
+        "otazka": "Jak se jmenuje organizace, kterou vedl Nick Fury?",
+        "odpoved": "S.H.I.E.L.D."
       },
       {
-        "otazka": "Otec Shang-Chiho a majitel deseti mocných prstenů.",
+        "otazka": "Kdo je jednooký ředitel S.H.I.E.L.D.u, který dal Avengers dohromady?",
+        "odpoved": "Nick Fury"
+      },
+      {
+        "otazka": "Jak se jmenuje tajná nacistická organizace, nepřítel Kapitána Ameriky?",
+        "odpoved": "Hydra"
+      },
+      {
+        "otazka": "Kdo je padouch s červenou lebkou, první nepřítel Kapitána Ameriky?",
+        "odpoved": "Red Skull"
+      },
+      {
+        "otazka": "Kdo je Zimní voják, nejlepší přítel Steva Rogerse?",
+        "odpoved": "Bucky Barnes"
+      },
+      {
+        "otazka": "Jak se jmenuje létající loď S.H.I.E.L.D.u?",
+        "odpoved": "Helicarrier"
+      },
+      {
+        "otazka": "Kdo je kapitánka s obrovskou silou, která umí létat a svítit energií?",
+        "odpoved": "Captain Marvel (Carol Danversová)"
+      },
+      {
+        "otazka": "Kdo je stromový hrdina ze Strážců galaxie, který říká jen své jméno?",
+        "odpoved": "Groot"
+      },
+      {
+        "otazka": "Jak se jmenuje mývalí vynálezce ze Strážců galaxie?",
+        "odpoved": "Rocket"
+      },
+      {
+        "otazka": "Kdo je vůdce Strážců galaxie, poloviční člověk s walkmanem?",
+        "odpoved": "Star-Lord (Peter Quill)"
+      },
+      {
+        "otazka": "Jak se jmenuje zelená bojovnice, adoptivní dcera Thanose?",
+        "odpoved": "Gamora"
+      },
+      {
+        "otazka": "Kdo je sestra Gamory s robotickými částmi těla?",
+        "odpoved": "Nebula"
+      },
+      {
+        "otazka": "Kdo je ničitel, který chtěl zničit Xandar kamenem síly?",
+        "odpoved": "Ronan"
+      },
+      {
+        "otazka": "Jak se jmenuje Thorova sestra, bohyně smrti, která zničila Mjolnir?",
+        "odpoved": "Hela"
+      },
+      {
+        "otazka": "Kdo zničil Thorovo kladivo Mjolnir?",
+        "odpoved": "Hela"
+      },
+      {
+        "otazka": "Jak se jmenuje Thorova nová sekera z Endgame a Infinity War?",
+        "odpoved": "Stormbreaker"
+      },
+      {
+        "otazka": "Kdo je otec Thora a krále Asgardu?",
+        "odpoved": "Odin"
+      },
+      {
+        "otazka": "Jak se jmenuje říše, odkud pochází Thor?",
+        "odpoved": "Asgard"
+      },
+      {
+        "otazka": "Kdo je strážce duhového mostu Bifröstu?",
+        "odpoved": "Heimdall"
+      },
+      {
+        "otazka": "Jak se jmenuje duhový most mezi světy?",
+        "odpoved": "Bifröst"
+      },
+      {
+        "otazka": "Kdo je padouch z Ant-Mana, který ukradl oblek Yellowjacket?",
+        "odpoved": "Darren Cross (Yellowjacket)"
+      },
+      {
+        "otazka": "Jak se jmenuje hrdina, který se umí zmenšit na velikost mravence?",
+        "odpoved": "Ant-Man (Scott Lang)"
+      },
+      {
+        "otazka": "Kdo je dcera Hanka Pyma, která se stala Wasp?",
+        "odpoved": "Hope van Dyneová"
+      },
+      {
+        "otazka": "Jak se jmenují částice, které umožňují zmenšování v Ant-Manovi?",
+        "odpoved": "Pymovy částice"
+      },
+      {
+        "otazka": "Kdo je padouch ze Spider-Mana s mechanickými křídly?",
+        "odpoved": "Vulture (Adrian Toomes)"
+      },
+      {
+        "otazka": "Kdo je padouch, který v Civil War poštval Avengers proti sobě?",
+        "odpoved": "Zemo"
+      },
+      {
+        "otazka": "Kdo zabil rodiče Tonyho Starka?",
+        "odpoved": "Zimní voják (Bucky Barnes, ovládaný Hydrou)"
+      },
+      {
+        "otazka": "Jak se jmenuje dohoda, kvůli které se Avengers rozdělili v Civil War?",
+        "odpoved": "Sokovijské dohody"
+      },
+      {
+        "otazka": "Kdo je královna Wakandy a matka T'Chally?",
+        "odpoved": "Ramonda"
+      },
+      {
+        "otazka": "Jak se jmenuje sestřička T'Chally, geniální vynálezkyně?",
+        "odpoved": "Shuri"
+      },
+      {
+        "otazka": "Kdo je padouch Black Panthera, bratranec T'Chally?",
+        "odpoved": "Killmonger (Erik Stevens)"
+      },
+      {
+        "otazka": "Kdo zabil T'Chakku, otce T'Chally, ve Vídni?",
+        "odpoved": "Zemo (nastražil bombu)"
+      },
+      {
+        "otazka": "Jak se jmenuje kov, ze kterého je kostra Wolverina?",
+        "odpoved": "Adamantium"
+      },
+      {
+        "otazka": "Kdo je mutant s drápy a hojivým faktorem?",
+        "odpoved": "Wolverine (Logan)"
+      },
+      {
+        "otazka": "Kdo je vůdce X-Menů na vozíku, který čte myšlenky?",
+        "odpoved": "Profesor X (Charles Xavier)"
+      },
+      {
+        "otazka": "Kdo je padouch X-Menů, který ovládá kov?",
+        "odpoved": "Magneto"
+      },
+      {
+        "otazka": "Jak se jmenuje skupina mutantích hrdinů profesora Xaviera?",
+        "odpoved": "X-Men"
+      },
+      {
+        "otazka": "Kdo je hrdina s gumovým tělem z Fantastické čtyřky?",
+        "odpoved": "Mr. Fantastic (Reed Richards)"
+      },
+      {
+        "otazka": "Kdo je kamenný hrdina z Fantastické čtyřky?",
+        "odpoved": "Thing (Ben Grimm)"
+      },
+      {
+        "otazka": "Kdo je padouch Fantastické čtyřky v kovové masce?",
+        "odpoved": "Doctor Doom"
+      },
+      {
+        "otazka": "Jak se jmenuje upírský lovec upírů s mečem?",
+        "odpoved": "Blade"
+      },
+      {
+        "otazka": "Kdo je slepý právník, který v noci bojuje jako Daredevil?",
+        "odpoved": "Matt Murdock"
+      },
+      {
+        "otazka": "Jak se jmenuje město, kde žijí Avengers a Spider-Man?",
+        "odpoved": "New York"
+      },
+      {
+        "otazka": "Jak se jmenuje věž, která byla sídlem Avengers v New Yorku?",
+        "odpoved": "Avengers Tower (dříve Stark Tower)"
+      },
+      {
+        "otazka": "Kdo je umělá inteligence, která nahradila J.A.R.V.I.S.e v brnění Iron Mana?",
+        "odpoved": "F.R.I.D.A.Y."
+      },
+      {
+        "otazka": "Jak se jmenuje Tonyho manželka a ředitelka Stark Industries?",
+        "odpoved": "Pepper Pottsová"
+      },
+      {
+        "otazka": "Kdo je nejlepší přítel Tonyho Starka v brnění War Machine?",
+        "odpoved": "James Rhodes (Rhodey)"
+      },
+      {
+        "otazka": "Jak se jmenuje oblek, ve kterém létá James Rhodes?",
+        "odpoved": "War Machine"
+      },
+      {
+        "otazka": "Kdo je padouch Iron Mana s elektrickými biči?",
+        "odpoved": "Whiplash (Ivan Vanko)"
+      },
+      {
+        "otazka": "Kdo je padouch Iron Mana, který si říkal Mandarin, ale byl to herec?",
+        "odpoved": "Trevor Slattery"
+      },
+      {
+        "otazka": "Jak se jmenuje organizace deseti prstenů?",
+        "odpoved": "Ten Rings"
+      },
+      {
+        "otazka": "Kdo je hrdina s deseti kouzelnými prsteny na pažích?",
+        "odpoved": "Shang-Chi"
+      },
+      {
+        "otazka": "Kdo je otec Shang-Chiho a vůdce Ten Rings?",
         "odpoved": "Wenwu"
       },
       {
-        "otazka": "Záporák Darren Cross v bojovém obleku z filmu Ant-Man.",
-        "odpoved": "Yellowjacket"
+        "otazka": "Jak se jmenuje věčná bojovnice, která umí měnit hmotu?",
+        "odpoved": "Sersi"
       },
       {
-        "otazka": "Příjmení barona Helmuta, který v Občanské válce rozdělil Avengers.",
-        "odpoved": "Zemo"
+        "otazka": "Kdo jsou nesmrtelní hrdinové, které na Zemi poslali Celestiálové?",
+        "odpoved": "Eternals (Věční)"
+      },
+      {
+        "otazka": "Jak se jmenuje obří bytost, která stvořila Eternals a Devianty?",
+        "odpoved": "Celestiál (Arishem)"
+      },
+      {
+        "otazka": "Kdo je bohyně lásky a války, Thorova bývalá přítelkyně s Mjolnirem?",
+        "odpoved": "Jane Fosterová (Mighty Thor)"
+      },
+      {
+        "otazka": "Kdo je padouch, který zabíjel bohy a unesl děti z Nového Asgardu?",
+        "odpoved": "Gorr, řezník bohů"
+      },
+      {
+        "otazka": "Jak se jmenuje Thorova adoptivní dcera z Love and Thunder?",
+        "odpoved": "Love"
+      },
+      {
+        "otazka": "Kdo je nový Captain America po Stevu Rogersovi?",
+        "odpoved": "Sam Wilson (dříve Falcon)"
+      },
+      {
+        "otazka": "Jak se jmenuje Samův létající oblek s křídly?",
+        "odpoved": "Falcon"
+      },
+      {
+        "otazka": "Kdo je americký agent, který se stal padouchem U.S. Agent?",
+        "odpoved": "John Walker"
+      },
+      {
+        "otazka": "Jak se jmenuje dcera Steva Rogerse? Chyták: žádnou nemá, kdo je jeho životní láska z války?",
+        "odpoved": "Peggy Carterová"
+      },
+      {
+        "otazka": "Kdo je neteř Peggy Carterové a agentka S.H.I.E.L.D.u?",
+        "odpoved": "Sharon Carterová"
+      },
+      {
+        "otazka": "Jak se jmenuje kocour Captain Marvel, který je ve skutečnosti Flerken?",
+        "odpoved": "Goose"
+      },
+      {
+        "otazka": "Kdo je mimozemská rasa měňavců z Captain Marvel?",
+        "odpoved": "Skrullové"
+      },
+      {
+        "otazka": "Kdo je vůdce Skrullů, který hledal domov pro svůj lid?",
+        "odpoved": "Talos"
+      },
+      {
+        "otazka": "Jak se jmenuje planeta, odkud pochází Thanos?",
+        "odpoved": "Titan"
+      },
+      {
+        "otazka": "Kdo je Thanosův adoptivní syn s telekinetickými schopnostmi?",
+        "odpoved": "Ebony Maw"
+      },
+      {
+        "otazka": "Jak se jmenuje Thanosova černá armáda oblud?",
+        "odpoved": "Outriders"
+      },
+      {
+        "otazka": "Kdo zabil Ebonyho Mawa v Infinity War?",
+        "odpoved": "Iron Man a Spider-Man (vyhodili ho do vesmíru)"
+      },
+      {
+        "otazka": "Kdo usekl Thanosovi ruku s rukavicí v Endgame?",
+        "odpoved": "Thor"
+      },
+      {
+        "otazka": "Jak se jmenuje kouzelný plášť Doctora Strange, který si ho sám vybral?",
+        "odpoved": "Plášť levitace"
+      },
+      {
+        "otazka": "Kdo je učitelka Doctora Strange, Nejvyšší čarodějka?",
+        "odpoved": "Ancient One"
+      },
+      {
+        "otazka": "Kdo je padouch Doctora Strange, který chtěl věčný život od Dormammu?",
+        "odpoved": "Kaecilius"
+      },
+      {
+        "otazka": "Jak se jmenuje temná bytost z temné dimenze, se kterou Strange vyjednával?",
+        "odpoved": "Dormammu"
+      },
+      {
+        "otazka": "Kdo je kamarád Doctora Strange, který se stal padouchem Mordo?",
+        "odpoved": "Karl Mordo"
+      },
+      {
+        "otazka": "Jak se jmenuje čarodějka, která v Multiverse of Madness honila Americu Chavezovou?",
+        "odpoved": "Wanda Maximoffová (Scarlet Witch)"
+      },
+      {
+        "otazka": "Kdo je dívka, která umí cestovat mezi vesmíry a má hvězdné portály?",
+        "odpoved": "America Chavezová"
+      },
+      {
+        "otazka": "Jak se jmenuje kniha temné magie, ze které četla Wanda?",
+        "odpoved": "Darkhold"
       }
     ]
   },
@@ -14270,6 +14407,394 @@ const SADY = [
       {
         "otazka": "Písemné podněty, které občané podávají úřadům.",
         "odpoved": "Žádosti"
+      },
+      {
+        "otazka": "Jak se jmenuje základní zákon státu, který určuje práva občanů a uspořádání moci?",
+        "odpoved": "Ústava"
+      },
+      {
+        "otazka": "Kdo je v České republice hlavou státu?",
+        "odpoved": "Prezident"
+      },
+      {
+        "otazka": "Jak často se v České republice volí Poslanecká sněmovna?",
+        "odpoved": "Každé 4 roky"
+      },
+      {
+        "otazka": "Kolik poslanců má Poslanecká sněmovna?",
+        "odpoved": "200"
+      },
+      {
+        "otazka": "Kolik senátorů má Senát Parlamentu ČR?",
+        "odpoved": "81"
+      },
+      {
+        "otazka": "Na jak dlouho se volí senátoři?",
+        "odpoved": "Na 6 let"
+      },
+      {
+        "otazka": "Od kolika let může občan ČR volit?",
+        "odpoved": "Od 18 let"
+      },
+      {
+        "otazka": "Jak se říká hlasování všech občanů o důležité otázce?",
+        "odpoved": "Referendum"
+      },
+      {
+        "otazka": "Co znamená zkratka EU?",
+        "odpoved": "Evropská unie"
+      },
+      {
+        "otazka": "Ve kterém městě sídlí Evropský parlament?",
+        "odpoved": "Štrasburk (a Brusel)"
+      },
+      {
+        "otazka": "Kolik členských států má Evropská unie?",
+        "odpoved": "27"
+      },
+      {
+        "otazka": "Kdy vstoupila Česká republika do Evropské unie?",
+        "odpoved": "1. května 2004"
+      },
+      {
+        "otazka": "Kdy vstoupila Česká republika do NATO?",
+        "odpoved": "12. března 1999"
+      },
+      {
+        "otazka": "Jak se jmenuje rozdělení moci na zákonodárnou, výkonnou a soudní?",
+        "odpoved": "Dělba moci"
+      },
+      {
+        "otazka": "Kdo vykonává zákonodárnou moc v ČR?",
+        "odpoved": "Parlament (Poslanecká sněmovna a Senát)"
+      },
+      {
+        "otazka": "Kdo vykonává výkonnou moc v ČR?",
+        "odpoved": "Vláda a prezident"
+      },
+      {
+        "otazka": "Kdo vykonává soudní moc v ČR?",
+        "odpoved": "Soudy"
+      },
+      {
+        "otazka": "Jak se jmenuje nejvyšší soudní orgán, který hlídá ústavnost zákonů?",
+        "odpoved": "Ústavní soud"
+      },
+      {
+        "otazka": "Kde sídlí Ústavní soud ČR?",
+        "odpoved": "V Brně"
+      },
+      {
+        "otazka": "Jak se říká právu každého vyjádřit svůj názor?",
+        "odpoved": "Svoboda slova (svoboda projevu)"
+      },
+      {
+        "otazka": "Jak se jmenuje dokument z roku 1991 o základních právech v ČR?",
+        "odpoved": "Listina základních práv a svobod"
+      },
+      {
+        "otazka": "Co je to cenzura?",
+        "odpoved": "Omezování a zakazování informací a názorů státem"
+      },
+      {
+        "otazka": "Jak se říká vládě lidu z řečtiny?",
+        "odpoved": "Demokracie"
+      },
+      {
+        "otazka": "Ze kterých řeckých slov vzniklo slovo demokracie?",
+        "odpoved": "Démos (lid) a kratos (vláda)"
+      },
+      {
+        "otazka": "Ve které zemi vznikla demokracie ve starověku?",
+        "odpoved": "V Athénách (Řecko)"
+      },
+      {
+        "otazka": "Kdo byl prvním prezidentem Československa?",
+        "odpoved": "Tomáš Garrigue Masaryk"
+      },
+      {
+        "otazka": "Kdy vzniklo samostatné Československo?",
+        "odpoved": "28. října 1918"
+      },
+      {
+        "otazka": "Kdy vznikla samostatná Česká republika?",
+        "odpoved": "1. ledna 1993"
+      },
+      {
+        "otazka": "Jak se jmenuje událost z listopadu 1989, která ukončila komunistickou vládu?",
+        "odpoved": "Sametová revoluce"
+      },
+      {
+        "otazka": "Který den slavíme Den boje za svobodu a demokracii?",
+        "odpoved": "17. listopadu"
+      },
+      {
+        "otazka": "Kdo byl prvním prezidentem České republiky?",
+        "odpoved": "Václav Havel"
+      },
+      {
+        "otazka": "Jak se jmenuje volba, při které se vybírá prezident?",
+        "odpoved": "Prezidentská volba"
+      },
+      {
+        "otazka": "Co musí kandidát na prezidenta získat, aby vyhrál v prvním kole?",
+        "odpoved": "Více než polovinu platných hlasů"
+      },
+      {
+        "otazka": "Jak se říká straně nebo hnutí, které sestavuje vládu?",
+        "odpoved": "Vládní koalice (nebo vítězná strana)"
+      },
+      {
+        "otazka": "Kdo jmenuje předsedu vlády?",
+        "odpoved": "Prezident"
+      },
+      {
+        "otazka": "Kdo schvaluje státní rozpočet?",
+        "odpoved": "Poslanecká sněmovna"
+      },
+      {
+        "otazka": "Jak se jmenuje kontrolní orgán hospodaření státu?",
+        "odpoved": "Nejvyšší kontrolní úřad (NKÚ)"
+      },
+      {
+        "otazka": "Co je to opozice?",
+        "odpoved": "Strany, které nejsou ve vládě a kontrolují ji"
+      },
+      {
+        "otazka": "Jak se říká tajnému hlasování ve volbách?",
+        "odpoved": "Tajné volby (hlasování za plentou)"
+      },
+      {
+        "otazka": "Kolik procent hlasů musí strana získat, aby se dostala do Poslanecké sněmovny?",
+        "odpoved": "5 procent"
+      },
+      {
+        "otazka": "Jak se jmenuje volební systém, kde se mandáty rozdělují podle podílu hlasů?",
+        "odpoved": "Poměrný volební systém"
+      },
+      {
+        "otazka": "Kdo volí starostu obce?",
+        "odpoved": "Zastupitelstvo obce"
+      },
+      {
+        "otazka": "Jak často se konají komunální volby?",
+        "odpoved": "Každé 4 roky"
+      },
+      {
+        "otazka": "Kolik krajů má Česká republika?",
+        "odpoved": "14 (13 krajů a Praha)"
+      },
+      {
+        "otazka": "Jak se jmenuje zastupitelský orgán kraje?",
+        "odpoved": "Zastupitelstvo kraje (krajské zastupitelstvo)"
+      },
+      {
+        "otazka": "Kdo stojí v čele kraje?",
+        "odpoved": "Hejtman"
+      },
+      {
+        "otazka": "Co je to petice?",
+        "odpoved": "Písemná žádost občanů podepsaná mnoha lidmi"
+      },
+      {
+        "otazka": "Od kolika podpisů musí Parlament projednat petici?",
+        "odpoved": "10 000 podpisů"
+      },
+      {
+        "otazka": "Jak se jmenuje ochránce práv občanů vůči úřadům?",
+        "odpoved": "Ombudsman (veřejný ochránce práv)"
+      },
+      {
+        "otazka": "Co znamená, že volby jsou svobodné?",
+        "odpoved": "Každý si může vybrat bez nátlaku a strachu"
+      },
+      {
+        "otazka": "Jak se říká režimu, kde vládne jeden člověk nebo skupina bez svobodných voleb?",
+        "odpoved": "Diktatura (totalita)"
+      },
+      {
+        "otazka": "Kdo byl diktátorem v Německu za druhé světové války?",
+        "odpoved": "Adolf Hitler"
+      },
+      {
+        "otazka": "Kdo byl diktátorem v Sovětském svazu po Leninovi?",
+        "odpoved": "Josif Stalin"
+      },
+      {
+        "otazka": "Jak se jmenovala tajná policie komunistického Československa?",
+        "odpoved": "StB (Státní bezpečnost)"
+      },
+      {
+        "otazka": "Kdy proběhl komunistický převrat v Československu?",
+        "odpoved": "V únoru 1948"
+      },
+      {
+        "otazka": "Jak se jmenovalo období uvolnění v Československu roku 1968?",
+        "odpoved": "Pražské jaro"
+      },
+      {
+        "otazka": "Který stát napadl Československo v srpnu 1968?",
+        "odpoved": "Sovětský svaz (vojska Varšavské smlouvy)"
+      },
+      {
+        "otazka": "Jak se jmenuje mezinárodní organizace pro mír se sídlem v New Yorku?",
+        "odpoved": "OSN (Organizace spojených národů)"
+      },
+      {
+        "otazka": "Kolik stálých členů má Rada bezpečnosti OSN?",
+        "odpoved": "Pět"
+      },
+      {
+        "otazka": "Jak se jmenuje vojenská aliance západních států?",
+        "odpoved": "NATO"
+      },
+      {
+        "otazka": "Co znamená zkratka NATO?",
+        "odpoved": "Severoatlantická aliance"
+      },
+      {
+        "otazka": "Jak se jmenuje hymna Evropské unie?",
+        "odpoved": "Óda na radost"
+      },
+      {
+        "otazka": "Kolik hvězd je na vlajce Evropské unie?",
+        "odpoved": "12"
+      },
+      {
+        "otazka": "Jaké barvy má vlajka Evropské unie?",
+        "odpoved": "Modrá a zlaté hvězdy"
+      },
+      {
+        "otazka": "Kdo napsal českou státní hymnu Kde domov můj?",
+        "odpoved": "Josef Kajetán Tyl (text) a František Škroup (hudba)"
+      },
+      {
+        "otazka": "Jak se jmenuje český státní znak s lvem?",
+        "odpoved": "Velký státní znak"
+      },
+      {
+        "otazka": "Které tři historické země tvoří Českou republiku?",
+        "odpoved": "Čechy, Morava a Slezsko"
+      },
+      {
+        "otazka": "Jak se jmenuje sídlo prezidenta ČR?",
+        "odpoved": "Pražský hrad"
+      },
+      {
+        "otazka": "Jak se jmenuje sídlo Poslanecké sněmovny?",
+        "odpoved": "Thunovský palác v Praze"
+      },
+      {
+        "otazka": "Kde sídlí Senát Parlamentu ČR?",
+        "odpoved": "Valdštejnský palác v Praze"
+      },
+      {
+        "otazka": "Kdo podepisuje zákony v ČR?",
+        "odpoved": "Prezident, předseda vlády a předseda Poslanecké sněmovny"
+      },
+      {
+        "otazka": "Co může prezident udělat se zákonem, se kterým nesouhlasí?",
+        "odpoved": "Vetovat ho (vrátit sněmovně)"
+      },
+      {
+        "otazka": "Kolik poslanců je potřeba k přehlasování prezidentova veta?",
+        "odpoved": "101 poslanců"
+      },
+      {
+        "otazka": "Jak se jmenuje návrh zákona před schválením?",
+        "odpoved": "Návrh zákona (předloha)"
+      },
+      {
+        "otazka": "Kdo může navrhovat zákony v ČR?",
+        "odpoved": "Poslanci, Senát, vláda a krajská zastupitelstva"
+      },
+      {
+        "otazka": "Co je to imunita poslanců?",
+        "odpoved": "Ochrana před trestním stíháním bez souhlasu sněmovny"
+      },
+      {
+        "otazka": "Jak se jmenuje hlasování poslanců o důvěře vládě?",
+        "odpoved": "Hlasování o důvěře"
+      },
+      {
+        "otazka": "Co se stane, když vláda ztratí důvěru sněmovny?",
+        "odpoved": "Musí podat demisi"
+      },
+      {
+        "otazka": "Jak se jmenuje právo občanů shromažďovat se na náměstí?",
+        "odpoved": "Právo shromažďovací"
+      },
+      {
+        "otazka": "Jak se jmenuje právo zakládat spolky a strany?",
+        "odpoved": "Právo sdružovací"
+      },
+      {
+        "otazka": "Co je to diskriminace?",
+        "odpoved": "Nespravedlivé zacházení s lidmi kvůli jejich odlišnosti"
+      },
+      {
+        "otazka": "Jak se jmenuje zásada, že všichni lidé mají stejná práva?",
+        "odpoved": "Rovnost před zákonem"
+      },
+      {
+        "otazka": "Kdy byla přijata Všeobecná deklarace lidských práv?",
+        "odpoved": "10. prosince 1948"
+      },
+      {
+        "otazka": "Jak se jmenuje den, kdy si připomínáme lidská práva?",
+        "odpoved": "10. prosince (Den lidských práv)"
+      },
+      {
+        "otazka": "Kdo byl americkým prezidentem za občanské války a zrušil otroctví?",
+        "odpoved": "Abraham Lincoln"
+      },
+      {
+        "otazka": "Kdo byl prvním prezidentem Spojených států amerických?",
+        "odpoved": "George Washington"
+      },
+      {
+        "otazka": "Kolik let trvá volební období prezidenta USA?",
+        "odpoved": "4 roky"
+      },
+      {
+        "otazka": "Jak se jmenuje parlament Velké Británie?",
+        "odpoved": "Parlament (Dolní a Horní sněmovna)"
+      },
+      {
+        "otazka": "Kdo je hlavou státu ve Velké Británii?",
+        "odpoved": "Král (monarcha)"
+      },
+      {
+        "otazka": "Jak se jmenuje země, kde ženy získaly volební právo jako první na světě roku 1893?",
+        "odpoved": "Nový Zéland"
+      },
+      {
+        "otazka": "Kdy získaly ženy v Československu volební právo?",
+        "odpoved": "Roku 1920"
+      },
+      {
+        "otazka": "Co je to ústava v kostce pro děti?",
+        "odpoved": "Pravidla státu, která platí pro všechny"
+      },
+      {
+        "otazka": "Jak se říká člověku, který zastupuje občany v parlamentu?",
+        "odpoved": "Poslanec (zastupitel)"
+      },
+      {
+        "otazka": "Co dělá senátor?",
+        "odpoved": "Zastupuje občany v Senátu a schvaluje zákony"
+      },
+      {
+        "otazka": "Jak se jmenuje volba do Evropského parlamentu?",
+        "odpoved": "Evropské volby (volby do Evropského parlamentu)"
+      },
+      {
+        "otazka": "Jak často se volí Evropský parlament?",
+        "odpoved": "Každých 5 let"
+      },
+      {
+        "otazka": "Kolik europoslanců má Česká republika?",
+        "odpoved": "21"
       }
     ]
   },
@@ -14393,6 +14918,676 @@ const SADY = [
         "odpoved": "Pac-Man"
       }
     }
+  },
+  {
+    "tema": "Vynálezy",
+    "nazev": "Vynálezy",
+    "zasobnik": [
+      {
+        "otazka": "Kdo vynalezl knihtisk s pohyblivými literami kolem roku 1440?",
+        "odpoved": "Johannes Gutenberg"
+      },
+      {
+        "otazka": "Kdy byl vynalezen knihtisk?",
+        "odpoved": "Kolem roku 1440"
+      },
+      {
+        "otazka": "Kdo vynalezl žárovku, která se dala vyrábět ve velkém?",
+        "odpoved": "Thomas Alva Edison"
+      },
+      {
+        "otazka": "Kdo vynalezl telefon?",
+        "odpoved": "Alexander Graham Bell"
+      },
+      {
+        "otazka": "Kdy byl patentován telefon?",
+        "odpoved": "Roku 1876"
+      },
+      {
+        "otazka": "Kdo sestrojil první letadlo, které vzlétlo s motorem roku 1903?",
+        "odpoved": "Bratři Wrightové (Orville a Wilbur)"
+      },
+      {
+        "otazka": "Kdy vzlétlo první motorové letadlo?",
+        "odpoved": "17. prosince 1903"
+      },
+      {
+        "otazka": "Kdo vynalezl parní stroj vylepšený pro průmysl?",
+        "odpoved": "James Watt"
+      },
+      {
+        "otazka": "Kdo sestrojil první automobil se spalovacím motorem?",
+        "odpoved": "Carl Benz"
+      },
+      {
+        "otazka": "Kdy byl vyroben první automobil?",
+        "odpoved": "Roku 1885 (Benz Patent-Motorwagen)"
+      },
+      {
+        "otazka": "Kdo vynalezl pneumatiku plněnou vzduchem?",
+        "odpoved": "John Boyd Dunlop"
+      },
+      {
+        "otazka": "Kdo objevil penicilin?",
+        "odpoved": "Alexander Fleming"
+      },
+      {
+        "otazka": "Kdy byl objeven penicilin?",
+        "odpoved": "Roku 1928"
+      },
+      {
+        "otazka": "Kdo vynalezl očkování proti pravým neštovicím?",
+        "odpoved": "Edward Jenner"
+      },
+      {
+        "otazka": "Kdo sestavil periodickou tabulku prvků?",
+        "odpoved": "Dmitrij Mendělejev"
+      },
+      {
+        "otazka": "Kdo objevil radioaktivitu polonia a radia?",
+        "odpoved": "Marie Curie-Skłodowská"
+      },
+      {
+        "otazka": "Kdo formuloval teorii relativity E = mc²?",
+        "odpoved": "Albert Einstein"
+      },
+      {
+        "otazka": "Kdo objevil gravitační zákon podle pověsti pod jabloní?",
+        "odpoved": "Isaac Newton"
+      },
+      {
+        "otazka": "Kdo vynalezl dynamit?",
+        "odpoved": "Alfred Nobel"
+      },
+      {
+        "otazka": "Kdo vynalezl rentgenové záření, které se používá v nemocnicích?",
+        "odpoved": "Wilhelm Conrad Röntgen"
+      },
+      {
+        "otazka": "Kdy byly objeveny rentgenové paprsky?",
+        "odpoved": "Roku 1895"
+      },
+      {
+        "otazka": "Kdo vynalezl bezdrátový telegraf a rádio?",
+        "odpoved": "Guglielmo Marconi"
+      },
+      {
+        "otazka": "Kdo vynalezl televizi?",
+        "odpoved": "John Logie Baird (mechanickou) a Philo Farnsworth (elektronickou)"
+      },
+      {
+        "otazka": "Kdo vynalezl počítačovou myš?",
+        "odpoved": "Douglas Engelbart"
+      },
+      {
+        "otazka": "Kdo založil firmu Apple spolu se Stevem Jobsem?",
+        "odpoved": "Steve Wozniak"
+      },
+      {
+        "otazka": "Kdo vynalezl World Wide Web?",
+        "odpoved": "Tim Berners-Lee"
+      },
+      {
+        "otazka": "Kdy vznikl World Wide Web?",
+        "odpoved": "Roku 1989"
+      },
+      {
+        "otazka": "Kdo poslal první e-mail?",
+        "odpoved": "Ray Tomlinson"
+      },
+      {
+        "otazka": "Kdo vynalezl mobilní telefon?",
+        "odpoved": "Martin Cooper"
+      },
+      {
+        "otazka": "Kdy byl představen první mobilní telefon?",
+        "odpoved": "Roku 1973"
+      },
+      {
+        "otazka": "Kdo vynalezl kontaktní čočky a silon? Český vynálezce.",
+        "odpoved": "Otto Wichterle"
+      },
+      {
+        "otazka": "Kdo vynalezl lodní šroub? Český vynálezce.",
+        "odpoved": "Josef Ressel"
+      },
+      {
+        "otazka": "Kdo sestrojil první český automobil President?",
+        "odpoved": "Kopřivnická vozovka (dnešní Tatra)"
+      },
+      {
+        "otazka": "Kdo vynalezl bleskosvod v českých zemích?",
+        "odpoved": "Prokop Diviš"
+      },
+      {
+        "otazka": "Kdo vynalezl ruchadlo, vylepšený pluh?",
+        "odpoved": "Bratranci Veverkové"
+      },
+      {
+        "otazka": "Kdo vynalezl kostkový cukr?",
+        "odpoved": "Jakub Kryštof Rad"
+      },
+      {
+        "otazka": "Kdo byl český vynálezce obloukové lampy?",
+        "odpoved": "František Křižík"
+      },
+      {
+        "otazka": "Kdo vynalezl semtex?",
+        "odpoved": "Stanislav Brebera a Radim Fukátko"
+      },
+      {
+        "otazka": "Kdo vynalezl polarografii a dostal Nobelovu cenu?",
+        "odpoved": "Jaroslav Heyrovský"
+      },
+      {
+        "otazka": "Kdo vynalezl dynamo a elektromotor?",
+        "odpoved": "Michael Faraday (elektromagnetickou indukci)"
+      },
+      {
+        "otazka": "Kdo vynalezl střídavý proud a indukční motor?",
+        "odpoved": "Nikola Tesla"
+      },
+      {
+        "otazka": "Kdo vynalezl gramofon?",
+        "odpoved": "Emile Berliner"
+      },
+      {
+        "otazka": "Kdo vynalezl fonograf, první přístroj na záznam zvuku?",
+        "odpoved": "Thomas Alva Edison"
+      },
+      {
+        "otazka": "Kdo vynalezl filmovou kameru kinematograf?",
+        "odpoved": "Bratři Lumièrové"
+      },
+      {
+        "otazka": "Kdy se konalo první filmové představení?",
+        "odpoved": "28. prosince 1895 v Paříži"
+      },
+      {
+        "otazka": "Kdo vynalezl fotografii?",
+        "odpoved": "Nicéphore Niépce a Louis Daguerre"
+      },
+      {
+        "otazka": "Kdo sestrojil první parní lokomotivu?",
+        "odpoved": "Richard Trevithick"
+      },
+      {
+        "otazka": "Kdo postavil první železnici s parními vlaky pro veřejnost?",
+        "odpoved": "George Stephenson"
+      },
+      {
+        "otazka": "Kdy vyjela první veřejná železnice?",
+        "odpoved": "Roku 1825 v Anglii"
+      },
+      {
+        "otazka": "Kdo vynalezl jízdní kolo s řetězem a stejně velkými koly?",
+        "odpoved": "John Kemp Starley"
+      },
+      {
+        "otazka": "Kdo vynalezl zip?",
+        "odpoved": "Whitcomb Judson (vylepšil Gideon Sundback)"
+      },
+      {
+        "otazka": "Kdo vynalezl suchý zip podle bodláků?",
+        "odpoved": "George de Mestral"
+      },
+      {
+        "otazka": "Kdo vynalezl post-it lístečky?",
+        "odpoved": "Spencer Silver a Art Fry"
+      },
+      {
+        "otazka": "Kdo vynalezl mikrovlnnou troubu?",
+        "odpoved": "Percy Spencer"
+      },
+      {
+        "otazka": "Kdo vynalezl ledničku pro domácnost?",
+        "odpoved": "Carl von Linde (průmyslové chlazení)"
+      },
+      {
+        "otazka": "Kdo vynalezl vysavač?",
+        "odpoved": "Hubert Cecil Booth"
+      },
+      {
+        "otazka": "Kdo vynalezl pračku?",
+        "odpoved": "Alva J. Fisher"
+      },
+      {
+        "otazka": "Kdo vynalezl šicí stroj?",
+        "odpoved": "Elias Howe (a Isaac Singer ho zdokonalil)"
+      },
+      {
+        "otazka": "Kdo vynalezl psací stroj?",
+        "odpoved": "Christopher Latham Sholes"
+      },
+      {
+        "otazka": "Kdo vynalezl kalkulačku s ozubenými koly?",
+        "odpoved": "Blaise Pascal"
+      },
+      {
+        "otazka": "Kdo sestrojil první programovatelný počítač?",
+        "odpoved": "Konrad Zuse"
+      },
+      {
+        "otazka": "Kdo navrhl analytický stroj, předchůdce počítače?",
+        "odpoved": "Charles Babbage"
+      },
+      {
+        "otazka": "Kdo napsala první počítačový program?",
+        "odpoved": "Ada Lovelaceová"
+      },
+      {
+        "otazka": "Kdo rozluštil šifru Enigma a pomohl vyhrát válku?",
+        "odpoved": "Alan Turing"
+      },
+      {
+        "otazka": "Kdo vynalezl laser?",
+        "odpoved": "Theodore Maiman (první funkční laser)"
+      },
+      {
+        "otazka": "Kdy byl sestrojen první laser?",
+        "odpoved": "Roku 1960"
+      },
+      {
+        "otazka": "Kdo vynalezl tranzistor spolu s kolegy?",
+        "odpoved": "John Bardeen, Walter Brattain a William Shockley"
+      },
+      {
+        "otazka": "Kdy byl vynalezen tranzistor?",
+        "odpoved": "Roku 1947"
+      },
+      {
+        "otazka": "Kdo vynalezl integrovaný obvod (čip)?",
+        "odpoved": "Jack Kilby a Robert Noyce"
+      },
+      {
+        "otazka": "Kdo vynalezl optické vlákno pro internet?",
+        "odpoved": "Charles Kao"
+      },
+      {
+        "otazka": "Kdo vynalezl GPS? Americký systém, kdo ho navrhl?",
+        "odpoved": "Roger L. Easton a tým amerického námořnictva"
+      },
+      {
+        "otazka": "Kdo vynalezl kreditní kartu?",
+        "odpoved": "Frank McNamara (Diners Club)"
+      },
+      {
+        "otazka": "Kdo vynalezl čárový kód?",
+        "odpoved": "Norman Joseph Woodland a Bernard Silver"
+      },
+      {
+        "otazka": "Kdo vynalezl QR kód?",
+        "odpoved": "Masahiro Hara (firma Denso Wave)"
+      },
+      {
+        "otazka": "Kdy byl vynalezen QR kód?",
+        "odpoved": "Roku 1994"
+      },
+      {
+        "otazka": "Kdo vynalezl bakelit, první plast?",
+        "odpoved": "Leo Baekeland"
+      },
+      {
+        "otazka": "Kdo vynalezl nylon?",
+        "odpoved": "Wallace Carothers"
+      },
+      {
+        "otazka": "Kdo vynalezl teflon?",
+        "odpoved": "Roy Plunkett"
+      },
+      {
+        "otazka": "Kdo vynalezl instantní nudle?",
+        "odpoved": "Momofuku Ando"
+      },
+      {
+        "otazka": "Kdo vynalezl Coca-Colu?",
+        "odpoved": "John Pemberton"
+      },
+      {
+        "otazka": "Kdo vynalezl aspirin?",
+        "odpoved": "Felix Hoffmann (firma Bayer)"
+      },
+      {
+        "otazka": "Kdo objevil inzulin?",
+        "odpoved": "Frederick Banting a Charles Best"
+      },
+      {
+        "otazka": "Kdo objevil strukturu DNA spolu s kolegy?",
+        "odpoved": "James Watson, Francis Crick a Rosalind Franklinová"
+      },
+      {
+        "otazka": "Kdo vynalezl vakcínu proti vzteklině?",
+        "odpoved": "Louis Pasteur"
+      },
+      {
+        "otazka": "Kdo vynalezl pasterizaci mléka?",
+        "odpoved": "Louis Pasteur"
+      },
+      {
+        "otazka": "Kdo sestrojil první dalekohled pro astronomii?",
+        "odpoved": "Galileo Galilei"
+      },
+      {
+        "otazka": "Kdo sestrojil první mikroskop?",
+        "odpoved": "Zacharias Janssen"
+      },
+      {
+        "otazka": "Kdo objevil, že Země obíhá kolem Slunce?",
+        "odpoved": "Mikuláš Koperník"
+      },
+      {
+        "otazka": "Kdo vynalezl teploměr?",
+        "odpoved": "Galileo Galilei (první) a Daniel Fahrenheit (rtuťový)"
+      },
+      {
+        "otazka": "Kdo vynalezl barometr?",
+        "odpoved": "Evangelista Torricelli"
+      },
+      {
+        "otazka": "Kdo vynalezl kyvadlové hodiny?",
+        "odpoved": "Christiaan Huygens"
+      },
+      {
+        "otazka": "Kdo vynalezl hromosvod v Americe?",
+        "odpoved": "Benjamin Franklin"
+      },
+      {
+        "otazka": "Kdo vynalezl bifokální brýle?",
+        "odpoved": "Benjamin Franklin"
+      },
+      {
+        "otazka": "Kdo sestrojil první ponorku pro vojenské účely?",
+        "odpoved": "David Bushnell (Turtle)"
+      },
+      {
+        "otazka": "Kdo vynalezl vrtulník?",
+        "odpoved": "Igor Sikorsky"
+      },
+      {
+        "otazka": "Kdo vynalezl tryskový motor?",
+        "odpoved": "Frank Whittle a Hans von Ohain"
+      },
+      {
+        "otazka": "Kdo vynalezl raketu na kapalné palivo?",
+        "odpoved": "Robert Goddard"
+      },
+      {
+        "otazka": "Kdy odstartoval první člověk do vesmíru?",
+        "odpoved": "12. dubna 1961"
+      },
+      {
+        "otazka": "Kdo byl prvním člověkem ve vesmíru?",
+        "odpoved": "Jurij Gagarin"
+      },
+      {
+        "otazka": "Kdo jako první vstoupil na Měsíc?",
+        "odpoved": "Neil Armstrong"
+      },
+      {
+        "otazka": "Kdy přistáli lidé poprvé na Měsíci?",
+        "odpoved": "20. července 1969"
+      },
+      {
+        "otazka": "Kdo vynalezl umělou družici Sputnik?",
+        "odpoved": "Sovětský svaz pod vedením Sergeje Koroljova"
+      },
+      {
+        "otazka": "Kdy byla vypuštěna první umělá družice Sputnik 1?",
+        "odpoved": "4. října 1957"
+      },
+      {
+        "otazka": "Kdo vynalezl padák?",
+        "odpoved": "André-Jacques Garnerin"
+      },
+      {
+        "otazka": "Kdo vynalezl horkovzdušný balon?",
+        "odpoved": "Bratři Montgolfierové"
+      },
+      {
+        "otazka": "Kdy vzlétl první horkovzdušný balon s lidmi?",
+        "odpoved": "Roku 1783"
+      },
+      {
+        "otazka": "Kdo vynalezl vzducholoď zeppelin?",
+        "odpoved": "Ferdinand von Zeppelin"
+      },
+      {
+        "otazka": "Kdo vynalezl výtah s bezpečnostní brzdou?",
+        "odpoved": "Elisha Otis"
+      },
+      {
+        "otazka": "Kdo vynalezl eskalátor?",
+        "odpoved": "Jesse Reno a Charles Seeberger"
+      },
+      {
+        "otazka": "Kdo vynalezl klimatizaci?",
+        "odpoved": "Willis Carrier"
+      },
+      {
+        "otazka": "Kdo vynalezl neonovou reklamu?",
+        "odpoved": "Georges Muse"
+      },
+      {
+        "otazka": "Kdo vynalezl kuličkové pero?",
+        "odpoved": "László Bíró"
+      },
+      {
+        "otazka": "Kdo vynalezl plnicí pero?",
+        "odpoved": "Lewis Waterman"
+      },
+      {
+        "otazka": "Kdo vynalezl gumu na mazání tužky?",
+        "odpoved": "Edward Nairne"
+      },
+      {
+        "otazka": "Kdo vynalezl tužku?",
+        "odpoved": "Nicolas-Jacques Conté"
+      },
+      {
+        "otazka": "Kdo vynalezl papír?",
+        "odpoved": "Cchaj Lun v Číně"
+      },
+      {
+        "otazka": "Kdy byl vynalezen papír?",
+        "odpoved": "Kolem roku 105 našeho letopočtu v Číně"
+      },
+      {
+        "otazka": "Kdo vynalezl kompas?",
+        "odpoved": "Číňané (ve starověké Číně)"
+      },
+      {
+        "otazka": "Kdo vynalezl střelný prach?",
+        "odpoved": "Číňané (ve starověké Číně)"
+      },
+      {
+        "otazka": "Kdo vynalezl hedvábí? Podle legendy čínská císařovna.",
+        "odpoved": "Lej-cu (Lei Zu)"
+      },
+      {
+        "otazka": "Kdo vynalezl porcelán?",
+        "odpoved": "Číňané, v Evropě Johann Friedrich Böttger"
+      },
+      {
+        "otazka": "Kdo vynalezl sklo?",
+        "odpoved": "Staří Egypťané a Féničané"
+      },
+      {
+        "otazka": "Kdo vynalezl kolo?",
+        "odpoved": "Neznámý vynálezce v Mezopotámii kolem roku 3500 před naším letopočtem"
+      },
+      {
+        "otazka": "Kdo vynalezl zápalky?",
+        "odpoved": "John Walker"
+      },
+      {
+        "otazka": "Kdo vynalezl zapalovač?",
+        "odpoved": "Johann Wolfgang Döbereiner"
+      },
+      {
+        "otazka": "Kdo vynalezl konzervy?",
+        "odpoved": "Nicolas Appert"
+      },
+      {
+        "otazka": "Kdo vynalezl otvírák na konzervy?",
+        "odpoved": "Ezra Warner"
+      },
+      {
+        "otazka": "Kdo vynalezl žvýkačku?",
+        "odpoved": "Thomas Adams"
+      },
+      {
+        "otazka": "Kdo vynalezl lízátko Chupa Chups?",
+        "odpoved": "Enric Bernat"
+      },
+      {
+        "otazka": "Kdo vynalezl hranolky? Podle pověsti Belgičané.",
+        "odpoved": "Belgičané (nebo Francouzi)"
+      },
+      {
+        "otazka": "Kdo vynalezl sendvič?",
+        "odpoved": "John Montagu, hrabě ze Sandwiche"
+      },
+      {
+        "otazka": "Kdo vynalezl croissant? Podle legendy vídeňští pekaři.",
+        "odpoved": "Vídeňští pekaři"
+      },
+      {
+        "otazka": "Kdo vynalezl LEGO kostky?",
+        "odpoved": "Ole Kirk Christiansen"
+      },
+      {
+        "otazka": "Kdy vznikla firma LEGO?",
+        "odpoved": "Roku 1932 v Dánsku"
+      },
+      {
+        "otazka": "Kdo vynalezl Rubikova kostku?",
+        "odpoved": "Ernő Rubik"
+      },
+      {
+        "otazka": "Kdy byla vynalezena Rubikova kostka?",
+        "odpoved": "Roku 1974"
+      },
+      {
+        "otazka": "Kdo vynalezl yo-yo?",
+        "odpoved": "Starověcí Řekové a Číňané, moderní Pedro Flores"
+      },
+      {
+        "otazka": "Kdo vynalezl frisbee?",
+        "odpoved": "Walter Frederick Morrison"
+      },
+      {
+        "otazka": "Kdo vynalezl skateboard?",
+        "odpoved": "Kalifornští surfaři v 50. letech 20. století"
+      },
+      {
+        "otazka": "Kdo vynalezl snowboard?",
+        "odpoved": "Sherman Poppen"
+      },
+      {
+        "otazka": "Kdo vynalezl horské kolo?",
+        "odpoved": "Gary Fisher a Charlie Kelly"
+      },
+      {
+        "otazka": "Kdo vynalezl elektrickou kytaru?",
+        "odpoved": "George Beauchamp a Adolph Rickenbacker"
+      },
+      {
+        "otazka": "Kdo vynalezl syntezátor Moog?",
+        "odpoved": "Robert Moog"
+      },
+      {
+        "otazka": "Kdo vynalezl walkman?",
+        "odpoved": "Akio Morita a Masaru Ibuka (Sony)"
+      },
+      {
+        "otazka": "Kdy byl uveden první Walkman?",
+        "odpoved": "Roku 1979"
+      },
+      {
+        "otazka": "Kdo vynalezl CD disk?",
+        "odpoved": "Firmy Philips a Sony"
+      },
+      {
+        "otazka": "Kdy bylo uvedeno CD?",
+        "odpoved": "Roku 1982"
+      },
+      {
+        "otazka": "Kdo vynalezl MP3 formát?",
+        "odpoved": "Karlheinz Brandenburg a tým Fraunhoferova institutu"
+      },
+      {
+        "otazka": "Kdo vynalezl USB?",
+        "odpoved": "Ajay Bhatt a tým Intelu"
+      },
+      {
+        "otazka": "Kdy bylo představeno USB?",
+        "odpoved": "Roku 1996"
+      },
+      {
+        "otazka": "Kdo vynalezl Wi-Fi?",
+        "odpoved": "John O'Sullivan a tým CSIRO"
+      },
+      {
+        "otazka": "Kdo vynalezl Bluetooth?",
+        "odpoved": "Jaap Haartsen"
+      },
+      {
+        "otazka": "Kdo vynalezl dotykovou obrazovku?",
+        "odpoved": "Eric Arthur Johnson"
+      },
+      {
+        "otazka": "Kdo vynalezl 3D tisk?",
+        "odpoved": "Chuck Hull"
+      },
+      {
+        "otazka": "Kdy byl vynalezen 3D tisk?",
+        "odpoved": "Roku 1983"
+      },
+      {
+        "otazka": "Kdo vynalezl solární článek?",
+        "odpoved": "Charles Fritts"
+      },
+      {
+        "otazka": "Kdo vynalezl větrnou turbínu pro elektřinu?",
+        "odpoved": "Charles Brush"
+      },
+      {
+        "otazka": "Kdo vynalezl baterii?",
+        "odpoved": "Alessandro Volta"
+      },
+      {
+        "otazka": "Kdy byla vynalezena baterie?",
+        "odpoved": "Roku 1800"
+      },
+      {
+        "otazka": "Kdo vynalezl elektromotor?",
+        "odpoved": "Michael Faraday a Thomas Davenport"
+      },
+      {
+        "otazka": "Kdo vynalezl generátor?",
+        "odpoved": "Michael Faraday"
+      },
+      {
+        "otazka": "Kdo vynalezl žárovku s uhlíkovým vláknem před Edisonem?",
+        "odpoved": "Joseph Swan"
+      },
+      {
+        "otazka": "Kdo vynalezl neonku?",
+        "odpoved": "Georges Muse"
+      },
+      {
+        "otazka": "Kdo vynalezl LED diodu?",
+        "odpoved": "Nick Holonyak"
+      },
+      {
+        "otazka": "Kdy byla vynalezena LED?",
+        "odpoved": "Roku 1962"
+      },
+      {
+        "otazka": "Kdo vynalezl modrou LED, za kterou byla Nobelova cena?",
+        "odpoved": "Shuji Nakamura, Isamu Akasaki a Hiroshi Amano"
+      }
+    ]
   }
 ];
 
