@@ -6429,6 +6429,1978 @@ const SADY = [
     ]
   },
   {
+    "tema": "Angličtina",
+    "nazev": "Food and drinks",
+    "zasobnik": [
+      {
+        "otazka": "Jak se anglicky řekne „jablko“?",
+        "odpoved": "apple"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „banán“?",
+        "odpoved": "banana"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pomeranč“?",
+        "odpoved": "orange"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hruška“?",
+        "odpoved": "pear"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jahoda“?",
+        "odpoved": "strawberry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „malina“?",
+        "odpoved": "raspberry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „borůvka“?",
+        "odpoved": "blueberry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrozny“?",
+        "odpoved": "grapes"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „citron“?",
+        "odpoved": "lemon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „meloun“?",
+        "odpoved": "watermelon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ananas“?",
+        "odpoved": "pineapple"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „broskev“?",
+        "odpoved": "peach"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „švestka“?",
+        "odpoved": "plum"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „třešeň“?",
+        "odpoved": "cherry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zelenina“?",
+        "odpoved": "vegetables"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mrkev“?",
+        "odpoved": "carrot"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „brambor“?",
+        "odpoved": "potato"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rajče“?",
+        "odpoved": "tomato"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „okurka“?",
+        "odpoved": "cucumber"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „cibule“?",
+        "odpoved": "onion"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „česnek“?",
+        "odpoved": "garlic"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „paprika“?",
+        "odpoved": "pepper"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „salát“?",
+        "odpoved": "lettuce"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zelí“?",
+        "odpoved": "cabbage"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „květák“?",
+        "odpoved": "cauliflower"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „brokolice“?",
+        "odpoved": "broccoli"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrách“?",
+        "odpoved": "peas"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „fazole“?",
+        "odpoved": "beans"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kukuřice“?",
+        "odpoved": "corn"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „houba“?",
+        "odpoved": "mushroom"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chléb“?",
+        "odpoved": "bread"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rohlík“?",
+        "odpoved": "roll"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „máslo“?",
+        "odpoved": "butter"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sýr“?",
+        "odpoved": "cheese"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mléko“?",
+        "odpoved": "milk"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vejce“?",
+        "odpoved": "egg"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jogurt“?",
+        "odpoved": "yoghurt"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „smetana“?",
+        "odpoved": "cream"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „cukr“?",
+        "odpoved": "sugar"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sůl“?",
+        "odpoved": "salt"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „med“?",
+        "odpoved": "honey"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mouka“?",
+        "odpoved": "flour"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rýže“?",
+        "odpoved": "rice"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „těstoviny“?",
+        "odpoved": "pasta"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „polévka“?",
+        "odpoved": "soup"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „maso“?",
+        "odpoved": "meat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kuře“?",
+        "odpoved": "chicken"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hovězí“?",
+        "odpoved": "beef"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vepřové“?",
+        "odpoved": "pork"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ryba“?",
+        "odpoved": "fish"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „šunka“?",
+        "odpoved": "ham"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „klobása“?",
+        "odpoved": "sausage"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slanina“?",
+        "odpoved": "bacon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pizza“?",
+        "odpoved": "pizza"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hamburger“?",
+        "odpoved": "burger"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hranolky“?",
+        "odpoved": "fries"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „snídaně“?",
+        "odpoved": "breakfast"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „oběd“?",
+        "odpoved": "lunch"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „večeře“?",
+        "odpoved": "dinner"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dezert“?",
+        "odpoved": "dessert"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dort“?",
+        "odpoved": "cake"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sušenka“?",
+        "odpoved": "biscuit"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „čokoláda“?",
+        "odpoved": "chocolate"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zmrzlina“?",
+        "odpoved": "ice cream"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bonbon“?",
+        "odpoved": "sweet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „voda“?",
+        "odpoved": "water"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „čaj“?",
+        "odpoved": "tea"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „káva“?",
+        "odpoved": "coffee"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „džus“?",
+        "odpoved": "juice"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „limonáda“?",
+        "odpoved": "lemonade"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pivo“?",
+        "odpoved": "beer"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „víno“?",
+        "odpoved": "wine"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kakao“?",
+        "odpoved": "cocoa"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „talíř“?",
+        "odpoved": "plate"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sklenice“?",
+        "odpoved": "glass"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrnek“?",
+        "odpoved": "mug"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vidlička“?",
+        "odpoved": "fork"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nůž“?",
+        "odpoved": "knife"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lžíce“?",
+        "odpoved": "spoon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „miska“?",
+        "odpoved": "bowl"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrnec“?",
+        "odpoved": "pot"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pánev“?",
+        "odpoved": "pan"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „trouba“?",
+        "odpoved": "oven"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lednice“?",
+        "odpoved": "fridge"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kuchyň“?",
+        "odpoved": "kitchen"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „restaurace“?",
+        "odpoved": "restaurant"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jídelní lístek“?",
+        "odpoved": "menu"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „číšník“?",
+        "odpoved": "waiter"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „účet“?",
+        "odpoved": "bill"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hladový“?",
+        "odpoved": "hungry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žíznivý“?",
+        "odpoved": "thirsty"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chutný“?",
+        "odpoved": "delicious"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sladký“?",
+        "odpoved": "sweet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kyselý“?",
+        "odpoved": "sour"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hořký“?",
+        "odpoved": "bitter"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slaný“?",
+        "odpoved": "salty"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pálivý“?",
+        "odpoved": "spicy"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „čerstvý“?",
+        "odpoved": "fresh"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vařený“?",
+        "odpoved": "cooked"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „syrový“?",
+        "odpoved": "raw"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pečený“?",
+        "odpoved": "baked"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „smažený“?",
+        "odpoved": "fried"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „grilovaný“?",
+        "odpoved": "grilled"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ovoce“?",
+        "odpoved": "fruit"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ořech“?",
+        "odpoved": "nut"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „arašídy“?",
+        "odpoved": "peanuts"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „džem“?",
+        "odpoved": "jam"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kečup“?",
+        "odpoved": "ketchup"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hořčice“?",
+        "odpoved": "mustard"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „omáčka“?",
+        "odpoved": "sauce"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „salám“?",
+        "odpoved": "salami"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tvaroh“?",
+        "odpoved": "curd"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kyselé zelí“?",
+        "odpoved": "sauerkraut"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „knedlík“?",
+        "odpoved": "dumpling"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „svíčková“?",
+        "odpoved": "svickova"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „guláš“?",
+        "odpoved": "goulash"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „palačinka“?",
+        "odpoved": "pancake"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lívance“?",
+        "odpoved": "pancakes"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vafle“?",
+        "odpoved": "waffle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „toast“?",
+        "odpoved": "toast"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sendvič“?",
+        "odpoved": "sandwich"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „popcorn“?",
+        "odpoved": "popcorn"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chipsy“?",
+        "odpoved": "crisps"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žvýkačka“?",
+        "odpoved": "chewing gum"
+      }
+    ]
+  },
+  {
+    "tema": "Angličtina",
+    "nazev": "Travel",
+    "zasobnik": [
+      {
+        "otazka": "Jak se anglicky řekne „cesta“?",
+        "odpoved": "journey"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „výlet“?",
+        "odpoved": "trip"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dovolená“?",
+        "odpoved": "holiday"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „letenka“?",
+        "odpoved": "flight ticket"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „letadlo“?",
+        "odpoved": "plane"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „letiště“?",
+        "odpoved": "airport"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vlak“?",
+        "odpoved": "train"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nádraží“?",
+        "odpoved": "station"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „autobus“?",
+        "odpoved": "bus"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zastávka“?",
+        "odpoved": "bus stop"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „auto“?",
+        "odpoved": "car"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kolo“?",
+        "odpoved": "bicycle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „motorka“?",
+        "odpoved": "motorbike"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „loď“?",
+        "odpoved": "ship"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „člun“?",
+        "odpoved": "boat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „metro“?",
+        "odpoved": "underground"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tramvaj“?",
+        "odpoved": "tram"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „taxi“?",
+        "odpoved": "taxi"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „silnice“?",
+        "odpoved": "road"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dálnice“?",
+        "odpoved": "motorway"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „most“?",
+        "odpoved": "bridge"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tunel“?",
+        "odpoved": "tunnel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „křižovatka“?",
+        "odpoved": "crossroads"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „semafor“?",
+        "odpoved": "traffic light"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chodník“?",
+        "odpoved": "pavement"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mapa“?",
+        "odpoved": "map"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kufr“?",
+        "odpoved": "suitcase"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „batoh“?",
+        "odpoved": "backpack"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „taška“?",
+        "odpoved": "bag"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pas“?",
+        "odpoved": "passport"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vízum“?",
+        "odpoved": "visa"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „peníze“?",
+        "odpoved": "money"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „peněženka“?",
+        "odpoved": "wallet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hotel“?",
+        "odpoved": "hotel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pokoj“?",
+        "odpoved": "room"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „klíč“?",
+        "odpoved": "key"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rezervace“?",
+        "odpoved": "reservation"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „stan“?",
+        "odpoved": "tent"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kemp“?",
+        "odpoved": "campsite"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pláž“?",
+        "odpoved": "beach"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „moře“?",
+        "odpoved": "sea"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „oceán“?",
+        "odpoved": "ocean"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ostrov“?",
+        "odpoved": "island"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hora“?",
+        "odpoved": "mountain"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „údolí“?",
+        "odpoved": "valley"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „řeka“?",
+        "odpoved": "river"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jezero“?",
+        "odpoved": "lake"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „les“?",
+        "odpoved": "forest"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrad“?",
+        "odpoved": "castle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zámek“?",
+        "odpoved": "chateau"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „muzeum“?",
+        "odpoved": "museum"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „galerie“?",
+        "odpoved": "gallery"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kostel“?",
+        "odpoved": "church"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „náměstí“?",
+        "odpoved": "square"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ulice“?",
+        "odpoved": "street"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „město“?",
+        "odpoved": "city"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vesnice“?",
+        "odpoved": "village"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „země“?",
+        "odpoved": "country"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hranice“?",
+        "odpoved": "border"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hlavní město“?",
+        "odpoved": "capital"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „průvodce“?",
+        "odpoved": "guide"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „turista“?",
+        "odpoved": "tourist"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „fotografie“?",
+        "odpoved": "photo"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kamera“?",
+        "odpoved": "camera"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „suvenýr“?",
+        "odpoved": "souvenir"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pohlednice“?",
+        "odpoved": "postcard"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jízdenka“?",
+        "odpoved": "ticket"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vstupenka“?",
+        "odpoved": "ticket"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „odjezd“?",
+        "odpoved": "departure"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „příjezd“?",
+        "odpoved": "arrival"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zpoždění“?",
+        "odpoved": "delay"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nástupiště“?",
+        "odpoved": "platform"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sedadlo“?",
+        "odpoved": "seat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „řidič“?",
+        "odpoved": "driver"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pilot“?",
+        "odpoved": "pilot"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kapitán“?",
+        "odpoved": "captain"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „cestující“?",
+        "odpoved": "passenger"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zavazadla“?",
+        "odpoved": "luggage"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „celnice“?",
+        "odpoved": "customs"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kontrola“?",
+        "odpoved": "check"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bezpečnostní pás“?",
+        "odpoved": "seat belt"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „okno“?",
+        "odpoved": "window"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dveře“?",
+        "odpoved": "door"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „schody“?",
+        "odpoved": "stairs"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „výtah“?",
+        "odpoved": "lift"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „recepce“?",
+        "odpoved": "reception"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „snídaně v hotelu“?",
+        "odpoved": "breakfast"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bazén“?",
+        "odpoved": "swimming pool"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sauna“?",
+        "odpoved": "sauna"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lyže“?",
+        "odpoved": "skis"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „snowboard“?",
+        "odpoved": "snowboard"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „helma“?",
+        "odpoved": "helmet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mapa města“?",
+        "odpoved": "city map"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kompas“?",
+        "odpoved": "compass"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dalekohled“?",
+        "odpoved": "binoculars"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „opálený krém“?",
+        "odpoved": "sun cream"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sluneční brýle“?",
+        "odpoved": "sunglasses"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „plavky“?",
+        "odpoved": "swimsuit"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ručník“?",
+        "odpoved": "towel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „deštník“?",
+        "odpoved": "umbrella"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pláštěnka“?",
+        "odpoved": "raincoat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „boty“?",
+        "odpoved": "shoes"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sandály“?",
+        "odpoved": "sandals"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „klobouk“?",
+        "odpoved": "hat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „čepice“?",
+        "odpoved": "cap"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sever“?",
+        "odpoved": "north"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jih“?",
+        "odpoved": "south"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „východ“?",
+        "odpoved": "east"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „západ“?",
+        "odpoved": "west"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vlevo“?",
+        "odpoved": "left"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vpravo“?",
+        "odpoved": "right"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rovně“?",
+        "odpoved": "straight"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „blízko“?",
+        "odpoved": "near"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „daleko“?",
+        "odpoved": "far"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rychlý“?",
+        "odpoved": "fast"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pomalý“?",
+        "odpoved": "slow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „levný“?",
+        "odpoved": "cheap"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „drahý“?",
+        "odpoved": "expensive"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „volný“?",
+        "odpoved": "free"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „obsazený“?",
+        "odpoved": "occupied"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „otevřeno“?",
+        "odpoved": "open"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zavřeno“?",
+        "odpoved": "closed"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vstup“?",
+        "odpoved": "entrance"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „výstup“?",
+        "odpoved": "exit"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „informace“?",
+        "odpoved": "information"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pomoc“?",
+        "odpoved": "help"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nebezpečí“?",
+        "odpoved": "danger"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pozor“?",
+        "odpoved": "watch out"
+      }
+    ]
+  },
+  {
+    "tema": "Angličtina",
+    "nazev": "Home and family",
+    "zasobnik": [
+      {
+        "otazka": "Jak se anglicky řekne „dům“?",
+        "odpoved": "house"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „byt“?",
+        "odpoved": "flat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pokoj“?",
+        "odpoved": "room"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „obývací pokoj“?",
+        "odpoved": "living room"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ložnice“?",
+        "odpoved": "bedroom"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kuchyně“?",
+        "odpoved": "kitchen"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „koupelna“?",
+        "odpoved": "bathroom"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „záchod“?",
+        "odpoved": "toilet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chodba“?",
+        "odpoved": "hall"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „schodiště“?",
+        "odpoved": "staircase"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sklep“?",
+        "odpoved": "cellar"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „půda“?",
+        "odpoved": "attic"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zahrada“?",
+        "odpoved": "garden"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „terasa“?",
+        "odpoved": "terrace"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „balkon“?",
+        "odpoved": "balcony"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „střecha“?",
+        "odpoved": "roof"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zeď“?",
+        "odpoved": "wall"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „podlaha“?",
+        "odpoved": "floor"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „strop“?",
+        "odpoved": "ceiling"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „okno“?",
+        "odpoved": "window"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dveře“?",
+        "odpoved": "door"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „klika“?",
+        "odpoved": "handle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zámek“?",
+        "odpoved": "lock"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „postel“?",
+        "odpoved": "bed"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „polštář“?",
+        "odpoved": "pillow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „deka“?",
+        "odpoved": "blanket"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „stůl“?",
+        "odpoved": "table"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „židle“?",
+        "odpoved": "chair"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „křeslo“?",
+        "odpoved": "armchair"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pohovka“?",
+        "odpoved": "sofa"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „skříň“?",
+        "odpoved": "wardrobe"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „šuplík“?",
+        "odpoved": "drawer"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „police“?",
+        "odpoved": "shelf"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „koberec“?",
+        "odpoved": "carpet"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zrcadlo“?",
+        "odpoved": "mirror"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lampa“?",
+        "odpoved": "lamp"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „televize“?",
+        "odpoved": "television"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „počítač“?",
+        "odpoved": "computer"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „telefon“?",
+        "odpoved": "phone"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hodiny“?",
+        "odpoved": "clock"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „obraz“?",
+        "odpoved": "picture"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kniha“?",
+        "odpoved": "book"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hračka“?",
+        "odpoved": "toy"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lednice“?",
+        "odpoved": "fridge"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pračka“?",
+        "odpoved": "washing machine"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „myčka“?",
+        "odpoved": "dishwasher"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sporák“?",
+        "odpoved": "cooker"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vysavač“?",
+        "odpoved": "vacuum cleaner"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žehlička“?",
+        "odpoved": "iron"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vana“?",
+        "odpoved": "bath"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sprcha“?",
+        "odpoved": "shower"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „umyvadlo“?",
+        "odpoved": "sink"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ručník“?",
+        "odpoved": "towel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mýdlo“?",
+        "odpoved": "soap"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kartáček“?",
+        "odpoved": "toothbrush"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zubní pasta“?",
+        "odpoved": "toothpaste"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „šampon“?",
+        "odpoved": "shampoo"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hřeben“?",
+        "odpoved": "comb"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nůžky“?",
+        "odpoved": "scissors"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jehla“?",
+        "odpoved": "needle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nit“?",
+        "odpoved": "thread"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „knoflík“?",
+        "odpoved": "button"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „klíč“?",
+        "odpoved": "key"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „svíčka“?",
+        "odpoved": "candle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zápalky“?",
+        "odpoved": "matches"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rodina“?",
+        "odpoved": "family"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „máma“?",
+        "odpoved": "mum"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „táta“?",
+        "odpoved": "dad"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „syn“?",
+        "odpoved": "son"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dcera“?",
+        "odpoved": "daughter"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bratr“?",
+        "odpoved": "brother"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sestra“?",
+        "odpoved": "sister"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „babička“?",
+        "odpoved": "grandmother"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dědeček“?",
+        "odpoved": "grandfather"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „teta“?",
+        "odpoved": "aunt"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „strýc“?",
+        "odpoved": "uncle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bratranec“?",
+        "odpoved": "cousin"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „manžel“?",
+        "odpoved": "husband"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „manželka“?",
+        "odpoved": "wife"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dítě“?",
+        "odpoved": "child"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „děti“?",
+        "odpoved": "children"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „miminko“?",
+        "odpoved": "baby"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „přítel“?",
+        "odpoved": "friend"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „soused“?",
+        "odpoved": "neighbour"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „host“?",
+        "odpoved": "guest"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „svatba“?",
+        "odpoved": "wedding"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „narozeniny“?",
+        "odpoved": "birthday"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „oslava“?",
+        "odpoved": "party"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dárek“?",
+        "odpoved": "present"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „květina“?",
+        "odpoved": "flower"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pes“?",
+        "odpoved": "dog"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kočka“?",
+        "odpoved": "cat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rybička“?",
+        "odpoved": "goldfish"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „křeček“?",
+        "odpoved": "hamster"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „papoušek“?",
+        "odpoved": "parrot"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „králík“?",
+        "odpoved": "rabbit"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ráno“?",
+        "odpoved": "morning"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „večer“?",
+        "odpoved": "evening"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „noc“?",
+        "odpoved": "night"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „domov“?",
+        "odpoved": "home"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „úklid“?",
+        "odpoved": "cleaning"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „prádlo“?",
+        "odpoved": "laundry"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nákup“?",
+        "odpoved": "shopping"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vaření“?",
+        "odpoved": "cooking"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „spánek“?",
+        "odpoved": "sleep"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sen“?",
+        "odpoved": "dream"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pohádka“?",
+        "odpoved": "fairytale"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „písnička“?",
+        "odpoved": "song"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hra“?",
+        "odpoved": "game"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „smích“?",
+        "odpoved": "laughter"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „objetí“?",
+        "odpoved": "hug"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „polibek“?",
+        "odpoved": "kiss"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „láska“?",
+        "odpoved": "love"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „štěstí“?",
+        "odpoved": "happiness"
+      }
+    ]
+  },
+  {
+    "tema": "Angličtina",
+    "nazev": "City and nature",
+    "zasobnik": [
+      {
+        "otazka": "Jak se anglicky řekne „město“?",
+        "odpoved": "city"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vesnice“?",
+        "odpoved": "village"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ulice“?",
+        "odpoved": "street"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „náměstí“?",
+        "odpoved": "square"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „park“?",
+        "odpoved": "park"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „obchod“?",
+        "odpoved": "shop"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „supermarket“?",
+        "odpoved": "supermarket"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „trh“?",
+        "odpoved": "market"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „škola“?",
+        "odpoved": "school"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „školka“?",
+        "odpoved": "kindergarten"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nemocnice“?",
+        "odpoved": "hospital"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lékárna“?",
+        "odpoved": "pharmacy"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pošta“?",
+        "odpoved": "post office"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „banka“?",
+        "odpoved": "bank"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „knihovna“?",
+        "odpoved": "library"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „divadlo“?",
+        "odpoved": "theatre"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kino“?",
+        "odpoved": "cinema"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „muzeum“?",
+        "odpoved": "museum"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „stadion“?",
+        "odpoved": "stadium"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hřiště“?",
+        "odpoved": "playground"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bazén“?",
+        "odpoved": "swimming pool"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nádraží“?",
+        "odpoved": "station"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „letiště“?",
+        "odpoved": "airport"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hotel“?",
+        "odpoved": "hotel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „restaurace“?",
+        "odpoved": "restaurant"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kavárna“?",
+        "odpoved": "cafe"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pekárna“?",
+        "odpoved": "bakery"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kostel“?",
+        "odpoved": "church"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hrad“?",
+        "odpoved": "castle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „most“?",
+        "odpoved": "bridge"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „řeka“?",
+        "odpoved": "river"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jezero“?",
+        "odpoved": "lake"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „rybník“?",
+        "odpoved": "pond"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „moře“?",
+        "odpoved": "sea"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pláž“?",
+        "odpoved": "beach"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ostrov“?",
+        "odpoved": "island"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hora“?",
+        "odpoved": "mountain"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kopec“?",
+        "odpoved": "hill"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „údolí“?",
+        "odpoved": "valley"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „les“?",
+        "odpoved": "forest"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „louka“?",
+        "odpoved": "meadow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pole“?",
+        "odpoved": "field"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zahrada“?",
+        "odpoved": "garden"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „strom“?",
+        "odpoved": "tree"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „květina“?",
+        "odpoved": "flower"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tráva“?",
+        "odpoved": "grass"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „list“?",
+        "odpoved": "leaf"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „větev“?",
+        "odpoved": "branch"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kořen“?",
+        "odpoved": "root"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „semínko“?",
+        "odpoved": "seed"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „růže“?",
+        "odpoved": "rose"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tulipán“?",
+        "odpoved": "tulip"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slunečnice“?",
+        "odpoved": "sunflower"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jabloň“?",
+        "odpoved": "apple tree"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „dub“?",
+        "odpoved": "oak"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „borovice“?",
+        "odpoved": "pine"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „smrk“?",
+        "odpoved": "spruce"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bříza“?",
+        "odpoved": "birch"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „houba“?",
+        "odpoved": "mushroom"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kámen“?",
+        "odpoved": "stone"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „skala“?",
+        "odpoved": "rock"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „písek“?",
+        "odpoved": "sand"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „země“?",
+        "odpoved": "earth"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „nebe“?",
+        "odpoved": "sky"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slunce“?",
+        "odpoved": "sun"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „měsíc“?",
+        "odpoved": "moon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hvězda“?",
+        "odpoved": "star"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mrak“?",
+        "odpoved": "cloud"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „déšť“?",
+        "odpoved": "rain"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sníh“?",
+        "odpoved": "snow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „led“?",
+        "odpoved": "ice"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vítr“?",
+        "odpoved": "wind"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „bouřka“?",
+        "odpoved": "storm"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „duha“?",
+        "odpoved": "rainbow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pes“?",
+        "odpoved": "dog"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kočka“?",
+        "odpoved": "cat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kůň“?",
+        "odpoved": "horse"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kráva“?",
+        "odpoved": "cow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „prase“?",
+        "odpoved": "pig"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ovce“?",
+        "odpoved": "sheep"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „koza“?",
+        "odpoved": "goat"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slepice“?",
+        "odpoved": "hen"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kohout“?",
+        "odpoved": "rooster"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „kachna“?",
+        "odpoved": "duck"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „husa“?",
+        "odpoved": "goose"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pták“?",
+        "odpoved": "bird"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „orel“?",
+        "odpoved": "eagle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „sova“?",
+        "odpoved": "owl"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „holub“?",
+        "odpoved": "pigeon"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vrabec“?",
+        "odpoved": "sparrow"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „včela“?",
+        "odpoved": "bee"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „motýl“?",
+        "odpoved": "butterfly"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „mravenec“?",
+        "odpoved": "ant"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „pavouk“?",
+        "odpoved": "spider"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ryba“?",
+        "odpoved": "fish"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žába“?",
+        "odpoved": "frog"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „had“?",
+        "odpoved": "snake"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „želva“?",
+        "odpoved": "turtle"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „medvěd“?",
+        "odpoved": "bear"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „vlk“?",
+        "odpoved": "wolf"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „liška“?",
+        "odpoved": "fox"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „jelen“?",
+        "odpoved": "deer"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zajíč“?",
+        "odpoved": "hare"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „veverka“?",
+        "odpoved": "squirrel"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „ježek“?",
+        "odpoved": "hedgehog"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „lev“?",
+        "odpoved": "lion"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tygr“?",
+        "odpoved": "tiger"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „slon“?",
+        "odpoved": "elephant"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žirafa“?",
+        "odpoved": "giraffe"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „opice“?",
+        "odpoved": "monkey"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „zebra“?",
+        "odpoved": "zebra"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „krokodýl“?",
+        "odpoved": "crocodile"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „tučňák“?",
+        "odpoved": "penguin"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „velryba“?",
+        "odpoved": "whale"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „žralok“?",
+        "odpoved": "shark"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „delfín“?",
+        "odpoved": "dolphin"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „chobotnice“?",
+        "odpoved": "octopus"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „hlemýžď“?",
+        "odpoved": "snail"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „červ“?",
+        "odpoved": "worm"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „komár“?",
+        "odpoved": "mosquito"
+      },
+      {
+        "otazka": "Jak se anglicky řekne „moucha“?",
+        "odpoved": "fly"
+      }
+    ]
+  },
+  {
     "tema": "Zeměpis",
     "nazev": "Zeměpis",
     "zasobnik": [
