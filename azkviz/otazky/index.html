@@ -488,10 +488,28 @@
             QUESTIONS[pismeno] = [q.otazka, q.odpoved, q.vlajka || null, q.obrazek || null, q.kategorie || null];
           });
         }
+        function zamichej(pole) {
+          var a = pole.slice();
+          for (var j = a.length - 1; j > 0; j--) {
+            var k = Math.floor(Math.random() * (j + 1));
+            var t = a[j]; a[j] = a[k]; a[k] = t;
+          }
+          return a;
+        }
         function nactiSadu(i) {
           aktualniSada = i;
           var sada = (typeof SADY !== "undefined" && SADY[i]) ? SADY[i] : { otazky: {} };
-          naplnOtazky(sada.otazky);
+          if (sada.zasobnik && sada.zasobnik.length) {
+            // zásobníková sada: před každou hrou náhodně vylosovat otázky na políčka
+            var vylosovane = zamichej(sada.zasobnik).slice(0, LETTERS.length);
+            var otazky = {};
+            LETTERS.forEach(function (pismeno, idx) {
+              if (vylosovane[idx]) otazky[pismeno] = vylosovane[idx];
+            });
+            naplnOtazky(otazky);
+          } else {
+            naplnOtazky(sada.otazky);
+          }
           yesNoIndex = 0;
           yesNoPouzite = [];
           aktualniSadaNazev.textContent = sada.nazev || "";
@@ -503,6 +521,14 @@
             var kandidati = [];
             SADY.forEach(function (sada) {
               if (sada.otazky && sada.otazky[pismeno]) { var kopie = Object.assign({}, sada.otazky[pismeno]); kopie.kategorie = (sada.tema ? sada.tema + " – " : "") + (sada.nazev || ""); kandidati.push(kopie); }
+              if (sada.zasobnik) {
+                sada.zasobnik.forEach(function (q) {
+                  var prvni = (q.odpoved || "").charAt(0).toUpperCase();
+                  var mapa = {"Č":"C","Ď":"D","Ň":"N","Ř":"R","Š":"S","Ť":"T","Á":"A","É":"E","Í":"I","Ó":"O","Ú":"U","Ů":"U","Ý":"Y"};
+                  if (mapa[prvni]) prvni = mapa[prvni];
+                  if (prvni === pismeno) { var kopie2 = Object.assign({}, q); kopie2.kategorie = (sada.tema ? sada.tema + " – " : "") + (sada.nazev || ""); kandidati.push(kopie2); }
+                });
+              }
             });
             if (kandidati.length) {
               otazky[pismeno] = kandidati[Math.floor(Math.random() * kandidati.length)];
@@ -773,7 +799,7 @@
               qVerdicts.hidden = false;
             } else {
               qLabel.textContent = (q[4] ? "Kategorie: " + q[4] + " • " : "") + "Otázka na písmeno " + letter;
-              qText.textContent = q[0];
+              nastavTextOtazky(q[0]);
               qAnswerText.textContent = q[1];
               qFlag.classList.remove("qgame");
               if (q[2]) {
@@ -799,6 +825,21 @@
           (qReveal.hidden ? verdictBtns[0] : qReveal).focus();
         }
 
+        function nastavTextOtazky(text) {
+          // **slovo** se ukáže tučně a podtrženě (procvičování slovních druhů)
+          qText.textContent = "";
+          String(text).split("**").forEach(function (cast, idx) {
+            if (idx % 2 === 1) {
+              var b = document.createElement("strong");
+              var u = document.createElement("u");
+              u.textContent = cast;
+              b.appendChild(u);
+              qText.appendChild(b);
+            } else {
+              qText.appendChild(document.createTextNode(cast));
+            }
+          });
+        }
         function closeQuestion() {
           var i = openCell;
           openCell = -1;

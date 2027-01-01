@@ -14,6 +14,10 @@
 //    obrázek vlajky se pak ukáže u otázky.
 //  - U hádání her může být navíc obrazek: "https://..."
 //    s adresou obrázku, který se ukáže u otázky.
+//  - Sada může mít místo "otazky" zásobník "zasobnik": [...]
+//    se seznamem otázek; před každou hrou se z něj náhodně
+//    vylosují otázky na políčka pyramidy.
+//  - **slovo** v textu otázky se ukáže tučně a podtrženě.
 //  - Když písmeno v sadě chybí, hra ukáže bonusové pole zdarma.
 //  - Novou sadu přidáš zkopírováním celého bloku jedné sady
 //    (nezapomeň na čárku mezi sadami) a přepsáním textů.
@@ -1826,886 +1830,5074 @@ const SADY = [
   },
   {
     "tema": "Vlajky",
-    "nazev": "Vlajky 1",
-    "otazky": {
-      "A": {
+    "nazev": "Vlajky",
+    "zasobnik": [
+      {
         "otazka": "Světle modré a bílý pruh, uprostřed zlaté slunce. Jihoamerický stát.",
         "odpoved": "Argentina",
         "vlajka": "ar"
       },
-      "B": {
+      {
         "otazka": "Svislé pruhy černá, žlutá a červená. Evropský stát.",
         "odpoved": "Belgie",
         "vlajka": "be"
       },
-      "C": {
+      {
         "otazka": "Červená vlajka se žlutými hvězdami v rohu.",
         "odpoved": "Čína",
         "vlajka": "cn"
       },
-      "D": {
+      {
         "otazka": "Červená vlajka s bílým křížem.",
         "odpoved": "Dánsko",
         "vlajka": "dk"
       },
-      "E": {
+      {
         "otazka": "Vodorovné pruhy červená, bílá a černá, uprostřed orel.",
         "odpoved": "Egypt",
         "vlajka": "eg"
       },
-      "F": {
+      {
         "otazka": "Svislé pruhy modrá, bílá a červená.",
         "odpoved": "Francie",
         "vlajka": "fr"
       },
-      "G": {
+      {
         "otazka": "Bílá vlajka s pěti červenými kříži.",
         "odpoved": "Gruzie",
         "vlajka": "ge"
       },
-      "H": {
+      {
         "otazka": "Tyrkysová, bílá a tyrkysová, uprostřed pět hvězd.",
         "odpoved": "Honduras",
         "vlajka": "hn"
       },
-      "I": {
+      {
         "otazka": "Svislé pruhy zelená, bílá a červená.",
         "odpoved": "Itálie",
         "vlajka": "it"
       },
-      "J": {
+      {
         "otazka": "Bílá vlajka s červeným kruhem uprostřed.",
         "odpoved": "Japonsko",
         "vlajka": "jp"
       },
-      "K": {
+      {
         "otazka": "Červené okraje, bílý střed a červený javorový list.",
         "odpoved": "Kanada",
         "vlajka": "ca"
       },
-      "L": {
+      {
         "otazka": "Vodorovné pruhy žlutá, zelená a červená.",
         "odpoved": "Litva",
         "vlajka": "lt"
       },
-      "M": {
+      {
         "otazka": "Vodorovné pruhy červená, bílá a zelená. Evropský stát.",
         "odpoved": "Maďarsko",
         "vlajka": "hu"
       },
-      "N": {
+      {
         "otazka": "Vodorovné pruhy černá, červená a zlatá.",
         "odpoved": "Německo",
         "vlajka": "de"
       },
-      "P": {
+      {
         "otazka": "Bílý pruh nahoře a červený dole.",
         "odpoved": "Polsko",
         "vlajka": "pl"
       },
-      "R": {
+      {
         "otazka": "Svislé pruhy modrá, žlutá a červená. Evropský stát.",
         "odpoved": "Rumunsko",
         "vlajka": "ro"
       },
-      "S": {
+      {
         "otazka": "Bílá, modrá a červená, erb s dvojkřížem.",
         "odpoved": "Slovensko",
         "vlajka": "sk"
       },
-      "T": {
+      {
         "otazka": "Červená vlajka s bílým půlměsícem a hvězdou.",
         "odpoved": "Turecko",
         "vlajka": "tr"
       },
-      "U": {
+      {
         "otazka": "Modrý pruh nahoře a žlutý dole.",
         "odpoved": "Ukrajina",
         "vlajka": "ua"
       },
-      "V": {
+      {
         "otazka": "Červená vlajka s velkou žlutou hvězdou.",
         "odpoved": "Vietnam",
         "vlajka": "vn"
       },
-      "Z": {
+      {
         "otazka": "Zelená vlajka, v rohu orel a pruhy červená, černá a oranžová.",
         "odpoved": "Zambie",
         "vlajka": "zm"
-      }
-    }
-  },
-  {
-    "tema": "Vlajky",
-    "nazev": "Vlajky 2",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Modrá vlajka s britskou vlajkou v rohu a bílými hvězdami.",
         "odpoved": "Austrálie",
         "vlajka": "au"
       },
-      "B": {
+      {
         "otazka": "Zelená vlajka, žlutý kosočtverec a modrý kruh s hvězdami.",
         "odpoved": "Brazílie",
         "vlajka": "br"
       },
-      "C": {
+      {
         "otazka": "Bílý a červený pruh, modrý trojúhelník u žerdi.",
         "odpoved": "Česko",
         "vlajka": "cz"
       },
-      "D": {
+      {
         "otazka": "Bílý kříž, modré a červené čtvrtiny, uprostřed erb.",
         "odpoved": "Dominikánská republika",
         "vlajka": "do"
       },
-      "E": {
+      {
         "otazka": "Vodorovné pruhy modrá, černá a bílá.",
         "odpoved": "Estonsko",
         "vlajka": "ee"
       },
-      "F": {
+      {
         "otazka": "Bílá vlajka s modrým křížem.",
         "odpoved": "Finsko",
         "vlajka": "fi"
       },
-      "G": {
+      {
         "otazka": "Červená, žlutá a zelená, uprostřed černá hvězda.",
         "odpoved": "Ghana",
         "vlajka": "gh"
       },
-      "CH": {
+      {
         "otazka": "Červená, bílá a modrá, uprostřed erb se šachovnicí.",
         "odpoved": "Chorvatsko",
         "vlajka": "hr"
       },
-      "I": {
+      {
         "otazka": "Oranžová, bílá a zelená, uprostřed modré kolo.",
         "odpoved": "Indie",
         "vlajka": "in"
       },
-      "J": {
+      {
         "otazka": "Černé a zelené trojúhelníky, zlaté písmeno X.",
         "odpoved": "Jamajka",
         "vlajka": "jm"
       },
-      "K": {
+      {
         "otazka": "Modré a bílé pruhy, červený trojúhelník s hvězdou.",
         "odpoved": "Kuba",
         "vlajka": "cu"
       },
-      "L": {
+      {
         "otazka": "Tmavě červená vlajka s úzkým bílým pruhem.",
         "odpoved": "Lotyšsko",
         "vlajka": "lv"
       },
-      "M": {
+      {
         "otazka": "Zelená, bílá a červená, uprostřed orel na kaktusu.",
         "odpoved": "Mexiko",
         "vlajka": "mx"
       },
-      "N": {
+      {
         "otazka": "Červená vlajka s modrým křížem lemovaným bíle.",
         "odpoved": "Norsko",
         "vlajka": "no"
       },
-      "P": {
+      {
         "otazka": "Zelená a červená část, uprostřed erb s kruhem.",
         "odpoved": "Portugalsko",
         "vlajka": "pt"
       },
-      "R": {
+      {
         "otazka": "Červený, bílý a červený vodorovný pruh.",
         "odpoved": "Rakousko",
         "vlajka": "at"
       },
-      "S": {
+      {
         "otazka": "Bílá, modrá a červená, erb s horou Triglav.",
         "odpoved": "Slovinsko",
         "vlajka": "si"
       },
-      "T": {
+      {
         "otazka": "Červená vlajka, bílý kruh a v něm půlměsíc s hvězdou.",
         "odpoved": "Tunisko",
         "vlajka": "tn"
       },
-      "U": {
+      {
         "otazka": "Černé, žluté a červené pruhy, uprostřed jeřáb.",
         "odpoved": "Uganda",
         "vlajka": "ug"
       },
-      "V": {
+      {
         "otazka": "Žlutá, modrá a červená, hvězdy uprostřed.",
         "odpoved": "Venezuela",
         "vlajka": "ve"
-      }
-    }
-  },
-  {
-    "tema": "Vlajky",
-    "nazev": "Vlajky 3",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Červená vlajka s černým dvouhlavým orlem.",
         "odpoved": "Albánie",
         "vlajka": "al"
       },
-      "B": {
+      {
         "otazka": "Vodorovné pruhy bílá, zelená a červená.",
         "odpoved": "Bulharsko",
         "vlajka": "bg"
       },
-      "C": {
+      {
         "otazka": "Červená vlajka se zlatým orlem uprostřed.",
         "odpoved": "Černá Hora",
         "vlajka": "me"
       },
-      "D": {
+      {
         "otazka": "Světle modrá a zelená, bílý trojúhelník s červenou hvězdou.",
         "odpoved": "Džibutsko",
         "vlajka": "dj"
       },
-      "E": {
+      {
         "otazka": "Žlutý, modrý a červený pruh, uprostřed erb. Jihoamerický stát.",
         "odpoved": "Ekvádor",
         "vlajka": "ec"
       },
-      "F": {
+      {
         "otazka": "Modrý a červený pruh, bílý trojúhelník se sluncem.",
         "odpoved": "Filipíny",
         "vlajka": "ph"
       },
-      "G": {
+      {
         "otazka": "Vodorovné pruhy zelená, žlutá a modrá.",
         "odpoved": "Gabon",
         "vlajka": "ga"
       },
-      "H": {
+      {
         "otazka": "Vodorovné pruhy modrá a červená, uprostřed erb.",
         "odpoved": "Haiti",
         "vlajka": "ht"
       },
-      "I": {
+      {
         "otazka": "Svislé pruhy zelená, bílá a oranžová.",
         "odpoved": "Irsko",
         "vlajka": "ie"
       },
-      "J": {
+      {
         "otazka": "Černá, bílá a zelená, červený trojúhelník s hvězdou.",
         "odpoved": "Jordánsko",
         "vlajka": "jo"
       },
-      "K": {
+      {
         "otazka": "Kaštanová a bílá část se zubatou hranicí.",
         "odpoved": "Katar",
         "vlajka": "qa"
       },
-      "L": {
+      {
         "otazka": "Vodorovné pruhy červená, bílá a světle modrá.",
         "odpoved": "Lucembursko",
         "vlajka": "lu"
       },
-      "M": {
+      {
         "otazka": "Bílá a červená polovina, kříž v rohu.",
         "odpoved": "Malta",
         "vlajka": "mt"
       },
-      "N": {
+      {
         "otazka": "Vodorovné pruhy červená, bílá a modrá.",
         "odpoved": "Nizozemsko",
         "vlajka": "nl"
       },
-      "O": {
+      {
         "otazka": "Červený svislý pruh, bílé a zelené pole, emblém v rohu.",
         "odpoved": "Omán",
         "vlajka": "om"
       },
-      "P": {
+      {
         "otazka": "Svislé pruhy červená, bílá a červená.",
         "odpoved": "Peru",
         "vlajka": "pe"
       },
-      "R": {
+      {
         "otazka": "Vodorovné pruhy bílá, modrá a červená.",
         "odpoved": "Rusko",
         "vlajka": "ru"
       },
-      "S": {
+      {
         "otazka": "Červená, modrá a bílá, uprostřed erb.",
         "odpoved": "Srbsko",
         "vlajka": "rs"
       },
-      "T": {
+      {
         "otazka": "Pruhy červená, bílá, modrá, bílá a červená.",
         "odpoved": "Thajsko",
         "vlajka": "th"
       },
-      "U": {
+      {
         "otazka": "Bílé a modré pruhy, v rohu zlaté slunce.",
         "odpoved": "Uruguay",
         "vlajka": "uy"
       },
-      "V": {
+      {
         "otazka": "Žlutá a bílá polovina, klíče a tiára.",
         "odpoved": "Vatikán",
         "vlajka": "va"
-      }
-    }
-  },
-  {
-    "tema": "Vlajky",
-    "nazev": "Vlajky 4",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Zelená a bílá polovina, červený půlměsíc s hvězdou.",
         "odpoved": "Alžírsko",
         "vlajka": "dz"
       },
-      "B": {
+      {
         "otazka": "Tyrkysové a žlutý pruh, černý trojúhelník u žerdi.",
         "odpoved": "Bahamy",
         "vlajka": "bs"
       },
-      "C": {
+      {
         "otazka": "Svislé pruhy modrá, žlutá a červená. Africký stát.",
         "odpoved": "Čad",
         "vlajka": "td"
       },
-      "D": {
+      {
         "otazka": "Zelená vlajka s křížem a papouškem uprostřed.",
         "odpoved": "Dominika",
         "vlajka": "dm"
       },
-      "E": {
+      {
         "otazka": "Zelená, žlutá a červená, uprostřed modrý kruh s hvězdou.",
         "odpoved": "Etiopie",
         "vlajka": "et"
       },
-      "F": {
+      {
         "otazka": "Světle modrá vlajka s britskou vlajkou v rohu a štítem.",
         "odpoved": "Fidži",
         "vlajka": "fj"
       },
-      "G": {
+      {
         "otazka": "Červená, modrá a zelená s bílými proužky mezi nimi.",
         "odpoved": "Gambie",
         "vlajka": "gm"
       },
-      "CH": {
+      {
         "otazka": "Modrý čtverec s bílou hvězdou, bílé a červené pole.",
         "odpoved": "Chile",
         "vlajka": "cl"
       },
-      "I": {
+      {
         "otazka": "Modrá vlajka s bílým a červeným křížem.",
         "odpoved": "Island",
         "vlajka": "is"
       },
-      "J": {
+      {
         "otazka": "Bílá vlajka s červeno-modrým kruhem a černými znaky v rozích.",
         "odpoved": "Jižní Korea",
         "vlajka": "kr"
       },
-      "K": {
+      {
         "otazka": "Tyrkysová vlajka se žlutým sluncem a orlem.",
         "odpoved": "Kazachstán",
         "vlajka": "kz"
       },
-      "L": {
+      {
         "otazka": "Červené pruhy, bílý střed a zelený cedr.",
         "odpoved": "Libanon",
         "vlajka": "lb"
       },
-      "M": {
+      {
         "otazka": "Červená vlajka se zelenou pěticípou hvězdou.",
         "odpoved": "Maroko",
         "vlajka": "ma"
       },
-      "N": {
+      {
         "otazka": "Modrá vlajka s britskou vlajkou v rohu a červenými hvězdami.",
         "odpoved": "Nový Zéland",
         "vlajka": "nz"
       },
-      "P": {
+      {
         "otazka": "Zelená vlajka s bílým pruhem, půlměsícem a hvězdou.",
         "odpoved": "Pákistán",
         "vlajka": "pk"
       },
-      "R": {
+      {
         "otazka": "Modrý, žlutý a zelený pruh, v rohu slunce.",
         "odpoved": "Rwanda",
         "vlajka": "rw"
       },
-      "S": {
+      {
         "otazka": "Svislé pruhy zelená, žlutá a červená, zelená hvězda.",
         "odpoved": "Senegal",
         "vlajka": "sn"
       },
-      "T": {
+      {
         "otazka": "Zelená a modrá, černý šikmý pruh se žlutými lemy.",
         "odpoved": "Tanzanie",
         "vlajka": "tz"
       },
-      "U": {
+      {
         "otazka": "Červené a bílé pruhy, modré pole s bílými hvězdami.",
         "odpoved": "USA",
         "vlajka": "us"
       },
-      "V": {
+      {
         "otazka": "Modrá vlajka s červenými a bílými kříži, Union Jack.",
         "odpoved": "Velká Británie",
         "vlajka": "gb"
       },
-      "Z": {
+      {
         "otazka": "Pruhy zelená, žlutá, červená a černá, bílý trojúhelník s hvězdou a ptákem.",
         "odpoved": "Zimbabwe",
         "vlajka": "zw"
       }
-    }
+    ]
   },
   {
-    "tema": "Vyjmenovaná slova",
-    "nazev": "Vyjmenovaná slova 1",
-    "otazky": {
-      "A": {
+    "tema": "Český jazyk",
+    "nazev": "Podstatná jména – rod a vzor (200)",
+    "zasobnik": [
+      {
+        "otazka": "Urči rod a vzor podstatného jména: král",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: doktor",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: soused",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kamarád",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: dědeček",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vnuk",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: inženýr",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kapitán",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: generál",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: prezident",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ministr",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: student",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pacient",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: klient",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kluk",
+        "odpoved": "rod mužský životný, vzor pán"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: muž",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: učitel",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ředitel",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: spisovatel",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: malíř",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: lékař",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kovář",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pekař",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: řidič",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hráč",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: lovec",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: chlapec",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: otec",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: strýc",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zajíc",
+        "odpoved": "rod mužský životný, vzor muž"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: předseda",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: turista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hrdina",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: děda",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: táta",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kolega",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: policista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: fotbalista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: houslista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: klavírista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: cyklista",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: sluha",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: starosta",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vévoda",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: bača",
+        "odpoved": "rod mužský životný, vzor předseda"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: soudce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: rádce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zástupce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: správce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: průvodce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: obhájce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: žalobce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: strážce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: tvůrce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vůdce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ochránce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zachránce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: plátce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: příjemce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: výrobce",
+        "odpoved": "rod mužský životný, vzor soudce"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hrad",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: strom",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: dům",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: stůl",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: obraz",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vlak",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: most",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: les",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: rybník",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zámek",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kostel",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: obchod",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: sešit",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: úkol",
+        "odpoved": "rod mužský neživotný, vzor hrad"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: stroj",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pokoj",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: klíč",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: míč",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: plášť",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: koš",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: nůž",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: talíř",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: cíl",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pytel",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: olej",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: čaj",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: počítač",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vysavač",
+        "odpoved": "rod mužský neživotný, vzor stroj"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: žena",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: škola",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kniha",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ruka",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: noha",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hlava",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: voda",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hora",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: řeka",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: louka",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zahrada",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: třída",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: tužka",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kočka",
+        "odpoved": "rod ženský, vzor žena"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: růže",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ulice",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: lavice",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kuchyně",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: židle",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: košile",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: neděle",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: práce",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: země",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: tabule",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: svíce",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: chvíle",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: bouře",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kůže",
+        "odpoved": "rod ženský, vzor růže"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: píseň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: báseň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: skříň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: věž",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: loď",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: chuť",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: řeč",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: dlaň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: postel",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: koupel",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: láhev",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: žízeň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kázeň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: úroveň",
+        "odpoved": "rod ženský, vzor píseň"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: noc",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: radost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: bolest",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: starost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: rychlost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: možnost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: společnost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pozornost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: místnost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: povinnost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zkušenost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vlastnost",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zeď",
+        "odpoved": "rod ženský, vzor kost"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: město",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: auto",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kolo",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: okno",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: jablko",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: divadlo",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kino",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: maso",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: těsto",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zlato",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: stříbro",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: železo",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: dřevo",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: seno",
+        "odpoved": "rod střední, vzor město"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: moře",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pole",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: srdce",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: slunce",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vejce",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: nebe",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ovoce",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hřiště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: jeviště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: schodiště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: pracoviště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: parkoviště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: letiště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: bojiště",
+        "odpoved": "rod střední, vzor moře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kuře",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kotě",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: štěně",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: dítě",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zvíře",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: děvče",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: hříbě",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: jehně",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: tele",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: prase",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: kůzle",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: house",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: ptáče",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: vnouče",
+        "odpoved": "rod střední, vzor kuře"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: stavení",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: nádraží",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: počasí",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: náměstí",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: cvičení",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: čtení",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: psaní",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zdraví",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: štěstí",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: přátelství",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: umění",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: obilí",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: uhlí",
+        "odpoved": "rod střední, vzor stavení"
+      },
+      {
+        "otazka": "Urči rod a vzor podstatného jména: zelí",
+        "odpoved": "rod střední, vzor stavení"
+      }
+    ]
+  },
+  {
+    "tema": "Český jazyk",
+    "nazev": "Přídavná jména – vzory (100)",
+    "zasobnik": [
+      {
+        "otazka": "Urči vzor přídavného jména: mladý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: starý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: nový",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: velký",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: malý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: dobrý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: špatný",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: krásný",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: rychlý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: pomalý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: silný",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: slabý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vysoký",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: nízký",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: dlouhý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: krátký",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: teplý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: studený",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: tvrdý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: měkký",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: čistý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: špinavý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: veselý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: smutný",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: chytrý",
+        "odpoved": "vzor mladý"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: jarní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: letní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: podzimní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: zimní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: ranní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: večerní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: domácí",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: cizí",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vlastní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: hlavní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: poslední",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: další",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: horní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: dolní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: přední",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: zadní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vnitřní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vnější",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: noční",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: denní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: týdenní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: měsíční",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: roční",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: školní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: obecní",
+        "odpoved": "vzor jarní"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: otcův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: bratrův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: dědův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: strýcův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: sousedův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: králův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: učitelův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: lékařův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: malířův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: kovářův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: ředitelův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: prezidentův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: kapitánův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: generálův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: kamarádův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: synův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vnukův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: manželův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: přítelův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: spisovatelův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: pekařův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: řidičův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: hráčův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: lovcův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: soudcův",
+        "odpoved": "vzor otcův"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: matčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: sestřin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: babiččin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: tetin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: sousedčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: královnin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: učitelčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: lékařčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: malířčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: kuchařčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: ředitelčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: prezidentčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: kamarádčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: dceřin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: vnuččin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: manželčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: přítelkynin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: spisovatelčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: pekařčin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: řidiččin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: hráččin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: lovkynin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: soudkynin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: princeznin",
+        "odpoved": "vzor matčin"
+      },
+      {
+        "otazka": "Urči vzor přídavného jména: sestřenčin",
+        "odpoved": "vzor matčin"
+      }
+    ]
+  },
+  {
+    "tema": "Český jazyk",
+    "nazev": "Shoda přísudku s podmětem i/y (250)",
+    "zasobnik": [
+      {
+        "otazka": "Doplň i/y: Chlapci byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Učitelé byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Psi byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Koně byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Ptáci byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Studenti byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Kamarádi byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Bratři byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Sousedé byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Hráči byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Lékaři byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Dědečkové byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Králové byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlci byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Medvědi byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Zajíci byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Kohouti byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Holubi byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Lvi byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Býci byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Děti byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Lidé byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Rodiče byl_.",
+        "odpoved": "i (byli)"
+      },
+      {
+        "otazka": "Doplň i/y: Stromy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Domy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlaky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hrady byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obrazy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stoly byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Mosty byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lesy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zámky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kostely byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obchody byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Sešity byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Úkoly byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Klíče byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Míče byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Pokoje byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stroje byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Talíře byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Cíle byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Počítače byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dny byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dívky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ženy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kočky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Knihy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Školy byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Řeky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hory byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Louky byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zahrady byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ulice byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Židle byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Růže byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Písně byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Věže byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lodě byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Noci byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kosti byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Myši byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Postele byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lahve byl_.",
+        "odpoved": "y (byly)"
+      },
+      {
+        "otazka": "Doplň i/y: Města byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Auta byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Kola byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Okna byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Jablka byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Divadla byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Kina byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Pole byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Srdce byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Vejce byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Kuřata byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Koťata byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Štěňata byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Zvířata byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Děvčata byl_.",
+        "odpoved": "a (byla)"
+      },
+      {
+        "otazka": "Doplň i/y: Chlapci zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Učitelé zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Psi zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Koně zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Ptáci zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Studenti zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Kamarádi zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Bratři zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Sousedé zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Hráči zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lékaři zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Dědečkové zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Králové zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlci zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Medvědi zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Zajíci zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Kohouti zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Holubi zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lvi zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Býci zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Děti zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lidé zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Rodiče zůstal_ doma.",
+        "odpoved": "i (zůstali)"
+      },
+      {
+        "otazka": "Doplň i/y: Stromy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Domy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlaky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hrady zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obrazy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stoly zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Mosty zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lesy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zámky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kostely zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obchody zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Sešity zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Úkoly zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Klíče zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Míče zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Pokoje zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stroje zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Talíře zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Cíle zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Počítače zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dny zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dívky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ženy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kočky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Knihy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Školy zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Řeky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hory zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Louky zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zahrady zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ulice zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Židle zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Růže zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Písně zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Věže zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lodě zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Noci zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kosti zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Myši zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Postele zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lahve zůstal_ doma.",
+        "odpoved": "y (zůstaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Města zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Auta zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kola zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Okna zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Jablka zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Divadla zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kina zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Pole zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Srdce zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Vejce zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kuřata zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Koťata zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Štěňata zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Zvířata zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Děvčata zůstal_ doma.",
+        "odpoved": "a (zůstala)"
+      },
+      {
+        "otazka": "Doplň i/y: Chlapci vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Učitelé vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Psi vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Koně vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Ptáci vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Studenti vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Kamarádi vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Bratři vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Sousedé vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Hráči vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lékaři vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Dědečkové vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Králové vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlci vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Medvědi vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Zajíci vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Kohouti vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Holubi vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lvi vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Býci vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Děti vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Lidé vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Rodiče vypadal_ dobře.",
+        "odpoved": "i (vypadali)"
+      },
+      {
+        "otazka": "Doplň i/y: Stromy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Domy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Vlaky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hrady vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obrazy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stoly vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Mosty vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lesy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zámky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kostely vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Obchody vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Sešity vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Úkoly vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Klíče vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Míče vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Pokoje vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Stroje vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Talíře vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Cíle vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Počítače vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dny vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Dívky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ženy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kočky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Knihy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Školy vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Řeky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Hory vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Louky vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Zahrady vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Ulice vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Židle vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Růže vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Písně vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Věže vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lodě vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Noci vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Kosti vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Myši vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Postele vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Lahve vypadal_ dobře.",
+        "odpoved": "y (vypadaly)"
+      },
+      {
+        "otazka": "Doplň i/y: Města vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Auta vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kola vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Okna vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Jablka vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Divadla vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kina vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Pole vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Srdce vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Vejce vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Kuřata vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Koťata vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Štěňata vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Zvířata vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Děvčata vypadal_ dobře.",
+        "odpoved": "a (vypadala)"
+      },
+      {
+        "otazka": "Doplň i/y: Chlapci ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Učitelé ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Psi ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Koně ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Ptáci ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Studenti ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Kamarádi ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Bratři ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Sousedé ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Hráči ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Lékaři ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Dědečkové ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      },
+      {
+        "otazka": "Doplň i/y: Králové ležel_ na zemi.",
+        "odpoved": "i (leželi)"
+      }
+    ]
+  },
+  {
+    "tema": "Český jazyk",
+    "nazev": "Slovní druhy (500)",
+    "zasobnik": [
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **kniha**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **pes**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **škola**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **dům**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **strom**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **auto**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **řeka**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **hora**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **město**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **dítě**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **učitel**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **kočka**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **zahrada**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **ulice**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **okno**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **stůl**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **židle**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **tužka**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **sešit**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **míč**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **kolo**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **vlak**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **les**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **louka**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **pole**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **moře**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **srdce**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **ruka**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **hlava**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **voda**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **chléb**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **mléko**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **jablko**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **hruška**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **květina**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **pták**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **kůň**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **ryba**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **slunce**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **měsíc**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **hvězda**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **oblak**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **déšť**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **sníh**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **vítr**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **oheň**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **země**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **nebe**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **cesta**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Líbí se mi **most**.",
+        "odpoved": "podstatné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **velký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **malý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **nový** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **starý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **krásný** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **rychlý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **pomalý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **silný** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **slabý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **vysoký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **nízký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **dlouhý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **krátký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **teplý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **studený** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **tvrdý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **měkký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **čistý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **veselý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **smutný** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **chytrý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **mladý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **dobrý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **špatný** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **špinavý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **jarní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **letní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **zimní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **ranní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **večerní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **domácí** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **cizí** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **vlastní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **hlavní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **horní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **dolní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **přední** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **zadní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **noční** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **denní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **školní** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **červený** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **modrý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **zelený** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **žlutý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **bílý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **černý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **kulatý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **hranatý** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **sladký** dům.",
+        "odpoved": "přídavné jméno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Já** jdu domů.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ty** jsi můj kamarád.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **On** čte knihu.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ona** zpívá hezky.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **My** hrajeme fotbal.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Vy** jdete ven?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Oni** běží rychle.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **můj** sešit.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **tvůj** míč.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **jeho** kolo.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **její** kniha.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **náš** dům.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **váš** pes.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je **jejich** zahrada.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kdo** to přišel?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Co** to je?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Který** den je dnes?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jaký** je ten film?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Čí** je ta tužka?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Někdo** zvoní u dveří.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Něco** se hýbe.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nikdo** tu není.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nic** nevidím.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Každý** to umí.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Všichni** přišli včas.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Sám** to nezvládne.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vidím **ho** každý den.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Dám **mu** knihu.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu s **ním** ven.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mluvím o **ní**.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: To je pro **tebe**.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přijdu k **vám**.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tento** dům je nový.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tato** kniha je moje.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Toto** auto je rychlé.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tamten** strom je vysoký.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nějaký** pán se ptá.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Žádný** problém tu není.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Všechen** čas utekl.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Sebe** se nebojím.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Umyl **se** rychle.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Dívám se na **sebe** do zrcadla.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Která** barva se ti líbí?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jaká** je odpověď?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Čí** jsou ty boty?",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Někdo** mi volal.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Cokoli** si vyber.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kdokoliv** může přijít.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Můj** bratr je starší.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Její** sestra zpívá.",
+        "odpoved": "zájmeno"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **jeden** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **dva** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **tři** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **čtyři** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **pět** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **šest** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **sedm** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **osm** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **devět** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **deset** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **jedenáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **dvanáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **třináct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **čtrnáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **patnáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **šestnáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **sedmnáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **osmnáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **devatenáct** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **dvacet** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **třicet** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **čtyřicet** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **padesát** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **šedesát** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **sedmdesát** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **osmdesát** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **devadesát** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **sto** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **tisíc** jablek.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **první** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **druhý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **třetí** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **čtvrtý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **pátý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **šestý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **sedmý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **osmý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **devátý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to **desátý** den.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **dvojí** boty.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **trojí** boty.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **čtvery** boty.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **několikerý** boty.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **mnoho** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **málo** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **několik** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **tolik** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **kolik** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **pár** bot.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mám **oba** bratry.",
+        "odpoved": "číslovka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **běží** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **čte** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **píše** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **kreslí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **zpívá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **hraje** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **skáče** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **plave** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **vaří** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **uklízí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **pracuje** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **učí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **dívá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **poslouchá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **mluví** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **chodí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **jezdí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **letí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **sedí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **stojí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **leží** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **spí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **jí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **pije** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **smí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **pláče** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **pomáhá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **hledá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **nachází** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **ztrácí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **kupuje** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **prodává** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **otevírá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **zavírá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **začíná** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **končí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **čeká** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **volá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **posílá** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **dostává** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **bere** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **dává** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **vidí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **slyší** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **cítí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **myslí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **ví** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **chce** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **může** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Děti **musí** venku.",
+        "odpoved": "sloveso"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **rychle**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **pomalu**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **hezky**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **špatně**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **dobře**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **tiše**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **hlasitě**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **daleko**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **blízko**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **vysoko**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **nízko**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **doma**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **venku**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **uvnitř**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **ven**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **dovnitř**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **nahoru**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **dolů**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **včera**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **dnes**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **zítra**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **ráno**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **večer**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **nyní**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **potom**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **předtím**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **často**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **někdy**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **nikdy**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **vždy**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **už**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **ještě**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **také**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **velmi**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **málo**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **hodně**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **trochu**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **docela**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **úplně**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **skoro**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **právě**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **teď**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **brzy**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **pozdě**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **včas**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **najednou**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **společně**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **zvlášť**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **vzhůru**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **sem**.",
+        "odpoved": "příslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Kniha leží **na** stole.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **do** školy.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přijdu **z** práce.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Sedím **u** stolu.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Stojím **před** domem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Auto je **za** domem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Kočka je **pod** stolem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Obraz visí **nad** stolem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **k** babičce.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mluvím **o** knize.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jedu **s** kamarádem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Píšu **bez** chyby.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Dárek je **pro** tebe.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Čekám **od** rána.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Pracuju **do** večera.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **přes** most.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Sedím **mezi** kamarády.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Stojím **vedle** dveří.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Bydlím **blízko** školy.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **kolem** parku.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Kniha je **v** tašce.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přijdu **po** obědě.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Vstanu **před** sedmou.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jedu **na** kole.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Dívám se **z** okna.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Stojím **proti** větru.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **naproti** kamarádovi.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Sedím **naproti** tobě.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Auto jede **po** silnici.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Píšu **na** papír.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jdu **za** roh.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Čekám **před** školou.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Bydlím **v** Praze.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jedu **do** Brna.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přijel **z** Ostravy.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Sedí **u** okna.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Stojí **za** dveřmi.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Leží **pod** dekou.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Visí **nad** postelí.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jde **k** lékaři.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Mluví **o** filmu.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Hraje **s** míčem.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jí **bez** příboru.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Květiny jsou **pro** maminku.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Pracuje **od** pondělí.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Učí se **do** noci.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Běží **přes** louku.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Sedí **mezi** stromy.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Stojí **vedle** auta.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jde **kolem** řeky.",
+        "odpoved": "předložka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přišel Petr **a** Pavel.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Chceš čaj **nebo** kávu?",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Jsem unavený, **ale** jdu ven.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Zůstanu doma, **protože** prší.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Když** přijdeš, zavolej.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jestli** bude hezky, půjdeme ven.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Učím se, **abych** uměl.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přišel, **aby** pomohl.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ačkoli** pršelo, šli jsme ven.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Přestože** byl unavený, pracoval.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Čekal jsem, **dokud** nepřišel.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Než** odejdeš, zavři dveře.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jakmile** přijdu, zavolám.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zatímco** vaříš, uklízím.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Nevím, **zda** přijde.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Řekl, **že** přijde.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Ptám se, **jestli** to víš.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to hezké, **i** když drahé.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Nepřišel, **ani** nezavolal.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Buď přijdeš, **nebo** zavoláš.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je chytrý **i** hodný.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přišel pozdě, **takže** jsme čekali.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Pršelo, **proto** jsme zůstali doma.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Protože** jsem nemocný, ležím.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kdyby** svítilo slunce, šli bychom ven.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Abych** nezapomněl, píšu si to.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Dokud** žiju, budu se učit.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Než** začneš, přemýšlej.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jak** se máš?",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Nevím, **jak** to udělat.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Řekni mi, **kdy** přijdeš.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Nevím, **kde** bydlí.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Ptám se, **proč** nepřišel.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to tak, **jak** říkáš.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Přišel Petr **i** Pavel.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Chci jablko **a** hrušku.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je to malé, **ale** šikovné.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Zůstanu, **když** chceš.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jestliže** prší, nechoď ven.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Učí se, **aby** uspěl.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ač** byl malý, byl silný.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Čekej, **až** přijdu.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Sotva** přišel, odešel.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zatímco** spíš, pracuju.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Neví, **zda** to stihne.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Slyšel jsem, **že** přijede.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Je unavený, **ale** šťastný.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Půjdu ven, **i** když prší.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Nepřišel **ani** Petr.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: Buď ticho, **nebo** odejdi.",
+        "odpoved": "spojka"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Asi** přijde zítra.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Možná** to stihneme.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Snad** bude hezky.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ať** žije král!",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nechť** se tak stane.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kéž** by pršelo.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Prý** je nemocný.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Vždyť** jsem to říkal.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Přece** to víš.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jen** pojď dál.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Teprve** teď to chápu.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Už** je pozdě.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ještě** chvíli počkej.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Dokonce** i on přišel.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hlavně** nezapomeň.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zejména** děti se radovaly.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Především** buď opatrný.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Rozhodně** přijdu.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Určitě** to zvládneš.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Sotva** to stihne.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Stěží** to unese.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Leda** by pršelo.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nejspíš** přijde pozdě.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Pravděpodobně** ano.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zřejmě** je unavený.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Patrně** to neví.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Údajně** je to pravda.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Prý** se stěhuje.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Však** uvidíš.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tedy** pojďme.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tak** tedy dobře.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **No** tak pojď.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Inu** co se dá dělat.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nuže** začněme.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Copak** to nevíš?",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Že** by to byla pravda?",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zdalipak** přijde?",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Bodejť** by ne.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ba** i on přišel.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ano**, přijdu.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ne**, nepřijdu.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ovšem** že ano.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jistě** to zvládneš.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Samozřejmě** pomůžu.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Naopak** je to hezké.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Spíše** zůstanu doma.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Raději** půjdu pěšky.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Klidně** si sedni.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Prostě** to udělej.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Zkrátka** je to hotové.",
+        "odpoved": "částice"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Au**, to bolí!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jé**, to je hezké!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hurá**, vyhráli jsme!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Brr**, je zima.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Fuj**, to smrdí.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Mňam**, to je dobré.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Haf**, štěká pes.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Mňau**, mňouká kočka.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Bú**, bučí kráva.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Mé**, mečí koza.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kikirikí**, kokrhá kohout.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Kvá**, kváká žába.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Cink**, zvoní zvonek.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Buch**, spadlo to.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Prásk**, prasklo to.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Šup**, a je tam.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hop**, skočil přes plot.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Pst**, buď tiše.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hej**, pojď sem!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ahoj**, jak se máš?",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Čau**, uvidíme se zítra.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Nashledanou**, děkuji.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Prosím**, posaďte se.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Děkuji** mnohokrát.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Promiňte**, spěchám.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Bé**, bečí ovce.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Íha**, hýká osel.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Vrú**, vrčí pes.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Píp**, pípá ptáče.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Krá**, kráká vrána.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hú**, houká sova.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Bzum**, bzučí včela.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tik tak**, tikají hodiny.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ding dong**, zvoní zvon.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Tralala**, zpívá si.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Olé**, volali diváci.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Bravo**, tleskali všichni.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Fíha**, to je velké!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Jejda**, to jsem nechtěl.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ouha**, pozor!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Hm**, přemýšlím.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ehm**, promiňte.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Ach**, to je škoda.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Och**, to je krása.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Uf**, konečně hotovo.",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Juchů**, jedeme na výlet!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Sláva**, podařilo se!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Pozor**, auto jede!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Stůj**, nehýbej se!",
+        "odpoved": "citoslovce"
+      },
+      {
+        "otazka": "Urči slovní druh zvýrazněného slova: **Pojď**, jdeme domů.",
+        "odpoved": "citoslovce"
+      }
+    ]
+  },
+  {
+    "tema": "Český jazyk",
+    "nazev": "Vyjmenovaná slova",
+    "zasobnik": [
+      {
         "otazka": "Doplň i/í/y/ý: ab_ (spojka, např. ve větě „Přišel, … pomohl“)",
         "odpoved": "aby"
       },
-      "B": {
+      {
         "otazka": "Doplň i/í/y/ý: b_t (existovat)",
         "odpoved": "být"
       },
-      "C": {
+      {
         "otazka": "Doplň i/í/y/ý: cv_čit (sportovat nebo procvičovat učivo)",
         "odpoved": "cvičit"
       },
-      "D": {
+      {
         "otazka": "Doplň i/í/y/ý: dob_tek (hospodářská zvířata, např. krávy)",
         "odpoved": "dobytek"
       },
-      "E": {
+      {
         "otazka": "Doplň i/í/y/ý: ep_zoda (jeden díl seriálu)",
         "odpoved": "epizoda"
       },
-      "F": {
+      {
         "otazka": "Doplň i/í/y/ý: fialov_ (barva jako fialka)",
         "odpoved": "fialový"
       },
-      "G": {
+      {
         "otazka": "Doplň i/í/y/ý: gumov_ (vyrobený z gumy)",
         "odpoved": "gumový"
       },
-      "H": {
+      {
         "otazka": "Doplň i/í/y/ý: hl_na (zemina na zahradě)",
         "odpoved": "hlína"
       },
-      "CH": {
+      {
         "otazka": "Doplň i/í/y/ý: chv_le (krátký čas)",
         "odpoved": "chvíle"
       },
-      "I": {
+      {
         "otazka": "Doplň i/í/y/ý: intel_gentní (chytrý)",
         "odpoved": "inteligentní"
       },
-      "J": {
+      {
         "otazka": "Doplň i/í/y/ý: jaz_k (mluvíme jím a ochutnáváme)",
         "odpoved": "jazyk"
       },
-      "K": {
+      {
         "otazka": "Doplň i/í/y/ý: kob_la (samice koně)",
         "odpoved": "kobyla"
       },
-      "L": {
+      {
         "otazka": "Doplň i/í/y/ý: l_pa (strom s voňavými květy)",
         "odpoved": "lípa"
       },
-      "M": {
+      {
         "otazka": "Doplň i/í/y/ý: m_č (kulatá hračka na sport)",
         "odpoved": "míč"
       },
-      "N": {
+      {
         "otazka": "Doplň i/í/y/ý: nádob_ (talíře a hrnce)",
         "odpoved": "nádobí"
       },
-      "O": {
+      {
         "otazka": "Doplň i/í/y/ý: op_ce (zvíře, které šplhá po stromech)",
         "odpoved": "opice"
       },
-      "P": {
+      {
         "otazka": "Doplň i/í/y/ý: p_seň (skladba ke zpívání)",
         "odpoved": "píseň"
       },
-      "R": {
+      {
         "otazka": "Doplň i/í/y/ý: ryb_z (drobné červené nebo černé plody)",
         "odpoved": "rybíz"
       },
-      "S": {
+      {
         "otazka": "Doplň i/í/y/ý: s_la (schopnost zvednout něco těžkého)",
         "odpoved": "síla"
       },
-      "T": {
+      {
         "otazka": "Doplň i/í/y/ý: tul_pán (jarní květina)",
         "odpoved": "tulipán"
       },
-      "U": {
+      {
         "otazka": "Doplň i/í/y/ý: ul_ce (cesta mezi domy ve městě)",
         "odpoved": "ulice"
       },
-      "V": {
+      {
         "otazka": "Doplň i/í/y/ý: v_tr (fouká a ohýbá stromy)",
         "odpoved": "vítr"
       },
-      "W": {
+      {
         "otazka": "Doplň i/í/y/ý: webov_ (týkající se webu)",
         "odpoved": "webový"
       },
-      "Y": {
+      {
         "otazka": "Doplň i/í/y/ý: yps_lon (název písmena Y)",
         "odpoved": "ypsilon"
       },
-      "Z": {
+      {
         "otazka": "Doplň i/í/y/ý: z_ma (nejchladnější roční období)",
         "odpoved": "zima"
       },
-      "Ž": {
+      {
         "otazka": "Doplň i/í/y/ý: žv_kačka (žvýká se, ale nepolyká)",
         "odpoved": "žvýkačka"
-      }
-    }
-  },
-  {
-    "tema": "Vyjmenovaná slova",
-    "nazev": "Vyjmenovaná slova 2",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Doplň i/í/y/ý: as_ (pravděpodobně; možná)",
         "odpoved": "asi"
       },
-      "B": {
+      {
         "otazka": "Doplň i/í/y/ý: b_t (místo, kde někdo bydlí)",
         "odpoved": "byt"
       },
-      "C": {
+      {
         "otazka": "Doplň i/í/y/ý: čip_ (malé elektronické součástky v počítači)",
         "odpoved": "čipy"
       },
-      "D": {
+      {
         "otazka": "Doplň i/í/y/ý: dv_řka (malé dveře)",
         "odpoved": "dvířka"
       },
-      "E": {
+      {
         "otazka": "Doplň i/í/y/ý: el_xír (kouzelný nápoj)",
         "odpoved": "elixír"
       },
-      "F": {
+      {
         "otazka": "Doplň i/í/y/ý: fyz_ka (věda zkoumající přírodu a pohyb)",
         "odpoved": "fyzika"
       },
-      "G": {
+      {
         "otazka": "Doplň i/í/y/ý: gólov_ (týkající se gólu)",
         "odpoved": "gólový"
       },
-      "H": {
+      {
         "otazka": "Doplň i/í/y/ý: hm_z (např. moucha, včela a mravenec)",
         "odpoved": "hmyz"
       },
-      "CH": {
+      {
         "otazka": "Doplň i/í/y/ý: chvál_t (říkat, že je někdo nebo něco dobré)",
         "odpoved": "chválit"
       },
-      "I": {
+      {
         "otazka": "Doplň i/í/y/ý: insp_race (nápad, který někoho podnítí k tvorbě)",
         "odpoved": "inspirace"
       },
-      "J": {
+      {
         "otazka": "Doplň i/í/y/ý: jabl_čko (malé jablko)",
         "odpoved": "jablíčko"
       },
-      "K": {
+      {
         "otazka": "Doplň i/í/y/ý: kv_tko (malý květ)",
         "odpoved": "kvítko"
       },
-      "L": {
+      {
         "otazka": "Doplň i/í/y/ý: l_že (jezdí se na nich po sněhu)",
         "odpoved": "lyže"
       },
-      "M": {
+      {
         "otazka": "Doplň i/í/y/ý: m_š (malé zvíře s dlouhým ocasem)",
         "odpoved": "myš"
       },
-      "N": {
+      {
         "otazka": "Doplň i/í/y/ý: náb_tek (stůl, skříň a postel)",
         "odpoved": "nábytek"
       },
-      "O": {
+      {
         "otazka": "Doplň i/í/y/ý: ol_va (plod olivovníku)",
         "odpoved": "oliva"
       },
-      "P": {
+      {
         "otazka": "Doplň i/í/y/ý: p_tel (velký vak na brambory)",
         "odpoved": "pytel"
       },
-      "R": {
+      {
         "otazka": "Doplň i/í/y/ý: rychl_ (opak pomalého)",
         "odpoved": "rychlý"
       },
-      "S": {
+      {
         "otazka": "Doplň i/í/y/ý: s_r (výrobek z mléka)",
         "odpoved": "sýr"
       },
-      "T": {
+      {
         "otazka": "Doplň i/í/y/ý: telev_ze (přístroj na sledování pořadů)",
         "odpoved": "televize"
       },
-      "U": {
+      {
         "otazka": "Doplň i/í/y/ý: um_t (očistit vodou, např. ruce)",
         "odpoved": "umýt"
       },
-      "V": {
+      {
         "otazka": "Doplň i/í/y/ý: v_dra (zvíře žijící u řek)",
         "odpoved": "vydra"
       },
-      "W": {
+      {
         "otazka": "Doplň i/í/y/ý: westernov_ (jako ve filmu z Divokého západu)",
         "odpoved": "westernový"
       },
-      "Y": {
+      {
         "otazka": "Doplň i/í/y/ý: yps_lon (písmeno, které píšeme např. ve slově myš)",
         "odpoved": "ypsilon"
       },
-      "Z": {
+      {
         "otazka": "Doplň i/í/y/ý: z_tra (den po dnešku)",
         "odpoved": "zítra"
       },
-      "Ž": {
+      {
         "otazka": "Doplň i/í/y/ý: žaluz_e (zakrývá okno a reguluje světlo)",
         "odpoved": "žaluzie"
-      }
-    }
-  },
-  {
-    "tema": "Vyjmenovaná slova",
-    "nazev": "Vyjmenovaná slova 3",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Doplň i/í/y/ý: atomov_ (týkající se atomu)",
         "odpoved": "atomový"
       },
-      "B": {
+      {
         "otazka": "Doplň i/í/y/ý: b_lina (léčivá rostlina)",
         "odpoved": "bylina"
       },
-      "C": {
+      {
         "otazka": "Doplň i/í/y/ý: citl_vý (jemný; snadno se ho něco dotkne)",
         "odpoved": "citlivý"
       },
-      "D": {
+      {
         "otazka": "Doplň i/í/y/ý: dospěl_ (člověk, který už není dítě)",
         "odpoved": "dospělý"
       },
-      "E": {
+      {
         "otazka": "Doplň i/í/y/ý: ep_demie (rychlé šíření nemoci)",
         "odpoved": "epidemie"
       },
-      "F": {
+      {
         "otazka": "Doplň i/í/y/ý: fantaz_e (představivost)",
         "odpoved": "fantazie"
       },
-      "G": {
+      {
         "otazka": "Doplň i/í/y/ý: gazel_ (patřící gazele)",
         "odpoved": "gazelí"
       },
-      "H": {
+      {
         "otazka": "Doplň i/í/y/ý: hb_tý (rychlý a obratný)",
         "odpoved": "hbitý"
       },
-      "CH": {
+      {
         "otazka": "Doplň i/í/y/ý: chl_vek (malý chlév pro zvířata)",
         "odpoved": "chlívek"
       },
-      "I": {
+      {
         "otazka": "Doplň i/í/y/ý: iniciál_ (počáteční písmena jména)",
         "odpoved": "iniciály"
       },
-      "J": {
+      {
         "otazka": "Doplň i/í/y/ý: jev_ště (místo v divadle, kde hrají herci)",
         "odpoved": "jeviště"
       },
-      "K": {
+      {
         "otazka": "Doplň i/í/y/ý: kop_to (tvrdé zakončení nohy koně)",
         "odpoved": "kopyto"
       },
-      "L": {
+      {
         "otazka": "Doplň i/í/y/ý: l_ška (rezavé zvíře s huňatým ocasem)",
         "odpoved": "liška"
       },
-      "M": {
+      {
         "otazka": "Doplň i/í/y/ý: m_dlo (používá se při mytí rukou)",
         "odpoved": "mýdlo"
       },
-      "N": {
+      {
         "otazka": "Doplň i/í/y/ý: netop_r (létající savec, aktivní hlavně v noci)",
         "odpoved": "netopýr"
       },
-      "O": {
+      {
         "otazka": "Doplň i/í/y/ý: ob_vatel (člověk, který někde bydlí)",
         "odpoved": "obyvatel"
       },
-      "P": {
+      {
         "otazka": "Doplň i/í/y/ý: p_l (žlutý prášek z květů, který přenášejí včely)",
         "odpoved": "pyl"
       },
-      "R": {
+      {
         "otazka": "Doplň i/í/y/ý: rozb_tý (poškozený rozbitím)",
         "odpoved": "rozbitý"
       },
-      "S": {
+      {
         "otazka": "Doplň i/í/y/ý: s_n (chlapec svých rodičů)",
         "odpoved": "syn"
       },
-      "T": {
+      {
         "otazka": "Doplň i/í/y/ý: tělocv_k (školní předmět se sportem)",
         "odpoved": "tělocvik"
       },
-      "U": {
+      {
         "otazka": "Doplň i/í/y/ý: ub_tování (místo, kde se na cestách přespává)",
         "odpoved": "ubytování"
       },
-      "V": {
+      {
         "otazka": "Doplň i/í/y/ý: v_soký (opak nízkého)",
         "odpoved": "vysoký"
       },
-      "W": {
+      {
         "otazka": "Doplň i/í/y/ý: wattov_ (týkající se wattu, jednotky výkonu)",
         "odpoved": "wattový"
       },
-      "Y": {
+      {
         "otazka": "Doplň i/í/y/ý: yps_lon (název písmena, které je ve slově „syn“)",
         "odpoved": "ypsilon"
       },
-      "Z": {
+      {
         "otazka": "Doplň i/í/y/ý: zv_ře (např. pes, kočka nebo kůň)",
         "odpoved": "zvíře"
       },
-      "Ž": {
+      {
         "otazka": "Doplň i/í/y/ý: životop_s (text o životě člověka)",
         "odpoved": "životopis"
-      }
-    }
-  },
-  {
-    "tema": "Vyjmenovaná slova",
-    "nazev": "Vyjmenovaná slova 4",
-    "otazky": {
-      "A": {
+      },
+      {
         "otazka": "Doplň i/í/y/ý: az_l (útočiště pro člověka v nebezpečí)",
         "odpoved": "azyl"
       },
-      "B": {
+      {
         "otazka": "Doplň i/í/y/ý: b_strý (chytrý a pohotový)",
         "odpoved": "bystrý"
       },
-      "C": {
+      {
         "otazka": "Doplň i/í/y/ý: civ_lní (nevojenský; obyčejný)",
         "odpoved": "civilní"
       },
-      "D": {
+      {
         "otazka": "Doplň i/í/y/ý: dřív_ (dřevo na topení)",
         "odpoved": "dříví"
       },
-      "E": {
+      {
         "otazka": "Doplň i/í/y/ý: ekonom_cký (týkající se hospodářství a peněz)",
         "odpoved": "ekonomický"
       },
-      "F": {
+      {
         "otazka": "Doplň i/í/y/ý: fyz_k (vědec zkoumající přírodu a pohyb)",
         "odpoved": "fyzik"
       },
-      "G": {
+      {
         "otazka": "Doplň i/í/y/ý: gymnáz_um (střední škola)",
         "odpoved": "gymnázium"
       },
-      "H": {
+      {
         "otazka": "Doplň i/í/y/ý: hlem_žď (šnek s ulitou)",
         "odpoved": "hlemýžď"
       },
-      "CH": {
+      {
         "otazka": "Doplň i/í/y/ý: chm_ří (jemné peříčko nebo chloupky)",
         "odpoved": "chmýří"
       },
-      "I": {
+      {
         "otazka": "Doplň i/í/y/ý: im_tovat (napodobovat)",
         "odpoved": "imitovat"
       },
-      "J": {
+      {
         "otazka": "Doplň i/í/y/ý: jel_kož (protože)",
         "odpoved": "jelikož"
       },
-      "K": {
+      {
         "otazka": "Doplň i/í/y/ý: klop_tat (zakopávat při chůzi)",
         "odpoved": "klopýtat"
       },
-      "L": {
+      {
         "otazka": "Doplň i/í/y/ý: l_ko (vláknitá část pod kůrou stromu)",
         "odpoved": "lýko"
       },
-      "M": {
+      {
         "otazka": "Doplň i/í/y/ý: m_slet (přemýšlet)",
         "odpoved": "myslet"
       },
-      "N": {
+      {
         "otazka": "Doplň i/í/y/ý: naz_vat se (jmenovat se)",
         "odpoved": "nazývat se"
       },
-      "O": {
+      {
         "otazka": "Doplň i/í/y/ý: ob_čej (zvyk)",
         "odpoved": "obyčej"
       },
-      "P": {
+      {
         "otazka": "Doplň i/í/y/ý: p_cha (přílišná hrdost)",
         "odpoved": "pýcha"
       },
-      "R": {
+      {
         "otazka": "Doplň i/í/y/ý: rostl_na (např. květina, keř nebo strom)",
         "odpoved": "rostlina"
       },
-      "S": {
+      {
         "otazka": "Doplň i/í/y/ý: sl_šet (vnímat ušima)",
         "odpoved": "slyšet"
       },
-      "T": {
+      {
         "otazka": "Doplň i/í/y/ý: trampol_na (pružná plocha na skákání)",
         "odpoved": "trampolína"
       },
-      "U": {
+      {
         "otazka": "Doplň i/í/y/ý: us_chat (stávat se suchým)",
         "odpoved": "usychat"
       },
-      "V": {
+      {
         "otazka": "Doplň i/í/y/ý: v_r (velká sova s „oušky“)",
         "odpoved": "výr"
       },
-      "W": {
+      {
         "otazka": "Doplň i/í/y/ý: wrestl_ng (zápasnický sport)",
         "odpoved": "wrestling"
       },
-      "X": {
+      {
         "otazka": "Doplň i/í/y/ý: xyl_tol (sladidlo, např. v některých žvýkačkách)",
         "odpoved": "xylitol"
       },
-      "Y": {
+      {
         "otazka": "Doplň i/í/y/ý: yps_lon (řecké písmeno pro hlásku y)",
         "odpoved": "ypsilon"
       },
-      "Z": {
+      {
         "otazka": "Doplň i/í/y/ý: zb_tek (to, co zbude)",
         "odpoved": "zbytek"
       },
-      "Ž": {
+      {
         "otazka": "Doplň i/í/y/ý: žv_kat (rozmělňovat potravu v ústech)",
         "odpoved": "žvýkat"
       }
-    }
+    ]
   },
   {
     "tema": "Shopping",
@@ -10473,702 +14665,122 @@ const SADY = [
   },
   {
     "tema": "Videohry",
-    "nazev": "Videohry obecné 1",
+    "nazev": "Klasické videohry",
     "otazky": {
+      "T": {
+        "otazka": "Poznej hru ze screenshotu. Nápověda: padající dílky skládáš do řad.",
+        "odpoved": "Tetris",
+        "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Gtetrinet.png?width=640"
+      },
+      "P": {
+        "otazka": "Poznej hru ze screenshotu. Nápověda: dvě pálky a míček, jako stolní tenis.",
+        "odpoved": "Pong",
+        "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Pong.svg?width=640"
+      },
+      "M": {
+        "otazka": "Poznej hru ze screenshotu. Nápověda: instalatér skáče po cihlách a zachraňuje princeznu.",
+        "odpoved": "Super Mario Bros.",
+        "obrazek": "https://en.wikipedia.org/wiki/Special:FilePath/NES_Super_Mario_Bros.png?width=640"
+      },
       "A": {
-        "otazka": "V jaké herní sérii se hráč vžívá do asasínů v různých historických obdobích?",
-        "odpoved": "Assassin's Creed"
+        "otazka": "Ve které hře střílíš na vesmírné vetřelce, kteří se blíží v řadách?",
+        "odpoved": "Space Invaders"
       },
       "B": {
-        "otazka": "Jak se jmenuje hlavní záporák, obří želví král, který unáší princeznu Peach?",
-        "odpoved": "Bowser"
+        "otazka": "Jak se jmenuje hra, kde žába přeskakuje silnici a řeku?",
+        "odpoved": "Frogger"
       },
       "C": {
-        "otazka": "Jak se jmenuje zelený vybuchující nepřítel z Minecraftu?",
-        "odpoved": "Creeper"
+        "otazka": "Jak se jmenuje střílečka, kde bráníš Zemi před raketami padajícími na města?",
+        "odpoved": "Missile Command"
       },
       "D": {
-        "otazka": "Který opičí hrdina od Nintenda sbírá banány?",
+        "otazka": "Ve které hře opice hází sudy po stavebních lešeních?",
         "odpoved": "Donkey Kong"
       },
       "E": {
-        "otazka": "Jak se jmenuje finální drak z dimenze End v Minecraftu?",
-        "odpoved": "Ender Dragon"
+        "otazka": "Jak se jmenuje textová adventura z roku 1976 o jeskyni?",
+        "odpoved": "Adventure (Colossal Cave Adventure)"
       },
       "F": {
-        "otazka": "Která battle royale hra od Epicu je známá stavěním a tanečky?",
-        "odpoved": "Fortnite"
+        "otazka": "Jak se jmenuje závodní hra z roku 1982 s pohledem shora?",
+        "odpoved": "Pole Position"
       },
       "G": {
-        "otazka": "Jak se jmenuje zaklínač z Rivie, hlavní hrdina série Zaklínač?",
-        "odpoved": "Geralt z Rivie"
-      },
-      "H": {
-        "otazka": "V jaké střílečkové sérii bojuje Master Chief proti mimozemskému Paktu?",
-        "odpoved": "Halo"
-      },
-      "CH": {
-        "otazka": "Jak se jmenuje velký žlutý pták, na kterém se jezdí ve Final Fantasy?",
-        "odpoved": "Chocobo"
-      },
-      "I": {
-        "otazka": "Jak se v Among Us říká zrádci mezi posádkou?",
-        "odpoved": "Impostor"
-      },
-      "J": {
-        "otazka": "Který růžový pokémon uspává ostatní svým zpěvem?",
-        "odpoved": "Jigglypuff"
-      },
-      "K": {
-        "otazka": "Jak se jmenuje spartský válečník ze série God of War?",
-        "odpoved": "Kratos"
-      },
-      "L": {
-        "otazka": "Jak se jmenuje archeoložka ze série Tomb Raider?",
-        "odpoved": "Lara Croft"
-      },
-      "M": {
-        "otazka": "Který instalatér v červeném je maskotem Nintenda?",
-        "odpoved": "Mario"
-      },
-      "N": {
-        "otazka": "Která hybridní konzole Nintenda z roku 2017 se dá hrát u televize i v ruce?",
-        "odpoved": "Nintendo Switch"
-      },
-      "O": {
-        "otazka": "Která týmová střílečka od Blizzardu má hrdiny jako Tracer a Reinhardt?",
-        "odpoved": "Overwatch"
-      },
-      "P": {
-        "otazka": "Který žlutý elektrický pokémon je maskotem celé série?",
-        "odpoved": "Pikachu"
-      },
-      "R": {
-        "otazka": "Který červený materiál v Minecraftu slouží ke stavbě obvodů a mechanismů?",
-        "odpoved": "Redstone"
-      },
-      "S": {
-        "otazka": "Který modrý ježek od Segy běhá nadzvukovou rychlostí?",
-        "odpoved": "Sonic"
-      },
-      "T": {
-        "otazka": "Ve které legendární hře skládáte padající kostky do řad?",
-        "odpoved": "Tetris"
-      },
-      "U": {
-        "otazka": "Jak se jmenuje herní engine od Epic Games, na kterém běží třeba Fortnite?",
-        "odpoved": "Unreal Engine"
-      },
-      "V": {
-        "otazka": "Jak se jmenuje usměvavý maskot série Fallout?",
-        "odpoved": "Vault Boy"
-      },
-      "W": {
-        "otazka": "Která konzole Nintenda z roku 2006 proslula pohybovými ovladači?",
-        "odpoved": "Wii"
-      },
-      "X": {
-        "otazka": "Jak se jmenuje herní konzole od Microsoftu?",
-        "odpoved": "Xbox"
-      },
-      "Y": {
-        "otazka": "Který zelený dinosaurus pomáhá Mariovi a polyká nepřátele?",
-        "odpoved": "Yoshi"
-      },
-      "Z": {
-        "otazka": "Jak se jmenuje princezna z království Hyrule?",
-        "odpoved": "Zelda"
-      },
-      "Ž": {
-        "otazka": "Jak se česky říká čtveřici mutantních hrdinů Leonarda, Michelangela, Donatella a Raphaela?",
-        "odpoved": "Želvy ninja"
-      }
-    }
-  },
-  {
-    "tema": "Videohry",
-    "nazev": "Videohry obecné 2",
-    "otazky": {
-      "A": {
-        "otazka": "Jak se jmenuje lovkyně z postapokalyptické série Horizon?",
-        "odpoved": "Aloy"
-      },
-      "B": {
-        "otazka": "Jak se říká žánru, kde na zmenšující se mapě přežije jen jeden hráč či tým?",
-        "odpoved": "Battle royale"
-      },
-      "C": {
-        "otazka": "Který vačnatec v džínách točí se jako tornádo a sbírá jablka wumpa?",
-        "odpoved": "Crash Bandicoot"
-      },
-      "D": {
-        "otazka": "Která akční RPG série od Blizzardu se točí kolem pekelných sil?",
-        "odpoved": "Diablo"
-      },
-      "E": {
-        "otazka": "Jak se jmenuje dívka, kterou v The Last of Us doprovází Joel?",
-        "odpoved": "Ellie"
-      },
-      "F": {
-        "otazka": "V jaké postapokalyptické sérii se vylézá z krytů Vault?",
-        "odpoved": "Fallout"
-      },
-      "G": {
-        "otazka": "Která kapesní konzole Nintenda z roku 1989 proslavila Tetris a Pokémony?",
-        "odpoved": "Game Boy"
-      },
-      "H": {
-        "otazka": "V jaké střílečce od Valve hraje vědec Gordon Freeman?",
-        "odpoved": "Half-Life"
-      },
-      "CH": {
-        "otazka": "Jak se říká tajnému kódu, kterým si hráč ve hře pomáhá?",
-        "odpoved": "Cheat"
-      },
-      "I": {
-        "otazka": "Jak se říká nezávisle vyvíjené hře od malého týmu?",
-        "odpoved": "Indie hra"
-      },
-      "J": {
-        "otazka": "Jak se jmenuje pašerák, který v The Last of Us chrání Ellie?",
-        "odpoved": "Joel"
-      },
-      "K": {
-        "otazka": "Která růžová koule od Nintenda vdechuje nepřátele a kopíruje jejich schopnosti?",
-        "odpoved": "Kirby"
-      },
-      "L": {
-        "otazka": "Jak se jmenuje hrdina v zeleném ze série The Legend of Zelda?",
-        "odpoved": "Link"
-      },
-      "M": {
-        "otazka": "Která kostičková sandboxová hra od Mojangu je nejprodávanější hrou světa?",
-        "odpoved": "Minecraft"
-      },
-      "N": {
-        "otazka": "Jak se jmenuje ohnivá dimenze v Minecraftu plná lávy?",
-        "odpoved": "Nether"
-      },
-      "O": {
-        "otazka": "Jaký podtitul má hra Super Mario pro Switch z roku 2017, kde Mario cestuje po královstvích?",
-        "odpoved": "Odyssey (Super Mario Odyssey)"
-      },
-      "P": {
-        "otazka": "Jak se jmenuje herní konzole od Sony?",
-        "odpoved": "PlayStation"
-      },
-      "Q": {
-        "otazka": "Která rychlá střílečka od id Software z roku 1996 proslavila hraní přes internet?",
-        "odpoved": "Quake"
-      },
-      "R": {
-        "otazka": "Který hrdina od Ubisoftu nemá ruce ani nohy spojené s tělem?",
-        "odpoved": "Rayman"
-      },
-      "S": {
-        "otazka": "Jak se jmenuje lovkyně odměn v brnění ze série Metroid?",
-        "odpoved": "Samus Aran"
-      },
-      "T": {
-        "otazka": "Jak se říká lišce se dvěma ocasy, kamarádovi Sonica?",
-        "odpoved": "Tails"
-      },
-      "U": {
-        "otazka": "Který francouzský vydavatel stojí za sériemi Assassin's Creed a Far Cry?",
-        "odpoved": "Ubisoft"
-      },
-      "V": {
-        "otazka": "Které studio vytvořilo Half-Life, Portal a platformu Steam?",
-        "odpoved": "Valve"
-      },
-      "W": {
-        "otazka": "Jak se anglicky jmenuje herní série Zaklínač?",
-        "odpoved": "Witcher (The Witcher)"
-      },
-      "Y": {
-        "otazka": "Která japonská série od Segy se odehrává v podsvětí a dnes nese název Like a Dragon?",
-        "odpoved": "Yakuza"
-      },
-      "Z": {
-        "otazka": "Jak se jmenuje hmyzí rasa ze StarCraftu, která zaplavuje nepřátele počtem?",
-        "odpoved": "Zergové"
-      }
-    }
-  },
-  {
-    "tema": "Videohry",
-    "nazev": "Videohry klasiky",
-    "otazky": {
-      "A": {
-        "otazka": "Která arkádová hra od Atari z roku 1979 vás nechává střílet vesmírné kameny?",
-        "odpoved": "Asteroids"
-      },
-      "B": {
-        "otazka": "Který hrdina pokládá bomby a ničí jimi zdi i protivníky?",
-        "odpoved": "Bomberman"
-      },
-      "C": {
-        "otazka": "Která akční hra od Konami proslula dvojicí vojáků a kódem na 30 životů?",
-        "odpoved": "Contra"
-      },
-      "D": {
-        "otazka": "Která střílečka od id Software z roku 1993 rozpoutala mánii FPS her?",
-        "odpoved": "Doom"
-      },
-      "E": {
-        "otazka": "Která žížala v obleku bojuje ve stejnojmenné plošinovce z roku 1994?",
-        "odpoved": "Earthworm Jim"
-      },
-      "F": {
-        "otazka": "Ve které arkádě převádíte žábu přes silnici a řeku?",
-        "odpoved": "Frogger"
-      },
-      "G": {
-        "otazka": "Která střílečka pro Nintendo 64 z roku 1997 se odehrává ve světě Jamese Bonda?",
-        "odpoved": "GoldenEye 007"
-      },
-      "H": {
-        "otazka": "Která fantasy střílečka z roku 1994 běží na enginu Doomu a má kouzelné zbraně?",
-        "odpoved": "Heretic"
-      },
-      "CH": {
-        "otazka": "Které japonské RPG z roku 1995 se točí kolem cestování časem?",
-        "odpoved": "Chrono Trigger"
-      },
-      "I": {
-        "otazka": "Která hra z roku 2001 vypráví o chlapci s rohy, který pomáhá dívce Yordě?",
-        "odpoved": "Ico"
-      },
-      "J": {
-        "otazka": "Který zelený králík od Epicu běhá s velkou zbraní v plošinovkách 90. let?",
-        "odpoved": "Jazz Jackrabbit"
-      },
-      "K": {
-        "otazka": "Která adventurní série od Sierry začala v roce 1984 králem Grahamem?",
-        "odpoved": "King's Quest"
-      },
-      "L": {
-        "otazka": "Ve které hře zachraňujete malé tvory tím, že jim přidělujete povolání?",
-        "odpoved": "Lemmings"
-      },
-      "M": {
-        "otazka": "Která bojovka proslula brutálními zakončeními zvanými Fatality?",
-        "odpoved": "Mortal Kombat"
-      },
-      "N": {
-        "otazka": "Jaká zkratka označuje konzoli Nintendo Entertainment System?",
-        "odpoved": "NES"
-      },
-      "O": {
-        "otazka": "Která závodní arkádová hra od Segy z roku 1986 se jezdí v červeném kabrioletu?",
-        "odpoved": "OutRun"
-      },
-      "P": {
-        "otazka": "Který žlutý kulatý hrdina pojídá tečky a utíká duchům?",
+        "otazka": "Ve které hře jí žlutý hrdina tečky v bludišti a utíká duchům?",
         "odpoved": "Pac-Man"
       },
+      "H": {
+        "otazka": "Jak se jmenuje hra, kde had roste po snědení jídla?",
+        "odpoved": "Had (Snake)"
+      },
+      "CH": {
+        "otazka": "Jak se jmenuje šachová hra z roku 1980 pro Atari?",
+        "odpoved": "Chess (Video Chess)"
+      },
+      "I": {
+        "otazka": "Která hra z roku 1978 má vetřelce v názvu anglicky Invaders?",
+        "odpoved": "Space Invaders"
+      },
+      "J": {
+        "otazka": "Jak se jmenuje plošinovka, kde rytíř létá na pštrosovi?",
+        "odpoved": "Joust"
+      },
+      "K": {
+        "otazka": "Jak se jmenuje hra, kde kopeš tunely a nafukuješ nepřátele?",
+        "odpoved": "Dig Dug"
+      },
+      "L": {
+        "otazka": "Ve které hře přistáváš s lunárním modulem na Měsíci?",
+        "odpoved": "Lunar Lander"
+      },
+      "N": {
+        "otazka": "Jaká konzole od Nintenda vyšla v roce 1983 v Japonsku jako Famicom?",
+        "odpoved": "NES (Nintendo Entertainment System)"
+      },
+      "O": {
+        "otazka": "Jak se jmenovala první domácí konzole z roku 1972?",
+        "odpoved": "Magnavox Odyssey"
+      },
       "Q": {
-        "otazka": "Která postavička skáče po kostkách a mění jejich barvu?",
+        "otazka": "Jak se jmenuje hra, kde skáčeš po barevných krychlích a přebarvuješ je?",
         "odpoved": "Q*bert"
       },
       "R": {
-        "otazka": "Která hororová série od Capcomu z roku 1996 začala ve vile plné zombíků?",
-        "odpoved": "Resident Evil"
+        "otazka": "Ve které hře střílíš na asteroidy z trojúhelníkové lodi?",
+        "odpoved": "Asteroids"
       },
       "S": {
-        "otazka": "Která bojovka z roku 1991 proslavila Ryua, Kena a Hadouken?",
-        "odpoved": "Street Fighter II"
-      },
-      "T": {
-        "otazka": "Která dobrodružná hra z roku 1996 představila Laru Croft?",
-        "odpoved": "Tomb Raider"
+        "otazka": "Jak se jmenuje modrý ježek od Segy?",
+        "odpoved": "Sonic"
       },
       "U": {
-        "otazka": "Která RPG série od Lorda Britishe se odehrává v zemi Britannia?",
-        "odpoved": "Ultima"
+        "otazka": "Jak se jmenuje hra z roku 1992, kde bojují postavy v aréně a padá známá hláška Fatality?",
+        "odpoved": "Mortal Kombat"
       },
       "V": {
-        "otazka": "Která průkopnická 3D bojovka od Segy vyšla v roce 1993?",
-        "odpoved": "Virtua Fighter"
+        "otazka": "Ve které hře ničíš zeď míčkem odráženým od pálky?",
+        "odpoved": "Breakout"
       },
       "W": {
-        "otazka": "Která střílečka z roku 1992 vás posílá na hrad plný nacistů?",
+        "otazka": "Jak se jmenuje střílečka z roku 1992 odehrávající se v hradě plném nacistů?",
         "odpoved": "Wolfenstein 3D"
       },
       "X": {
-        "otazka": "Která tahová strategie z roku 1994 vás nechává bránit Zemi před mimozemšťany?",
-        "odpoved": "X-COM"
+        "otazka": "Jak se jmenuje vesmírná střílečka firmy Namco z roku 1979?",
+        "odpoved": "Galaxian"
+      },
+      "Y": {
+        "otazka": "Jak se jmenuje zelený dinosaurus, na kterém jezdí Mario?",
+        "odpoved": "Yoshi"
       },
       "Z": {
-        "otazka": "Která textová adventura z roku 1980 proslavila větu o gruech ve tmě?",
-        "odpoved": "Zork"
-      }
-    }
-  },
-  {
-    "tema": "Videohry",
-    "nazev": "Videohry nové a známé",
-    "otazky": {
-      "A": {
-        "otazka": "Která plošinovka pro PlayStation 5 z roku 2024 má malého robůtka Astro?",
-        "odpoved": "Astro Bot"
-      },
-      "B": {
-        "otazka": "Která akční hra z roku 2024 vypráví příběh opičího krále podle čínské legendy?",
-        "odpoved": "Black Myth: Wukong"
-      },
-      "C": {
-        "otazka": "Která hra od CD Projektu se odehrává ve futuristickém Night City?",
-        "odpoved": "Cyberpunk 2077"
-      },
-      "D": {
-        "otazka": "Který čtvrtý díl temné RPG série od Blizzardu vyšel v roce 2023?",
-        "odpoved": "Diablo IV"
-      },
-      "E": {
-        "otazka": "Která hra od FromSoftware z roku 2022 se odehrává v Mezikraji?",
-        "odpoved": "Elden Ring"
-      },
-      "F": {
-        "otazka": "Které závody v otevřeném Mexiku vyšly v roce 2021 jako pátý díl série Horizon?",
-        "odpoved": "Forza Horizon 5"
-      },
-      "G": {
-        "otazka": "Která samurajská hra se odehrává na ostrově Cušima při mongolské invazi?",
-        "odpoved": "Ghost of Tsushima"
-      },
-      "H": {
-        "otazka": "Která hra vás nechá studovat v Bradavicích v 19. století?",
-        "odpoved": "Hogwarts Legacy"
-      },
-      "CH": {
-        "otazka": "Která středověká hra staví proti sobě velké týmy rytířů v bitvách o hrady?",
-        "odpoved": "Chivalry 2"
-      },
-      "I": {
-        "otazka": "Která dobrodružná hra z roku 2024 vás vžije do archeologa s bičem a kloboukem?",
-        "odpoved": "Indiana Jones and the Great Circle"
-      },
-      "J": {
-        "otazka": "Jak se jmenuje pokračování příběhu Cala Kestise ze světa Star Wars z roku 2023?",
-        "odpoved": "Jedi Survivor (Star Wars Jedi: Survivor)"
-      },
-      "K": {
-        "otazka": "Které české RPG z roku 2025 pokračuje příběhem Jindřicha ze Skalice?",
-        "odpoved": "Kingdom Come: Deliverance II"
-      },
-      "L": {
-        "otazka": "Která soulslike hra z roku 2023 převypravuje příběh Pinocchia?",
-        "odpoved": "Lies of P"
-      },
-      "M": {
-        "otazka": "Která hra z roku 2023 spojuje Petera Parkera a Milese Moralese v New Yorku?",
-        "odpoved": "Marvel's Spider-Man 2"
-      },
-      "N": {
-        "otazka": "Která konzole Nintenda vyšla v roce 2025 jako nástupce Switche?",
-        "odpoved": "Nintendo Switch 2"
-      },
-      "O": {
-        "otazka": "Která vesmírná hra vás nechá opakovaně prožívat 22minutovou časovou smyčku?",
-        "odpoved": "Outer Wilds"
-      },
-      "P": {
-        "otazka": "Která hra z roku 2024 kombinuje chytání roztomilých tvorů se stavěním základny?",
-        "odpoved": "Palworld"
-      },
-      "R": {
-        "otazka": "Který western od Rockstaru vypráví příběh Arthura Morgana?",
-        "odpoved": "Red Dead Redemption 2"
-      },
-      "S": {
-        "otazka": "Která vesmírná RPG od Bethesdy z roku 2023 vás posílá mezi hvězdy?",
-        "odpoved": "Starfield"
-      },
-      "T": {
-        "otazka": "Jak se jmenuje pokračování Breath of the Wild z roku 2023 s ostrovy na obloze?",
-        "odpoved": "Tears of the Kingdom"
-      },
-      "U": {
-        "otazka": "Která sbírka z roku 2024 obsahuje 50 her jako z fiktivní retro konzole?",
-        "odpoved": "UFO 50"
-      },
-      "V": {
-        "otazka": "Která taktická střílečka od Riotu z roku 2020 staví týmy agentů proti sobě?",
-        "odpoved": "Valorant"
-      },
-      "W": {
-        "otazka": "Která hra z roku 2024 vás vžije do vesmírného mariňáka Tita?",
-        "odpoved": "Warhammer 40,000: Space Marine 2"
-      },
-      "X": {
-        "otazka": "Která výkonnější konzole Microsoftu vyšla v roce 2020?",
-        "odpoved": "Xbox Series X"
-      },
-      "Y": {
-        "otazka": "Které RPG z roku 2020 přesunulo sérii Yakuza na tahové souboje s Ičibanem?",
-        "odpoved": "Yakuza: Like a Dragon"
-      },
-      "Z": {
-        "otazka": "Která akční hra od HoYoverse z roku 2024 se odehrává v Novém Eridu?",
-        "odpoved": "Zenless Zone Zero"
-      }
-    }
-  },
-  {
-    "tema": "Videohry",
-    "nazev": "Hádání her podle obrázku 1",
-    "otazky": {
-      "A": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: posádka na vesmírné lodi hledá zrádce",
-        "odpoved": "Among Us",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg"
-      },
-      "B": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: velké RPG podle Dungeons & Dragons",
-        "odpoved": "Baldur's Gate 3",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
-      },
-      "C": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: plošinovka o výstupu na horu",
-        "odpoved": "Celeste",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/header.jpg"
-      },
-      "D": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: roguelike akce s bezhlavým hrdinou",
-        "odpoved": "Dead Cells",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg"
-      },
-      "E": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: temný otevřený svět od FromSoftware",
-        "odpoved": "Elden Ring",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
-      },
-      "F": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: barevné překážkové dráhy pro desítky hráčů",
-        "odpoved": "Fall Guys",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/header.jpg"
-      },
-      "G": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: otevřené město Los Santos",
-        "odpoved": "Grand Theft Auto V",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
-      },
-      "H": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: hmyzí království Hallownest",
-        "odpoved": "Hollow Knight",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg"
-      },
-      "I": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: kooperativní hra pro dva o manželích v panenkách",
-        "odpoved": "It Takes Two",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1426210/header.jpg"
-      },
-      "K": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: české středověké RPG o Jindřichovi",
-        "odpoved": "Kingdom Come: Deliverance",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/379430/header.jpg"
-      },
-      "L": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: sbírání šrotu na opuštěných měsících",
-        "odpoved": "Lethal Company",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/header.jpg"
-      },
-      "M": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: létání po celé planetě Zemi",
-        "odpoved": "Microsoft Flight Simulator",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1250410/header.jpg"
-      },
-      "N": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: průzkum nekonečného vesmíru",
-        "odpoved": "No Man's Sky",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/header.jpg"
-      },
-      "O": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: dojemná plošinovka o lesním duchu",
-        "odpoved": "Ori and the Blind Forest",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/387290/header.jpg"
-      },
-      "P": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: hádanky s portálovou pistolí",
-        "odpoved": "Portal",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/400/header.jpg"
-      },
-      "Q": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: rychlá temná střílečka z roku 1996",
-        "odpoved": "Quake",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2310/header.jpg"
-      },
-      "R": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: fotbal s auty s raketovým pohonem",
-        "odpoved": "Rocket League",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/header.jpg"
-      },
-      "S": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: farmaření a život v malém městě",
-        "odpoved": "Stardew Valley",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
-      },
-      "T": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: 2D kopání, stavění a boje s bossy",
-        "odpoved": "Terraria",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg"
-      },
-      "U": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: RPG, kde nemusíte nikoho zabít",
-        "odpoved": "Undertale",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg"
-      },
-      "V": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: vikingské přežití a stavění",
-        "odpoved": "Valheim",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/892970/header.jpg"
-      },
-      "W": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: vesmírní ninjové v biomechanických brněních",
-        "odpoved": "Warframe",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/230410/header.jpg"
-      },
-      "X": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: tahová obrana Země před mimozemšťany",
-        "odpoved": "XCOM 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/268500/header.jpg"
-      },
-      "Y": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: japonské podsvětí osmdesátých let",
-        "odpoved": "Yakuza 0",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/638970/header.jpg"
-      }
-    }
-  },
-  {
-    "tema": "Videohry",
-    "nazev": "Hádání her podle obrázku 2",
-    "otazky": {
-      "A": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: battle royale s legendami od Respawnu",
-        "odpoved": "Apex Legends",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg"
-      },
-      "B": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: opičí král z čínské legendy",
-        "odpoved": "Black Myth: Wukong",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg"
-      },
-      "C": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: taktická střílečka teroristé proti zásahové jednotce",
-        "odpoved": "Counter-Strike 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
-      },
-      "D": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: MOBA bitvy pěti proti pěti",
-        "odpoved": "Dota 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg"
-      },
-      "E": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: řízení kamionu po Evropě",
-        "odpoved": "Euro Truck Simulator 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg"
-      },
-      "F": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba obří automatizované továrny",
-        "odpoved": "Factorio",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg"
-      },
-      "G": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: pískoviště na fyzikální hrátky",
-        "odpoved": "Garry's Mod",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/header.jpg"
-      },
-      "H": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: útěk z podsvětí jako princ Zagreus",
-        "odpoved": "Hades",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg"
-      },
-      "I": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: bojovka s hrdiny DC Comics",
-        "odpoved": "Injustice 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/627270/header.jpg"
-      },
-      "J": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: ničení a létání s padákem a hákem",
-        "odpoved": "Just Cause 3",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/225540/header.jpg"
-      },
-      "K": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba raket pro malé zelené Kerbaly",
-        "odpoved": "Kerbal Space Program",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/220200/header.jpg"
-      },
-      "L": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: kooperativní boj proti hordám zombíků",
-        "odpoved": "Left 4 Dead 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg"
-      },
-      "M": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: česká gangsterka z města Lost Heaven",
-        "odpoved": "Mafia: Definitive Edition",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030840/header.jpg"
-      },
-      "N": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: noční pouliční závody a policie",
-        "odpoved": "Need for Speed Heat",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg"
-      },
-      "O": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: týmová střílečka s hrdiny od Blizzardu",
-        "odpoved": "Overwatch 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"
-      },
-      "P": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: chytání tvorů a stavění základny",
-        "odpoved": "Palworld",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg"
-      },
-      "R": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: westernový příběh Arthura Morgana",
-        "odpoved": "Red Dead Redemption 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
-      },
-      "S": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: stavba továrny na cizí planetě z pohledu první osoby",
-        "odpoved": "Satisfactory",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/header.jpg"
-      },
-      "T": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: týmová střílečka s devíti třídami",
-        "odpoved": "Team Fortress 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg"
-      },
-      "U": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: dobrodružství Nathana Drakea",
-        "odpoved": "Uncharted: Legacy of Thieves Collection",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1659420/header.jpg"
-      },
-      "V": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: přežívání vln monster s automatickými zbraněmi",
-        "odpoved": "Vampire Survivors",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1794680/header.jpg"
-      },
-      "W": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: bitvy tanků, letadel a lodí",
-        "odpoved": "War Thunder",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/236390/header.jpg"
-      },
-      "X": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: tahová obrana Země, první díl obnovené série",
-        "odpoved": "XCOM: Enemy Unknown",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/200510/header.jpg"
-      },
-      "Y": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: remake prvního dílu o Kirjuovi",
-        "odpoved": "Yakuza Kiwami",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/834530/header.jpg"
-      },
-      "CH": {
-        "otazka": "Jaká známá hra je na obrázku? Nápověda: středověké bitvy rytířů",
-        "odpoved": "Chivalry 2",
-        "obrazek": "https://cdn.cloudflare.steamstatic.com/steam/apps/1824220/header.jpg"
+        "otazka": "Jak se jmenuje adventurní série s Linkem a princeznou Zeldou?",
+        "odpoved": "The Legend of Zelda"
+      },
+      "Ž": {
+        "otazka": "Jak se jmenuje žlutá postavička, která jí tečky v bludišti?",
+        "odpoved": "Pac-Man"
       }
     }
   }
