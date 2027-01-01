@@ -19576,151 +19576,188 @@ const SADY = [
     "zasobnik": [
       {
         "otazka": "Jak se jmenuje miliardář v létajícím brnění, zakladatel Avengers?",
-        "odpoved": "Tony Stark (Iron Man)"
+        "odpoved": "Tony Stark (Iron Man)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Iron_Man_Infobox.jpg/revision/latest/scale-to-width-down/413?cb=20240802142023"
       },
       {
         "otazka": "Jak se jmenuje supersoldát se štítem z vibrania?",
-        "odpoved": "Captain America (Steve Rogers)"
+        "odpoved": "Captain America (Steve Rogers)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Captain_America_Infobox.jpg/revision/latest/scale-to-width-down/474?cb=20261124063745"
       },
       {
         "otazka": "Kdo je bůh hromu s kladivem Mjolnir?",
-        "odpoved": "Thor"
+        "odpoved": "Thor",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2b/Thor_Infobox.jpg/revision/latest/scale-to-width-down/499?cb=20261223233729"
       },
       {
         "otazka": "Jak se jmenuje Thorovo kladivo?",
-        "odpoved": "Mjolnir"
+        "odpoved": "Mjolnir",
+        "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_%28cropped%29.jpg/960px-Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "otazka": "Kdo je zelený obr, do kterého se mění Bruce Banner?",
-        "odpoved": "Hulk"
+        "odpoved": "Hulk",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/29/Hulk_Infobox.jpg/revision/latest/scale-to-width-down/460?cb=20260925124237"
       },
       {
         "otazka": "Jak se jmenuje špionka a bojovnice Natasha Romanoffová?",
-        "odpoved": "Black Widow"
+        "odpoved": "Black Widow",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3f/Black_Widow_Infobox.jpg/revision/latest/scale-to-width-down/432?cb=20261121021129"
       },
       {
         "otazka": "Kdo je lučištník Avengers s přesnou muškou?",
-        "odpoved": "Hawkeye (Clint Barton)"
+        "odpoved": "Hawkeye (Clint Barton)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg/revision/latest/scale-to-width-down/547?cb=20240222145717"
       },
       {
         "otazka": "Kdo je padouch, který v Avengers sesbíral kameny nekonečna a lusknutím vymazal polovinu života?",
-        "odpoved": "Thanos"
+        "odpoved": "Thanos",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Thanos_Infobox.png/revision/latest/scale-to-width-down/473?cb=20250119155740"
       },
       {
         "otazka": "Kolik kamenů nekonečna existuje?",
-        "odpoved": "Šest"
+        "odpoved": "Šest",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Jak se jmenuje rukavice, do které se kameny nekonečna zasazují?",
-        "odpoved": "Rukavice nekonečna (Infinity Gauntlet)"
+        "odpoved": "Rukavice nekonečna (Infinity Gauntlet)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/00/InfinityGauntletProfilePicture.jpg/revision/latest/scale-to-width-down/542?cb=20210816221827"
       },
       {
         "otazka": "Který kámen nekonečna je v Lokiho žezlu a ve Visionově čele?",
-        "odpoved": "Kámen mysli"
+        "odpoved": "Kámen mysli",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Který kámen nekonečna ovládá čas a střeží ho Doctor Strange?",
-        "odpoved": "Kámen času"
+        "odpoved": "Kámen času",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Který kámen nekonečna ovládá prostor a byl v Tesseractu?",
-        "odpoved": "Kámen prostoru"
+        "odpoved": "Kámen prostoru",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Který kámen nekonečna ovládá duše a hlídá ho Red Skull?",
-        "odpoved": "Kámen duše"
+        "odpoved": "Kámen duše",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Který kámen nekonečna ovládá sílu a byl v Orbovi?",
-        "odpoved": "Kámen síly"
+        "odpoved": "Kámen síly",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Který kámen nekonečna ovládá realitu a byl v Aetheru?",
-        "odpoved": "Kámen reality"
+        "odpoved": "Kámen reality",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/Infinity_Stones_VFX.png/revision/latest/scale-to-width-down/640?cb=20190427010810"
       },
       {
         "otazka": "Kdo zabil Thanose podruhé, když už neměl kameny?",
-        "odpoved": "Thor (usekl mu hlavu)"
+        "odpoved": "Thor (usekl mu hlavu)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2b/Thor_Infobox.jpg/revision/latest/scale-to-width-down/499?cb=20261223233729"
       },
       {
         "otazka": "Kdo v Endgame luskl prsty a obětoval se, aby porazil Thanose?",
-        "odpoved": "Tony Stark (Iron Man)"
+        "odpoved": "Tony Stark (Iron Man)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Iron_Man_Infobox.jpg/revision/latest/scale-to-width-down/413?cb=20240802142023"
       },
       {
         "otazka": "Kdo se obětoval na Vormiru, aby Hawkeye získal kámen duše?",
-        "odpoved": "Black Widow (Natasha Romanoffová)"
+        "odpoved": "Black Widow (Natasha Romanoffová)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3f/Black_Widow_Infobox.jpg/revision/latest/scale-to-width-down/432?cb=20261121021129"
       },
       {
         "otazka": "Kdo zabil Lokioho v Infinity War?",
-        "odpoved": "Thanos"
+        "odpoved": "Thanos",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Thanos_Infobox.png/revision/latest/scale-to-width-down/473?cb=20250119155740"
       },
       {
         "otazka": "Kdo zabil Visiona v Infinity War?",
-        "odpoved": "Thanos (vytrhl mu kámen mysli)"
+        "odpoved": "Thanos (vytrhl mu kámen mysli)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Thanos_Infobox.png/revision/latest/scale-to-width-down/473?cb=20250119155740"
       },
       {
         "otazka": "Kdo zabil Gamoru v Infinity War?",
-        "odpoved": "Thanos (obětoval ji pro kámen duše)"
+        "odpoved": "Thanos (obětoval ji pro kámen duše)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Thanos_Infobox.png/revision/latest/scale-to-width-down/473?cb=20250119155740"
       },
       {
         "otazka": "Kdo je Thorův adoptivní bratr a bůh lsti?",
-        "odpoved": "Loki"
+        "odpoved": "Loki",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b5/Loki_Infobox.png/revision/latest/scale-to-width-down/479?cb=20250203204518"
       },
       {
         "otazka": "Jak se jmenuje král Wakandy v obleku z vibrania?",
-        "odpoved": "Black Panther (T'Challa)"
+        "odpoved": "Black Panther (T'Challa)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/93/Black_Panther_Infobox.jpg/revision/latest/scale-to-width-down/433?cb=20261125114659"
       },
       {
         "otazka": "Z jakého kovu je štít Kapitána Ameriky a oblek Black Panthera?",
-        "odpoved": "Vibranium"
+        "odpoved": "Vibranium",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/17/Vibranium_in_Hand.jpg/revision/latest/scale-to-width-down/618?cb=20181227051528"
       },
       {
         "otazka": "Jak se jmenuje země Black Panthera?",
-        "odpoved": "Wakanda"
+        "odpoved": "Wakanda",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/56/Map_of_Wakanda.png/revision/latest/scale-to-width-down/640?cb=20211017005219"
       },
       {
         "otazka": "Kdo je čaroděj, který chrání Zemi před magickými hrozbami a nosí Oko Agamotto?",
-        "odpoved": "Doctor Strange"
+        "odpoved": "Doctor Strange",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b2/Doctor_Strange_MoM_Profile.jpeg/revision/latest/scale-to-width-down/502?cb=20231021153337"
       },
       {
         "otazka": "Jak se jmenuje artefakt Doctora Strange s kamenem času?",
-        "odpoved": "Oko Agamotto"
+        "odpoved": "Oko Agamotto",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f7/Closed_Eye_of_Agamotto.png/revision/latest?cb=20160411165907"
       },
       {
         "otazka": "Kdo je pavoučí hrdina, kterého kousl radioaktivní pavouk?",
-        "odpoved": "Spider-Man (Peter Parker)"
+        "odpoved": "Spider-Man (Peter Parker)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Spider-Man_Infobox.jpg/revision/latest/scale-to-width-down/480?cb=20261016004855"
       },
       {
         "otazka": "Jak se jmenuje umělá inteligence Tonyho Starka, ze které vznikl Vision?",
-        "odpoved": "J.A.R.V.I.S."
+        "odpoved": "J.A.R.V.I.S.",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bf/JARVIS.png/revision/latest/scale-to-width-down/616?cb=20230923172229"
       },
       {
         "otazka": "Kdo je android s kamenem mysli v čele, milý Wandy?",
-        "odpoved": "Vision"
+        "odpoved": "Vision",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Vision_Infobox.jpg/revision/latest/scale-to-width-down/429?cb=20261114045025"
       },
       {
         "otazka": "Jak se jmenuje čarodějka s červenou magií, sestra Quicksilvera?",
-        "odpoved": "Wanda Maximoffová (Scarlet Witch)"
+        "odpoved": "Wanda Maximoffová (Scarlet Witch)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/60/Scarlet_Witch_Infobox.jpg/revision/latest/scale-to-width-down/501?cb=20250203231704"
       },
       {
         "otazka": "Kdo je rychlý hrdina, bratr Wandy, který zemřel v Age of Ultron?",
-        "odpoved": "Quicksilver (Pietro Maximoff)"
+        "odpoved": "Quicksilver (Pietro Maximoff)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Quicksilver_Infobox.jpg/revision/latest/scale-to-width-down/515?cb=20241211144208"
       },
       {
         "otazka": "Kdo zabil Quicksilvera v Age of Ultron?",
-        "odpoved": "Ultron (jeho roboti ho zastřelili, když chránil Hawkeye a dítě)"
+        "odpoved": "Ultron (jeho roboti ho zastřelili, když chránil Hawkeye a dítě)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6a/Ultron_Infobox.jpg/revision/latest/scale-to-width-down/426?cb=20261116120014"
       },
       {
         "otazka": "Kdo je robotický padouch, kterého vytvořil Tony Stark a chtěl vyhladit lidstvo?",
-        "odpoved": "Ultron"
+        "odpoved": "Ultron",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6a/Ultron_Infobox.jpg/revision/latest/scale-to-width-down/426?cb=20261116120014"
       },
       {
         "otazka": "Jak se jmenuje organizace, kterou vedl Nick Fury?",
-        "odpoved": "S.H.I.E.L.D."
+        "odpoved": "S.H.I.E.L.D.",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9b/S.H.I.E.L.D._logo_NEW.png/revision/latest/scale-to-width-down/640?cb=20190422151215"
       },
       {
         "otazka": "Kdo je jednooký ředitel S.H.I.E.L.D.u, který dal Avengers dohromady?",
-        "odpoved": "Nick Fury"
+        "odpoved": "Nick Fury",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a3/Nick_Fury_Infobox.png/revision/latest/scale-to-width-down/503?cb=20240802141551"
       },
       {
         "otazka": "Jak se jmenuje tajná nacistická organizace, nepřítel Kapitána Ameriky?",
@@ -19728,7 +19765,8 @@ const SADY = [
       },
       {
         "otazka": "Kdo je padouch s červenou lebkou, první nepřítel Kapitána Ameriky?",
-        "odpoved": "Red Skull"
+        "odpoved": "Red Skull",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6d/Red_Skull_Infobox.png/revision/latest/scale-to-width-down/441?cb=20190808103105"
       },
       {
         "otazka": "Kdo je Zimní voják, nejlepší přítel Steva Rogerse?",
@@ -19736,15 +19774,18 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje létající loď S.H.I.E.L.D.u?",
-        "odpoved": "Helicarrier"
+        "odpoved": "Helicarrier",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/16/Helicarrier_%282020%29.png/revision/latest/scale-to-width-down/640?cb=20200814154555"
       },
       {
         "otazka": "Kdo je kapitánka s obrovskou silou, která umí létat a svítit energií?",
-        "odpoved": "Captain Marvel (Carol Danversová)"
+        "odpoved": "Captain Marvel (Carol Danversová)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Captain_Marvel_Profile.png/revision/latest/scale-to-width-down/539?cb=20240120054800"
       },
       {
         "otazka": "Kdo je stromový hrdina ze Strážců galaxie, který říká jen své jméno?",
-        "odpoved": "Groot"
+        "odpoved": "Groot",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/57/Groot_Infobox.png/revision/latest/scale-to-width-down/458?cb=20260126002142"
       },
       {
         "otazka": "Jak se jmenuje mývalí vynálezce ze Strážců galaxie?",
@@ -19752,15 +19793,18 @@ const SADY = [
       },
       {
         "otazka": "Kdo je vůdce Strážců galaxie, poloviční člověk s walkmanem?",
-        "odpoved": "Star-Lord (Peter Quill)"
+        "odpoved": "Star-Lord (Peter Quill)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/491?cb=20241126002144"
       },
       {
         "otazka": "Jak se jmenuje zelená bojovnice, adoptivní dcera Thanose?",
-        "odpoved": "Gamora"
+        "odpoved": "Gamora",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/70/Gamora_Infobox.jpg/revision/latest/scale-to-width-down/466?cb=20231024023800"
       },
       {
         "otazka": "Kdo je sestra Gamory s robotickými částmi těla?",
-        "odpoved": "Nebula"
+        "odpoved": "Nebula",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Nebula_Infobox.jpg/revision/latest?cb=20240802144159"
       },
       {
         "otazka": "Kdo je ničitel, který chtěl zničit Xandar kamenem síly?",
@@ -19768,31 +19812,38 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje Thorova sestra, bohyně smrti, která zničila Mjolnir?",
-        "odpoved": "Hela"
+        "odpoved": "Hela",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Hela_Infobox.png/revision/latest/scale-to-width-down/434?cb=20231021034457"
       },
       {
         "otazka": "Kdo zničil Thorovo kladivo Mjolnir?",
-        "odpoved": "Hela"
+        "odpoved": "Hela",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Hela_Infobox.png/revision/latest/scale-to-width-down/434?cb=20231021034457"
       },
       {
         "otazka": "Jak se jmenuje Thorova nová sekera z Endgame a Infinity War?",
-        "odpoved": "Stormbreaker"
+        "odpoved": "Stormbreaker",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f8/Stormbreaker_png.png/revision/latest?cb=20220716224110"
       },
       {
         "otazka": "Kdo je otec Thora a krále Asgardu?",
-        "odpoved": "Odin"
+        "odpoved": "Odin",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Odin_Infobox.png/revision/latest/scale-to-width-down/506?cb=20250203212940"
       },
       {
         "otazka": "Jak se jmenuje říše, odkud pochází Thor?",
-        "odpoved": "Asgard"
+        "odpoved": "Asgard",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/26/AsgardFull.jpg/revision/latest/scale-to-width-down/640?cb=20220709021326"
       },
       {
         "otazka": "Kdo je strážce duhového mostu Bifröstu?",
-        "odpoved": "Heimdall"
+        "odpoved": "Heimdall",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ea/Heimdall_Infobox.jpg/revision/latest/scale-to-width-down/415?cb=20250203022212"
       },
       {
         "otazka": "Jak se jmenuje duhový most mezi světy?",
-        "odpoved": "Bifröst"
+        "odpoved": "Bifröst",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2c/Bifrost_Bridge_%28Thor_Ragnarok%29.png/revision/latest/scale-to-width-down/640?cb=20180420135901"
       },
       {
         "otazka": "Kdo je padouch z Ant-Mana, který ukradl oblek Yellowjacket?",
@@ -19800,11 +19851,13 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje hrdina, který se umí zmenšit na velikost mravence?",
-        "odpoved": "Ant-Man (Scott Lang)"
+        "odpoved": "Ant-Man (Scott Lang)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Ant-Man_Infobox.png/revision/latest/scale-to-width-down/460?cb=20261223233722"
       },
       {
         "otazka": "Kdo je dcera Hanka Pyma, která se stala Wasp?",
-        "odpoved": "Hope van Dyneová"
+        "odpoved": "Hope van Dyneová",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Wasp_Quantumania.jpg/revision/latest/scale-to-width-down/444?cb=20231124223547"
       },
       {
         "otazka": "Jak se jmenují částice, které umožňují zmenšování v Ant-Manovi?",
@@ -19812,7 +19865,8 @@ const SADY = [
       },
       {
         "otazka": "Kdo je padouch ze Spider-Mana s mechanickými křídly?",
-        "odpoved": "Vulture (Adrian Toomes)"
+        "odpoved": "Vulture (Adrian Toomes)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/00/Vulture_Infobox.jpg/revision/latest/scale-to-width-down/454?cb=20261107185553"
       },
       {
         "otazka": "Kdo je padouch, který v Civil War poštval Avengers proti sobě?",
@@ -19824,11 +19878,13 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje dohoda, kvůli které se Avengers rozdělili v Civil War?",
-        "odpoved": "Sokovijské dohody"
+        "odpoved": "Sokovijské dohody",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2b/Captain_America_Civil_War_26.png/revision/latest/scale-to-width-down/640?cb=20160310185913"
       },
       {
         "otazka": "Kdo je královna Wakandy a matka T'Chally?",
-        "odpoved": "Ramonda"
+        "odpoved": "Ramonda",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1a/Ramonda_Infobox.png/revision/latest/scale-to-width-down/516?cb=20231021151049"
       },
       {
         "otazka": "Jak se jmenuje sestřička T'Chally, geniální vynálezkyně?",
@@ -19844,11 +19900,13 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje kov, ze kterého je kostra Wolverina?",
-        "odpoved": "Adamantium"
+        "odpoved": "Adamantium",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/70/Adamantium.png/revision/latest/scale-to-width-down/640?cb=20250608004807"
       },
       {
         "otazka": "Kdo je mutant s drápy a hojivým faktorem?",
-        "odpoved": "Wolverine (Logan)"
+        "odpoved": "Wolverine (Logan)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/7c/Wolverine_Infobox.png/revision/latest/scale-to-width-down/545?cb=20260809165635"
       },
       {
         "otazka": "Kdo je vůdce X-Menů na vozíku, který čte myšlenky?",
@@ -19856,15 +19914,18 @@ const SADY = [
       },
       {
         "otazka": "Kdo je padouch X-Menů, který ovládá kov?",
-        "odpoved": "Magneto"
+        "odpoved": "Magneto",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Magneto_Infobox.png/revision/latest/scale-to-width-down/480?cb=20261212073305"
       },
       {
         "otazka": "Jak se jmenuje skupina mutantích hrdinů profesora Xaviera?",
-        "odpoved": "X-Men"
+        "odpoved": "X-Men",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/75/X-Men_%282028%29_Logo.png/revision/latest/scale-to-width-down/640?cb=20260816025750"
       },
       {
         "otazka": "Kdo je hrdina s gumovým tělem z Fantastické čtyřky?",
-        "odpoved": "Mr. Fantastic (Reed Richards)"
+        "odpoved": "Mr. Fantastic (Reed Richards)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9f/Mister_Fantastic_Infobox.png/revision/latest/scale-to-width-down/421?cb=20261123172424"
       },
       {
         "otazka": "Kdo je kamenný hrdina z Fantastické čtyřky?",
@@ -19872,7 +19933,8 @@ const SADY = [
       },
       {
         "otazka": "Kdo je padouch Fantastické čtyřky v kovové masce?",
-        "odpoved": "Doctor Doom"
+        "odpoved": "Doctor Doom",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/07/Doctor_Doom_Infobox.png/revision/latest?cb=20261229172251"
       },
       {
         "otazka": "Jak se jmenuje upírský lovec upírů s mečem?",
@@ -19880,35 +19942,43 @@ const SADY = [
       },
       {
         "otazka": "Kdo je slepý právník, který v noci bojuje jako Daredevil?",
-        "odpoved": "Matt Murdock"
+        "odpoved": "Matt Murdock",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest/scale-to-width-down/480?cb=20260319203044"
       },
       {
         "otazka": "Jak se jmenuje město, kde žijí Avengers a Spider-Man?",
-        "odpoved": "New York"
+        "odpoved": "New York",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0b/New_York_City_%282028%29.png/revision/latest/scale-to-width-down/640?cb=20261010153729"
       },
       {
         "otazka": "Jak se jmenuje věž, která byla sídlem Avengers v New Yorku?",
-        "odpoved": "Avengers Tower (dříve Stark Tower)"
+        "odpoved": "Avengers Tower (dříve Stark Tower)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/09/Avengers_Tower_AoU_cropped.png/revision/latest/scale-to-width-down/452?cb=20201020101647"
       },
       {
         "otazka": "Kdo je umělá inteligence, která nahradila J.A.R.V.I.S.e v brnění Iron Mana?",
-        "odpoved": "F.R.I.D.A.Y."
+        "odpoved": "F.R.I.D.A.Y.",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/68/FRIDAY_Infobox.png/revision/latest/scale-to-width-down/613?cb=20230923172011"
       },
       {
         "otazka": "Jak se jmenuje Tonyho manželka a ředitelka Stark Industries?",
-        "odpoved": "Pepper Pottsová"
+        "odpoved": "Pepper Pottsová",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d4/Rescue_Infobox.png/revision/latest/scale-to-width-down/367?cb=20231025192612"
       },
       {
         "otazka": "Kdo je nejlepší přítel Tonyho Starka v brnění War Machine?",
-        "odpoved": "James Rhodes (Rhodey)"
+        "odpoved": "James Rhodes (Rhodey)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/War_Machine_Infobox.jpg/revision/latest/scale-to-width-down/447?cb=20231025163822"
       },
       {
         "otazka": "Jak se jmenuje oblek, ve kterém létá James Rhodes?",
-        "odpoved": "War Machine"
+        "odpoved": "War Machine",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1d/War_Machine_Infobox.jpg/revision/latest/scale-to-width-down/447?cb=20231025163822"
       },
       {
         "otazka": "Kdo je padouch Iron Mana s elektrickými biči?",
-        "odpoved": "Whiplash (Ivan Vanko)"
+        "odpoved": "Whiplash (Ivan Vanko)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cb/Whiplash_Profile.png/revision/latest/scale-to-width-down/521?cb=20240227160708"
       },
       {
         "otazka": "Kdo je padouch Iron Mana, který si říkal Mandarin, ale byl to herec?",
@@ -19916,11 +19986,13 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje organizace deseti prstenů?",
-        "odpoved": "Ten Rings"
+        "odpoved": "Ten Rings",
+        "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ten_Rings_Chinese_Logo.webp/960px-Ten_Rings_Chinese_Logo.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "otazka": "Kdo je hrdina s deseti kouzelnými prsteny na pažích?",
-        "odpoved": "Shang-Chi"
+        "odpoved": "Shang-Chi",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ad/Shang-Chi_Infobox.jpg/revision/latest/scale-to-width-down/480?cb=20261202114804"
       },
       {
         "otazka": "Kdo je otec Shang-Chiho a vůdce Ten Rings?",
@@ -19928,15 +20000,18 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje věčná bojovnice, která umí měnit hmotu?",
-        "odpoved": "Sersi"
+        "odpoved": "Sersi",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cc/Sersi_Character_Poster.jpg/revision/latest/scale-to-width-down/493?cb=20260218025919"
       },
       {
         "otazka": "Kdo jsou nesmrtelní hrdinové, které na Zemi poslali Celestiálové?",
-        "odpoved": "Eternals (Věční)"
+        "odpoved": "Eternals (Věční)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2f/Eternals_profile_pic.png/revision/latest/scale-to-width-down/640?cb=20210910175009"
       },
       {
         "otazka": "Jak se jmenuje obří bytost, která stvořila Eternals a Devianty?",
-        "odpoved": "Celestiál (Arishem)"
+        "odpoved": "Celestiál (Arishem)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cf/The_Eternals_-_Concept_Art1.jpg/revision/latest/scale-to-width-down/640?cb=20210501202747"
       },
       {
         "otazka": "Kdo je bohyně lásky a války, Thorova bývalá přítelkyně s Mjolnirem?",
@@ -19944,27 +20019,33 @@ const SADY = [
       },
       {
         "otazka": "Kdo je padouch, který zabíjel bohy a unesl děti z Nového Asgardu?",
-        "odpoved": "Gorr, řezník bohů"
+        "odpoved": "Gorr, řezník bohů",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/71/Gorr_Infobox.png/revision/latest/scale-to-width-down/489?cb=20231021012723"
       },
       {
         "otazka": "Jak se jmenuje Thorova adoptivní dcera z Love and Thunder?",
-        "odpoved": "Love"
+        "odpoved": "Love",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/LoveTLAT.png/revision/latest/scale-to-width-down/529?cb=20220909151103"
       },
       {
         "otazka": "Kdo je nový Captain America po Stevu Rogersovi?",
-        "odpoved": "Sam Wilson (dříve Falcon)"
+        "odpoved": "Sam Wilson (dříve Falcon)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Captain_America_Infobox.jpg/revision/latest/scale-to-width-down/474?cb=20261124063745"
       },
       {
         "otazka": "Jak se jmenuje Samův létající oblek s křídly?",
-        "odpoved": "Falcon"
+        "odpoved": "Falcon",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Falcon_Infobox.png/revision/latest/scale-to-width-down/485?cb=20261128121238"
       },
       {
         "otazka": "Kdo je americký agent, který se stal padouchem U.S. Agent?",
-        "odpoved": "John Walker"
+        "odpoved": "John Walker",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/ba/U.S._Agent_Infobox.png/revision/latest/scale-to-width-down/432?cb=20261128114617"
       },
       {
         "otazka": "Jak se jmenuje dcera Steva Rogerse? Chyták: žádnou nemá, kdo je jeho životní láska z války?",
-        "odpoved": "Peggy Carterová"
+        "odpoved": "Peggy Carterová",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Peggy_Carter_Infobox.png/revision/latest/scale-to-width-down/558?cb=20250209154948"
       },
       {
         "otazka": "Kdo je neteř Peggy Carterové a agentka S.H.I.E.L.D.u?",
@@ -19972,67 +20053,83 @@ const SADY = [
       },
       {
         "otazka": "Jak se jmenuje kocour Captain Marvel, který je ve skutečnosti Flerken?",
-        "odpoved": "Goose"
+        "odpoved": "Goose",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Goose_The_Marvels.png/revision/latest/scale-to-width-down/496?cb=20231110014836"
       },
       {
         "otazka": "Kdo je mimozemská rasa měňavců z Captain Marvel?",
-        "odpoved": "Skrullové"
+        "odpoved": "Skrullové",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2e/Captain_Marvel_EW_03.jpg/revision/latest/scale-to-width-down/640?cb=20180918180931"
       },
       {
         "otazka": "Kdo je vůdce Skrullů, který hledal domov pro svůj lid?",
-        "odpoved": "Talos"
+        "odpoved": "Talos",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a1/Talos_Infobox.png/revision/latest/scale-to-width-down/397?cb=20250204001702"
       },
       {
         "otazka": "Jak se jmenuje planeta, odkud pochází Thanos?",
-        "odpoved": "Titan"
+        "odpoved": "Titan",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/54/AW_1_Trailer_pic.png/revision/latest/scale-to-width-down/640?cb=20220205173457"
       },
       {
         "otazka": "Kdo je Thanosův adoptivní syn s telekinetickými schopnostmi?",
-        "odpoved": "Ebony Maw"
+        "odpoved": "Ebony Maw",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/67/Ebony_Maw_Infobox.jpg/revision/latest/scale-to-width-down/423?cb=20210525202154"
       },
       {
         "otazka": "Jak se jmenuje Thanosova černá armáda oblud?",
-        "odpoved": "Outriders"
+        "odpoved": "Outriders",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/OutridersChargingForward.jpg/revision/latest/scale-to-width-down/640?cb=20190503120755"
       },
       {
         "otazka": "Kdo zabil Ebonyho Mawa v Infinity War?",
-        "odpoved": "Iron Man a Spider-Man (vyhodili ho do vesmíru)"
+        "odpoved": "Iron Man a Spider-Man (vyhodili ho do vesmíru)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/67/Ebony_Maw_Infobox.jpg/revision/latest/scale-to-width-down/423?cb=20210525202154"
       },
       {
         "otazka": "Kdo usekl Thanosovi ruku s rukavicí v Endgame?",
-        "odpoved": "Thor"
+        "odpoved": "Thor",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2b/Thor_Infobox.jpg/revision/latest/scale-to-width-down/499?cb=20261223233729"
       },
       {
         "otazka": "Jak se jmenuje kouzelný plášť Doctora Strange, který si ho sám vybral?",
-        "odpoved": "Plášť levitace"
+        "odpoved": "Plášť levitace",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/49/Cloak_of_Levitation_Featurette_2.png/revision/latest/scale-to-width-down/372?cb=20161102204349"
       },
       {
         "otazka": "Kdo je učitelka Doctora Strange, Nejvyšší čarodějka?",
-        "odpoved": "Ancient One"
+        "odpoved": "Ancient One",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/dc/Ancient_One.png/revision/latest/scale-to-width-down/607?cb=20231020202432"
       },
       {
         "otazka": "Kdo je padouch Doctora Strange, který chtěl věčný život od Dormammu?",
-        "odpoved": "Kaecilius"
+        "odpoved": "Kaecilius",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f2/Kaecilius.png/revision/latest/scale-to-width-down/463?cb=20250211065758"
       },
       {
         "otazka": "Jak se jmenuje temná bytost z temné dimenze, se kterou Strange vyjednával?",
-        "odpoved": "Dormammu"
+        "odpoved": "Dormammu",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/80/Dormammu.png/revision/latest/scale-to-width-down/617?cb=20170213194515"
       },
       {
         "otazka": "Kdo je kamarád Doctora Strange, který se stal padouchem Mordo?",
-        "odpoved": "Karl Mordo"
+        "odpoved": "Karl Mordo",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Karl_Mordo.png/revision/latest/scale-to-width-down/604?cb=20231020202643"
       },
       {
         "otazka": "Jak se jmenuje čarodějka, která v Multiverse of Madness honila Americu Chavezovou?",
-        "odpoved": "Wanda Maximoffová (Scarlet Witch)"
+        "odpoved": "Wanda Maximoffová (Scarlet Witch)",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/60/Scarlet_Witch_Infobox.jpg/revision/latest/scale-to-width-down/501?cb=20250203231704"
       },
       {
         "otazka": "Kdo je dívka, která umí cestovat mezi vesmíry a má hvězdné portály?",
-        "odpoved": "America Chavezová"
+        "odpoved": "America Chavezová",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a8/America_Chavez.png/revision/latest/scale-to-width-down/500?cb=20231021153752"
       },
       {
         "otazka": "Jak se jmenuje kniha temné magie, ze které četla Wanda?",
-        "odpoved": "Darkhold"
+        "odpoved": "Darkhold",
+        "obrazek": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/48/Darkhold_Marvel_Studios.jpg/revision/latest/scale-to-width-down/640?cb=20240926192736"
       }
     ]
   },
